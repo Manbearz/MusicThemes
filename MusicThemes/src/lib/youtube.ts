@@ -75,6 +75,18 @@ export function pageNeedsLocalClip(): boolean {
   return host !== 'localhost' && host !== '127.0.0.1' && host !== '[::1]'
 }
 
+/** Public HTTPS hosts (Vercel, custom domains) can use the official YouTube player. */
+export function canUseYouTubeEmbed(): boolean {
+  if (typeof window === 'undefined') return false
+  return !hostIsIp(window.location.hostname)
+}
+
+export function clipSources(videoId: string, start: number): string[] {
+  const files = [savedClipUrl(videoId, start)]
+  if (import.meta.env.DEV) files.push(localClipUrl(videoId, start))
+  return files
+}
+
 export function clipFileName(videoId: string, start: number): string {
   const rounded = Math.max(0, Math.min(36000, Math.round(start * 10) / 10))
   return `${videoId}_${String(rounded).replace('.', 'p')}.mp3`
