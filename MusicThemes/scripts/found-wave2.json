@@ -1,0 +1,488 @@
+{
+  "cardcaptor": {
+    "key": "cardcaptor",
+    "category": "anime",
+    "title": "Cardcaptor Sakura",
+    "themeName": "Catch You Catch Me",
+    "year": 1998,
+    "aliases": [
+      "cardcaptor sakura"
+    ],
+    "q": "Catch You Catch Me Cardcaptor Sakura Topic",
+    "hit": {
+      "youtubeId": "6gpcPYDkPdg",
+      "title": "Catch You Catch Me",
+      "author": "Gumi - Topic"
+    }
+  },
+  "fruits-basket": {
+    "key": "fruits-basket",
+    "category": "anime",
+    "title": "Fruits Basket",
+    "themeName": "For Fruits Basket",
+    "year": 2001,
+    "aliases": [
+      "fruits basket"
+    ],
+    "q": "For Fruits Basket Ritsuko Okazaki Topic",
+    "hit": {
+      "youtubeId": "1A4atRcKSO0",
+      "title": "For フルーツバスケット",
+      "author": "Ritsuko Okazaki - Topic"
+    }
+  },
+  "ouran": {
+    "key": "ouran",
+    "category": "anime",
+    "title": "Ouran High School Host Club",
+    "themeName": "Sakura Kiss",
+    "year": 2006,
+    "aliases": [
+      "ouran",
+      "host club"
+    ],
+    "q": "Sakura Kiss Chieko Kawabe Topic",
+    "hit": {
+      "youtubeId": "cl_NHOqUgLk",
+      "title": "Sakura Kiss (TV size)",
+      "author": "Chieco Kawabe - Topic"
+    }
+  },
+  "nana": {
+    "key": "nana",
+    "category": "anime",
+    "title": "NANA",
+    "themeName": "Rose",
+    "year": 2006,
+    "aliases": [
+      "nana anime"
+    ],
+    "q": "Rose ANNA TSUCHIYA inspi NANA Topic",
+    "hit": {
+      "youtubeId": "k_MOplEpe1o",
+      "title": "rose",
+      "author": "ANNA inspi' NANA(BLACK STONES) - Topic"
+    }
+  },
+  "beck": {
+    "key": "beck",
+    "category": "anime",
+    "title": "BECK: Mongolian Chop Squad",
+    "themeName": "Above the Clouds",
+    "year": 2004,
+    "aliases": [
+      "beck mongolian"
+    ],
+    "q": "Above the Clouds BECK Topic",
+    "hit": {
+      "youtubeId": "peU2HBBWMyk",
+      "title": "Above the Clouds (Album Version)",
+      "author": "Cyndi Lauper - Topic"
+    }
+  },
+  "noragami": {
+    "key": "noragami",
+    "category": "anime",
+    "title": "Noragami",
+    "themeName": "Goya no Machiawase",
+    "year": 2014,
+    "aliases": [
+      "noragami"
+    ],
+    "q": "Goya no Machiawase Hello Sleepwalkers Topic",
+    "hit": null
+  },
+  "blue-exorcist": {
+    "key": "blue-exorcist",
+    "category": "anime",
+    "title": "Blue Exorcist",
+    "themeName": "CORE PRIDE",
+    "year": 2011,
+    "aliases": [
+      "ao no exorcist",
+      "blue exorcist"
+    ],
+    "q": "CORE PRIDE UVERworld Topic",
+    "hit": {
+      "youtubeId": "Avs-yTQ53cI",
+      "title": "Core Pride",
+      "author": "UVERworld - Topic"
+    }
+  },
+  "soul-eater": {
+    "key": "soul-eater",
+    "category": "anime",
+    "title": "Soul Eater",
+    "themeName": "Resonance",
+    "year": 2008,
+    "aliases": [
+      "soul eater"
+    ],
+    "q": "Resonance T.M.Revolution Topic",
+    "hit": {
+      "youtubeId": "0Fn1Z2iKtUg",
+      "title": "RESONANCE",
+      "author": "izzie - Topic"
+    }
+  },
+  "durarara": {
+    "key": "durarara",
+    "category": "anime",
+    "title": "Durarara!!",
+    "themeName": "Complication",
+    "year": 2010,
+    "aliases": [
+      "durarara"
+    ],
+    "q": "Complication Rookiez is Punkd Topic",
+    "hit": {
+      "youtubeId": "HkQ_mzbC_WY",
+      "title": "Complication",
+      "author": "Rookiez Is Punk'd - Topic"
+    }
+  },
+  "erased-ed": {
+    "key": "erased-ed",
+    "category": "anime",
+    "title": "Erased",
+    "themeName": "Sore wa Chiisana Hikari no Youna",
+    "year": 2016,
+    "aliases": [
+      "erased ed"
+    ],
+    "q": "Sore wa Chiisana Hikari no Youna Sayuri Topic",
+    "hit": {
+      "youtubeId": "5_pdEtZS08A",
+      "title": "Sorewa Chiisana Hikarinoyouna",
+      "author": "sayuri - Topic"
+    }
+  },
+  "hyouka": {
+    "key": "hyouka",
+    "category": "anime",
+    "title": "Hyouka",
+    "themeName": "Yasashisa no Riyuu",
+    "year": 2012,
+    "aliases": [
+      "hyouka"
+    ],
+    "q": "Yasashisa no Riyuu ChouCho Topic",
+    "hit": {
+      "youtubeId": "7oNa4ilxRi8",
+      "title": "Yasashisa no Riyu (Acoustic Album \"naked garden\" Ver.)",
+      "author": "ChouCho - Topic"
+    }
+  },
+  "to-your-eternity": {
+    "key": "to-your-eternity",
+    "category": "anime",
+    "title": "To Your Eternity",
+    "themeName": "PinocchioP",
+    "year": 2021,
+    "aliases": [
+      "fumetsu no anata e"
+    ],
+    "q": "PinocchioP To Your Eternity Topic",
+    "hit": null
+  },
+  "odd-taxi": {
+    "key": "odd-taxi",
+    "category": "anime",
+    "title": "Odd Taxi",
+    "themeName": "ODDTAXI",
+    "year": 2021,
+    "aliases": [
+      "odd taxi"
+    ],
+    "q": "ODDTAXI Skirt and PUNPEE Topic",
+    "hit": {
+      "youtubeId": "_pxsIRHq-M0",
+      "title": "ODDTAXI",
+      "author": "Skirt - Topic"
+    }
+  },
+  "ranking-of-kings": {
+    "key": "ranking-of-kings",
+    "category": "anime",
+    "title": "Ranking of Kings",
+    "themeName": "BOY",
+    "year": 2021,
+    "aliases": [
+      "ousama ranking"
+    ],
+    "q": "BOY King Gnu Ranking of Kings Topic",
+    "hit": null
+  },
+  "komi": {
+    "key": "komi",
+    "category": "anime",
+    "title": "Komi Can't Communicate",
+    "themeName": "Cinderella",
+    "year": 2021,
+    "aliases": [
+      "komi san",
+      "komi cant communicate"
+    ],
+    "q": "Cinderella Cidergirl Topic",
+    "hit": {
+      "youtubeId": "zFc3ClyNFhQ",
+      "title": "Cinderella",
+      "author": "Cidergirl - Topic"
+    }
+  },
+  "dress-up": {
+    "key": "dress-up",
+    "category": "anime",
+    "title": "My Dress-Up Darling",
+    "themeName": "Sansan",
+    "year": 2022,
+    "aliases": [
+      "sono bisque doll",
+      "dress up darling"
+    ],
+    "q": "Sansan HoneyWorks Topic",
+    "hit": {
+      "youtubeId": "kDZMl_aVoY0",
+      "title": "Zettai Shousan!",
+      "author": "MARUMOCHI from HoneyWorks - Topic"
+    }
+  },
+  "quintuplets": {
+    "key": "quintuplets",
+    "category": "anime",
+    "title": "The Quintessential Quintuplets",
+    "themeName": "Gotoubun no Kimochi",
+    "year": 2019,
+    "aliases": [
+      "gotoubun",
+      "quintessential quintuplets"
+    ],
+    "q": "Gotoubun no Kimochi Nakano-ke no Itsutsugo Topic",
+    "hit": {
+      "youtubeId": "SdkPlkxfwCU",
+      "title": "五等分の気持ち",
+      "author": "Nakanoke no Itsutsugo - Topic"
+    }
+  },
+  "ghost-shell": {
+    "key": "ghost-shell",
+    "category": "anime",
+    "title": "Ghost in the Shell: Stand Alone Complex",
+    "themeName": "inner universe",
+    "year": 2002,
+    "aliases": [
+      "gitssac",
+      "stand alone complex"
+    ],
+    "q": "inner universe Origa Topic",
+    "hit": {
+      "youtubeId": "QnuWM42S4h4",
+      "title": "inner universe",
+      "author": "Origa - Topic"
+    }
+  },
+  "lain": {
+    "key": "lain",
+    "category": "anime",
+    "title": "Serial Experiments Lain",
+    "themeName": "Duvet",
+    "year": 1998,
+    "aliases": [
+      "lain",
+      "serial experiments lain"
+    ],
+    "q": "Duvet Bôa Topic",
+    "hit": null
+  },
+  "flcl": {
+    "key": "flcl",
+    "category": "anime",
+    "title": "FLCL",
+    "themeName": "Ride on Shooting Star",
+    "year": 2000,
+    "aliases": [
+      "fooly cooly",
+      "flcl"
+    ],
+    "q": "Ride on Shooting Star the pillows Topic",
+    "hit": {
+      "youtubeId": "CMxCmmHkyCE",
+      "title": "Star overhead",
+      "author": "the pillows - Topic"
+    }
+  },
+  "overwatch-more": {
+    "key": "overwatch-more",
+    "category": "game",
+    "title": "Overwatch",
+    "themeName": "Rally the Heroes",
+    "year": 2016,
+    "aliases": [
+      "rally the heroes"
+    ],
+    "q": "Rally the Heroes Overwatch Topic",
+    "hit": {
+      "youtubeId": "tecy1oDtb4k",
+      "title": "Rally the Heroes",
+      "author": "Release - Topic"
+    }
+  },
+  "wotakoi": {
+    "key": "wotakoi",
+    "category": "anime",
+    "title": "Wotakoi: Love Is Hard for Otaku",
+    "themeName": "Fiction",
+    "year": 2018,
+    "aliases": [
+      "wotakoi"
+    ],
+    "q": "Fiction sumika Topic",
+    "hit": {
+      "youtubeId": "vwCrngG1Fd0",
+      "title": "Fiction",
+      "author": "sumika - Topic"
+    }
+  },
+  "gurren-2": {
+    "key": "gurren-2",
+    "category": "anime",
+    "title": "Gurren Lagann",
+    "themeName": "Sorairo Days",
+    "year": 2007,
+    "aliases": [
+      "gurren lagann",
+      "ttgl"
+    ],
+    "q": "Sorairo Days Shoko Nakagawa Topic",
+    "hit": {
+      "youtubeId": "JrBvEFH7fU8",
+      "title": "Sorairo Days (Tengen Toppa Edition)",
+      "author": "Shoko Nakagawa - Topic"
+    }
+  },
+  "black-clover-2": {
+    "key": "black-clover-2",
+    "category": "anime",
+    "title": "Black Clover",
+    "themeName": "Black Rover",
+    "year": 2018,
+    "aliases": [
+      "black clover"
+    ],
+    "q": "Black Rover Vickeblanka Topic",
+    "hit": {
+      "youtubeId": "vvX2v4x_XUQ",
+      "title": "Black Rover",
+      "author": "Will Stetson - Topic"
+    }
+  },
+  "tokyo-rev": {
+    "key": "tokyo-rev",
+    "category": "anime",
+    "title": "Tokyo Revengers",
+    "themeName": "Cry Baby",
+    "year": 2021,
+    "aliases": [
+      "tokyo revengers"
+    ],
+    "q": "Cry Baby Official HIGE DANdism Topic",
+    "hit": {
+      "youtubeId": "vZr4Okdne7E",
+      "title": "Cry Baby (Instrumental)",
+      "author": "OFFICIAL HIGE DANDISM - Topic"
+    }
+  },
+  "jigokuraku": {
+    "key": "jigokuraku",
+    "category": "anime",
+    "title": "Hell's Paradise",
+    "themeName": "Wozwald",
+    "year": 2023,
+    "aliases": [
+      "jigokuraku"
+    ],
+    "q": "Wozwald Tatsuya Kitani Topic",
+    "hit": {
+      "youtubeId": "8KPTzYPxc6Q",
+      "title": "Cute Aggression",
+      "author": "Tatsuya Kitani - Topic"
+    }
+  },
+  "made-abyss": {
+    "key": "made-abyss",
+    "category": "anime",
+    "title": "Made in Abyss",
+    "themeName": "Deep in Abyss",
+    "year": 2017,
+    "aliases": [
+      "made in abyss"
+    ],
+    "q": "Deep in Abyss Miyu Tomita Topic",
+    "hit": {
+      "youtubeId": "qigbBgDapTc",
+      "title": "Deep In Abyss (Instrumental Version)",
+      "author": "Miyu Tomita - Topic"
+    }
+  },
+  "overlord-2": {
+    "key": "overlord-2",
+    "category": "anime",
+    "title": "Overlord",
+    "themeName": "Clattanoia",
+    "year": 2015,
+    "aliases": [
+      "overlord"
+    ],
+    "q": "Clattanoia OxT Topic",
+    "hit": {
+      "youtubeId": "Zj5P-xMjAW8",
+      "title": "Clattanoia (instrumental)",
+      "author": "OxT - Topic"
+    }
+  },
+  "aot-my-war": {
+    "key": "aot-my-war",
+    "category": "anime",
+    "title": "Attack on Titan",
+    "themeName": "My War",
+    "year": 2020,
+    "aliases": [
+      "boku no sensou",
+      "aot s4"
+    ],
+    "q": "Boku no Sensou Shinsei Kamattechan Topic",
+    "hit": null
+  },
+  "mha-odd": {
+    "key": "mha-odd",
+    "category": "anime",
+    "title": "My Hero Academia",
+    "themeName": "Odd Future",
+    "year": 2018,
+    "aliases": [
+      "mha odd future"
+    ],
+    "q": "Odd Future UVERworld Topic",
+    "hit": {
+      "youtubeId": "UEqL_I0G7qU",
+      "title": "ODD FUTURE (Short Version)",
+      "author": "UVERworld - Topic"
+    }
+  },
+  "jjk-ao": {
+    "key": "jjk-ao",
+    "category": "anime",
+    "title": "Jujutsu Kaisen",
+    "themeName": "Ao no Sumika",
+    "year": 2023,
+    "aliases": [
+      "ao no sumika"
+    ],
+    "q": "Ao no Sumika Kitani Tatsuya Topic",
+    "hit": {
+      "youtubeId": "A2jr18ZbkFc",
+      "title": "Where Our Blue Is (Acoustic Version)",
+      "author": "Tatsuya Kitani - Topic"
+    }
+  }
+}

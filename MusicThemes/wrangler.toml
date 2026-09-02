@@ -1,0 +1,9 @@
+name = "hearsay-stats"
+main = "workers/stats.js"
+compatibility_date = "2026-08-28"
+
+# npx wrangler kv namespace create STATS
+# then paste the id below
+[[kv_namespaces]]
+binding = "STATS"
+id = "replace-with-kv-namespace-id"
