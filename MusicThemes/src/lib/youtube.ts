@@ -99,6 +99,10 @@ export function savedClipUrl(videoId: string, start: number): string {
 }
 
 /** Set iframe.src during the play click so autoplay is allowed inside a Wix/site embed. */
+/** Parent Wix iframe and our YouTube iframe both need this or the editor stays muted. */
+export const EMBED_MEDIA_ALLOW =
+  'autoplay; encrypted-media; fullscreen; clipboard-write; microphone; midi'
+
 export function youtubeEmbedUrl(videoId: string, start: number, autoplay: boolean): string {
   const params = new URLSearchParams({
     autoplay: autoplay ? '1' : '0',
@@ -126,6 +130,12 @@ export function pageIsEmbedded(): boolean {
   } catch {
     return true
   }
+}
+
+export function pageInWixShell(): boolean {
+  if (typeof window === 'undefined') return false
+  const hay = `${document.referrer} ${window.location.ancestorOrigins?.[0] ?? ''}`
+  return /wix\.com|wixsite\.com/i.test(hay)
 }
 
 export function localClipUrl(videoId: string, start: number): string {

@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { EmbedSoundBanner } from './components/EmbedSoundBanner.tsx'
 import { Game } from './components/Game.tsx'
 import { Home } from './components/Home.tsx'
 import { HowToPlay } from './components/HowToPlay.tsx'
@@ -22,6 +23,7 @@ export default function App() {
 
   return (
     <div className="min-h-svh">
+      <EmbedSoundBanner />
       {category ? (
         <Game
           category={category}

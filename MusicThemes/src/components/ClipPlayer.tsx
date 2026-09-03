@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { CLIP_TIERS, SEGMENT_WEIGHTS, formatDuration, unlockedAt } from '../lib/clips.ts'
 import {
+  EMBED_MEDIA_ALLOW,
   canUseYouTubeEmbed,
   clipSources,
   pageIsEmbedded,
@@ -165,7 +166,15 @@ export function ClipPlayer({
     setPlaying(false)
   }
 
+  function unlockAudioContext() {
+    const AudioCtx = window.AudioContext || (window as Window & { webkitAudioContext?: typeof AudioContext }).webkitAudioContext
+    if (!AudioCtx) return
+    const ctx = new AudioCtx()
+    void ctx.resume()
+  }
+
   function playFromStart() {
+    unlockAudioContext()
     const limit = unlockedRef.current
     cancelAnimationFrame(rafRef.current)
     setElapsed(0)
@@ -174,8 +183,8 @@ export function ClipPlayer({
     if (engine === 'youtube') {
       const frame = ytFrameRef.current
       if (!frame) return
-      frame.allow = 'autoplay; encrypted-media; fullscreen'
-      frame.setAttribute('allow', 'autoplay; encrypted-media; fullscreen')
+      frame.allow = EMBED_MEDIA_ALLOW
+      frame.setAttribute('allow', EMBED_MEDIA_ALLOW)
       // Assign src in this click so the browser treats it as a user gesture.
       frame.src = youtubeEmbedUrl(videoId, start, true)
       const started = performance.now()
@@ -248,7 +257,7 @@ export function ClipPlayer({
               title="HearSay clip"
               width={280}
               height={160}
-              allow="autoplay; encrypted-media; fullscreen"
+              allow={EMBED_MEDIA_ALLOW}
               referrerPolicy="strict-origin-when-cross-origin"
             />
           </div>
@@ -307,11 +316,10 @@ export function ClipPlayer({
       </p>
       {embedded && (
         <p className="mt-2 max-w-sm text-center text-[11px] text-muted">
-          If you see the bars but hear nothing, Wix must allow autoplay on this embed — or{' '}
+          Wix Editor mutes embeds.{' '}
           <a className="text-cream underline-offset-2 hover:underline" href={window.location.href} target="_blank" rel="noreferrer">
-            open HearSay in a new tab
+            Open with sound
           </a>
-          .
         </p>
       )}
 
