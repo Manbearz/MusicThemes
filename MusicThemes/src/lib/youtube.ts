@@ -93,7 +93,39 @@ export function clipFileName(videoId: string, start: number): string {
 }
 
 export function savedClipUrl(videoId: string, start: number): string {
-  return `/clips/${clipFileName(videoId, start)}`
+  const base = (import.meta.env.VITE_CLIP_BASE as string | undefined)?.replace(/\/$/, '')
+  const name = clipFileName(videoId, start)
+  return base ? `${base}/${name}` : `/clips/${name}`
+}
+
+/** Set iframe.src during the play click so autoplay is allowed inside a Wix/site embed. */
+export function youtubeEmbedUrl(videoId: string, start: number, autoplay: boolean): string {
+  const params = new URLSearchParams({
+    autoplay: autoplay ? '1' : '0',
+    mute: '0',
+    start: String(Math.max(0, Math.floor(start))),
+    playsinline: '1',
+    controls: '0',
+    rel: '0',
+    modestbranding: '1',
+    disablekb: '1',
+    fs: '0',
+    iv_load_policy: '3',
+    enablejsapi: '1',
+  })
+  if (typeof window !== 'undefined' && !hostIsIp(window.location.hostname)) {
+    params.set('origin', window.location.origin)
+  }
+  return `https://www.youtube.com/embed/${videoId}?${params}`
+}
+
+export function pageIsEmbedded(): boolean {
+  if (typeof window === 'undefined') return false
+  try {
+    return window.self !== window.top
+  } catch {
+    return true
+  }
 }
 
 export function localClipUrl(videoId: string, start: number): string {

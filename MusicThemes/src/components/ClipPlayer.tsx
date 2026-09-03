@@ -3,8 +3,8 @@ import { CLIP_TIERS, SEGMENT_WEIGHTS, formatDuration, unlockedAt } from '../lib/
 import {
   canUseYouTubeEmbed,
   clipSources,
-  loadYouTubeAPI,
-  youtubePlayerVars,
+  pageIsEmbedded,
+  youtubeEmbedUrl,
 } from '../lib/youtube.ts'
 
 type ClipPlayerProps = {
@@ -29,8 +29,7 @@ export function ClipPlayer({
   onError,
 }: ClipPlayerProps) {
   const audioRef = useRef<HTMLAudioElement | null>(null)
-  const ytMountRef = useRef<HTMLDivElement | null>(null)
-  const ytPlayerRef = useRef<YT.Player | null>(null)
+  const ytFrameRef = useRef<HTMLIFrameElement | null>(null)
   const rafRef = useRef(0)
   const unlockedRef = useRef(0.5)
   const onErrorRef = useRef(onError)
@@ -41,6 +40,7 @@ export function ClipPlayer({
   const [elapsed, setElapsed] = useState(0)
   const [failed, setFailed] = useState(false)
   const [reloadToken, setReloadToken] = useState(0)
+  const embedded = pageIsEmbedded()
 
   const unlocked = unlockedAt(stage, finished)
   unlockedRef.current = unlocked
@@ -120,96 +120,35 @@ export function ClipPlayer({
 
   useEffect(() => {
     if (engine !== 'youtube') return
-    let cancelled = false
-    let readyTimer = 0
-    const mount = ytMountRef.current
-    if (!mount) return
-
-    setReady(false)
+    setReady(true)
     setFailed(false)
     setPlaying(false)
     setElapsed(0)
-
-    const fail = () => {
-      if (cancelled) return
-      window.clearTimeout(readyTimer)
-      setFailed(true)
-      onErrorRef.current?.()
-    }
-
-    void loadYouTubeAPI()
-      .then(() => {
-        if (cancelled || !window.YT) {
-          fail()
-          return
-        }
-        const player = new window.YT.Player(mount, {
-          width: 280,
-          height: 160,
-          videoId,
-          playerVars: {
-            ...youtubePlayerVars(),
-            start: Math.max(0, Math.floor(start)),
-            controls: 0,
-            disablekb: 1,
-            fs: 0,
-            modestbranding: 1,
-            rel: 0,
-            iv_load_policy: 3,
-          },
-          events: {
-            onReady: (event) => {
-              if (cancelled) return
-              event.target.setVolume(100)
-              event.target.unMute()
-              window.clearTimeout(readyTimer)
-              ytPlayerRef.current = event.target
-              setReady(true)
-            },
-            onError: fail,
-          },
-        })
-        ytPlayerRef.current = player
-      })
-      .catch(fail)
-
-    readyTimer = window.setTimeout(fail, 20000)
     return () => {
-      cancelled = true
-      window.clearTimeout(readyTimer)
       cancelAnimationFrame(rafRef.current)
-      try {
-        ytPlayerRef.current?.destroy()
-      } catch {
-        /* player may already be gone */
-      }
-      ytPlayerRef.current = null
+      const frame = ytFrameRef.current
+      if (frame) frame.src = 'about:blank'
     }
   }, [engine, videoId, start, reloadToken])
 
   useEffect(() => {
     cancelAnimationFrame(rafRef.current)
-    if (audioRef.current) audioRef.current.pause()
-    if (audioRef.current) audioRef.current.currentTime = 0
-    try {
-      ytPlayerRef.current?.pauseVideo()
-      ytPlayerRef.current?.seekTo(start, true)
-    } catch {
-      /* not ready */
+    if (audioRef.current) {
+      audioRef.current.pause()
+      audioRef.current.currentTime = 0
     }
+    const frame = ytFrameRef.current
+    if (frame && engine === 'youtube') frame.src = 'about:blank'
     setPlaying(false)
     setElapsed(0)
-  }, [stage, start])
+  }, [stage, start, engine])
 
   useEffect(() => {
     if (!finished) return
     cancelAnimationFrame(rafRef.current)
     audioRef.current?.pause()
-    try {
-      ytPlayerRef.current?.pauseVideo()
-    } catch {
-      /* not ready */
-    }
+    const frame = ytFrameRef.current
+    if (frame) frame.src = 'about:blank'
     setPlaying(false)
   }, [finished])
 
@@ -221,15 +160,8 @@ export function ClipPlayer({
       audio.pause()
       audio.currentTime = 0
     }
-    const player = ytPlayerRef.current
-    if (player) {
-      try {
-        player.pauseVideo()
-        player.seekTo(start, true)
-      } catch {
-        /* not ready */
-      }
-    }
+    const frame = ytFrameRef.current
+    if (frame && engine === 'youtube') frame.src = 'about:blank'
     setPlaying(false)
   }
 
@@ -240,30 +172,15 @@ export function ClipPlayer({
     setPlaying(true)
 
     if (engine === 'youtube') {
-      const player = ytPlayerRef.current
-      if (!player) return
-      try {
-        player.setVolume(100)
-        player.unMute()
-        player.seekTo(start, true)
-        player.playVideo()
-      } catch {
-        setPlaying(false)
-        setFailed(true)
-        onErrorRef.current?.()
-        return
-      }
+      const frame = ytFrameRef.current
+      if (!frame) return
+      frame.allow = 'autoplay; encrypted-media; fullscreen'
+      frame.setAttribute('allow', 'autoplay; encrypted-media; fullscreen')
+      // Assign src in this click so the browser treats it as a user gesture.
+      frame.src = youtubeEmbedUrl(videoId, start, true)
       const started = performance.now()
       const tick = () => {
-        let heard = (performance.now() - started) / 1000
-        try {
-          const current = player.getCurrentTime()
-          if (Number.isFinite(current) && current >= start) {
-            heard = Math.max(heard, current - start)
-          }
-        } catch {
-          /* keep timer */
-        }
+        const heard = (performance.now() - started) / 1000
         setElapsed(Math.min(limit, Math.max(0, heard)))
         if (heard >= limit - 0.02) {
           stopPlayback()
@@ -326,7 +243,14 @@ export function ClipPlayer({
       {engine === 'youtube' && (
         <>
           <div className="clip-audio-host" aria-hidden>
-            <div key={`${videoId}-${start}-${reloadToken}`} ref={ytMountRef} />
+            <iframe
+              ref={ytFrameRef}
+              title="HearSay clip"
+              width={280}
+              height={160}
+              allow="autoplay; encrypted-media; fullscreen"
+              referrerPolicy="strict-origin-when-cross-origin"
+            />
           </div>
           <div className="clip-audio-mask" aria-hidden />
         </>
@@ -381,6 +305,15 @@ export function ClipPlayer({
             ? `${formatDuration(unlocked)} unlocked`
             : 'Loading clip'}
       </p>
+      {embedded && (
+        <p className="mt-2 max-w-sm text-center text-[11px] text-muted">
+          If you see the bars but hear nothing, Wix must allow autoplay on this embed — or{' '}
+          <a className="text-cream underline-offset-2 hover:underline" href={window.location.href} target="_blank" rel="noreferrer">
+            open HearSay in a new tab
+          </a>
+          .
+        </p>
+      )}
 
       <div className="mt-4 flex w-full max-w-xl gap-1">
         {CLIP_TIERS.map((segEnd, index) => {
