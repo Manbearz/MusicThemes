@@ -94,21 +94,11 @@ input {
   height: 160px;
   overflow: hidden;
   pointer-events: none;
+  opacity: 0;
 }
 
 .clip-audio-host iframe {
   pointer-events: none;
-}
-
-.clip-audio-mask {
-  position: fixed;
-  top: 0;
-  left: 0;
-  z-index: 1;
-  width: 280px;
-  height: 160px;
-  pointer-events: none;
-  background: var(--color-ink);
 }
 
 @keyframes shake {

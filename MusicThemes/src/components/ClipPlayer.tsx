@@ -405,19 +405,17 @@ export function ClipPlayer({
     <div className={`cat-${accentClass} flex flex-col items-center`}>
       <audio ref={audioRef} className="hidden" preload="auto" playsInline />
       {engine === 'youtube' && (
-        <>
-          <div className="clip-audio-host" aria-hidden>
-            <iframe
-              ref={ytFrameRef}
-              title="HearSay clip"
-              width={280}
-              height={160}
-              allow={EMBED_MEDIA_ALLOW}
-              referrerPolicy="strict-origin-when-cross-origin"
-            />
-          </div>
-          <div className="clip-audio-mask" aria-hidden />
-        </>
+        <div className="clip-audio-host" aria-hidden>
+          <iframe
+            ref={ytFrameRef}
+            title="HearSay clip"
+            width={280}
+            height={160}
+            allow={EMBED_MEDIA_ALLOW}
+            referrerPolicy="strict-origin-when-cross-origin"
+            tabIndex={-1}
+          />
+        </div>
       )}
       <div className="relative grid h-28 w-28 place-items-center">
         <button
