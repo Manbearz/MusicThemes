@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { CATEGORIES } from '../data/categories.ts'
+import { CATEGORIES, playbackVolume } from '../data/categories.ts'
 import { CLIP_TIERS, MAX_GUESSES, guessBucket } from '../lib/clips.ts'
 import { bumpDist, fetchThemeDist, recordThemeGuess } from '../lib/community.ts'
 import { getDailyBoard } from '../lib/daily-board.ts'
@@ -165,10 +165,11 @@ export function Game({ category, mode, onHome, onHelp }: GameProps) {
         <ClipPlayer
           videoId={theme.youtubeId}
           start={theme.start}
-          volume={theme.volume}
+          volume={playbackVolume(category)}
           stage={stage}
           finished={finished}
           accentClass={category}
+          replayShort={category === 'jingle'}
           onError={() => setClipFailed(true)}
         />
         {clipFailed && mode === 'unlimited' && (
@@ -239,7 +240,7 @@ export function Game({ category, mode, onHome, onHelp }: GameProps) {
       </ol>
 
       {finished && dailyBoard && dailyDate && (
-        <DailyRecap rows={dailyBoard} date={dailyDate} onHome={onHome} />
+        <DailyRecap rows={dailyBoard} date={dailyDate} onHome={onHome} playTheme={theme} />
       )}
       {finished && !dailyBoard && (
         <ResultOverlay

@@ -1,0 +1,1439 @@
+{
+  "mus-satisfaction": {
+    "key": "mus-satisfaction",
+    "decade": "1960s",
+    "title": "(I Can't Get No) Satisfaction",
+    "themeName": "The Rolling Stones",
+    "year": 1965,
+    "aliases": [
+      "satisfaction",
+      "i cant get no satisfaction"
+    ],
+    "q": "Satisfaction Rolling Stones official audio Topic",
+    "hit": {
+      "youtubeId": "MSSxnv1_J2g",
+      "title": "(I Can't Get No) Satisfaction (Mono)",
+      "author": "The Rolling Stones - Topic"
+    }
+  },
+  "mus-paint-it-black": {
+    "key": "mus-paint-it-black",
+    "decade": "1960s",
+    "title": "Paint It, Black",
+    "themeName": "The Rolling Stones",
+    "year": 1966,
+    "aliases": [
+      "paint it black"
+    ],
+    "q": "Paint It Black Rolling Stones official audio Topic",
+    "hit": {
+      "youtubeId": "EBUFtoC2oj4",
+      "title": "Paint It, Black",
+      "author": "The Rolling Stones - Topic"
+    }
+  },
+  "mus-like-rolling": {
+    "key": "mus-like-rolling",
+    "decade": "1960s",
+    "title": "Like a Rolling Stone",
+    "themeName": "Bob Dylan",
+    "year": 1965,
+    "aliases": [],
+    "q": "Like a Rolling Stone Bob Dylan official audio Topic",
+    "hit": {
+      "youtubeId": "IwOfCgkyEj0",
+      "title": "Bob Dylan - Like a Rolling Stone (Official Audio)",
+      "author": "BobDylanVEVO"
+    }
+  },
+  "mus-gimme-shelter": {
+    "key": "mus-gimme-shelter",
+    "decade": "1960s",
+    "title": "Gimme Shelter",
+    "themeName": "The Rolling Stones",
+    "year": 1969,
+    "aliases": [],
+    "q": "Gimme Shelter Rolling Stones official audio Topic",
+    "hit": {
+      "youtubeId": "COqFP9reE4Y",
+      "title": "The Rolling Stones - Gimme Shelter (Official Visualizer)",
+      "author": "ABKCOVEVO"
+    }
+  },
+  "mus-watchtower": {
+    "key": "mus-watchtower",
+    "decade": "1960s",
+    "title": "All Along the Watchtower",
+    "themeName": "Jimi Hendrix",
+    "year": 1968,
+    "aliases": [
+      "watchtower"
+    ],
+    "q": "All Along the Watchtower Jimi Hendrix official audio Topic",
+    "hit": {
+      "youtubeId": "TLV4_xaYynY",
+      "title": "The Jimi Hendrix Experience - All Along The Watchtower (Official Audio)",
+      "author": "JimiHendrixVEVO"
+    }
+  },
+  "mus-purple-haze": {
+    "key": "mus-purple-haze",
+    "decade": "1960s",
+    "title": "Purple Haze",
+    "themeName": "Jimi Hendrix",
+    "year": 1967,
+    "aliases": [],
+    "q": "Purple Haze Jimi Hendrix official audio Topic",
+    "hit": {
+      "youtubeId": "WGoDaYjdfSg",
+      "title": "The Jimi Hendrix Experience - Purple Haze (Official Audio)",
+      "author": "JimiHendrixVEVO"
+    }
+  },
+  "mus-fortunate-son": {
+    "key": "mus-fortunate-son",
+    "decade": "1960s",
+    "title": "Fortunate Son",
+    "themeName": "Creedence Clearwater Revival",
+    "year": 1969,
+    "aliases": [],
+    "q": "Fortunate Son Creedence Clearwater Revival official audio Topic",
+    "hit": {
+      "youtubeId": "3RmQTYLD398",
+      "title": "Fortunate Son",
+      "author": "Creedence Clearwater Revival - Topic"
+    }
+  },
+  "mus-proud-mary": {
+    "key": "mus-proud-mary",
+    "decade": "1960s",
+    "title": "Proud Mary",
+    "themeName": "Creedence Clearwater Revival",
+    "year": 1969,
+    "aliases": [],
+    "q": "Proud Mary Creedence Clearwater Revival official audio Topic",
+    "hit": {
+      "youtubeId": "eOJZULSxDI4",
+      "title": "Proud Mary",
+      "author": "Creedence Clearwater Revival - Topic"
+    }
+  },
+  "mus-born-wild": {
+    "key": "mus-born-wild",
+    "decade": "1960s",
+    "title": "Born to Be Wild",
+    "themeName": "Steppenwolf",
+    "year": 1968,
+    "aliases": [],
+    "q": "Born to Be Wild Steppenwolf official audio Topic",
+    "hit": {
+      "youtubeId": "igvP806798U",
+      "title": "Born To Be Wild (Single Version)",
+      "author": "Steppenwolf - Topic"
+    }
+  },
+  "mus-light-my-fire": {
+    "key": "mus-light-my-fire",
+    "decade": "1960s",
+    "title": "Light My Fire",
+    "themeName": "The Doors",
+    "year": 1967,
+    "aliases": [],
+    "q": "Light My Fire The Doors official audio Topic",
+    "hit": {
+      "youtubeId": "qoX6AKuYWL8",
+      "title": "Light My Fire (2017 Remaster)",
+      "author": "The Doors - Topic"
+    }
+  },
+  "mus-sound-silence": {
+    "key": "mus-sound-silence",
+    "decade": "1960s",
+    "title": "The Sound of Silence",
+    "themeName": "Simon & Garfunkel",
+    "year": 1965,
+    "aliases": [
+      "sound of silence"
+    ],
+    "q": "The Sound of Silence Simon and Garfunkel official audio Topic",
+    "hit": {
+      "youtubeId": "9O9DaZUS_EU",
+      "title": "The Sound of Silence",
+      "author": "Simon & Garfunkel - Topic"
+    }
+  },
+  "mus-mrs-robinson": {
+    "key": "mus-mrs-robinson",
+    "decade": "1960s",
+    "title": "Mrs. Robinson",
+    "themeName": "Simon & Garfunkel",
+    "year": 1968,
+    "aliases": [
+      "mrs robinson"
+    ],
+    "q": "Mrs Robinson Simon and Garfunkel official audio Topic",
+    "hit": {
+      "youtubeId": "9C1BCAgu2I8",
+      "title": "Simon & Garfunkel - Mrs. Robinson (Audio)",
+      "author": "SimonGarfunkelVEVO"
+    }
+  },
+  "mus-my-girl": {
+    "key": "mus-my-girl",
+    "decade": "1960s",
+    "title": "My Girl",
+    "themeName": "The Temptations",
+    "year": 1964,
+    "aliases": [],
+    "q": "My Girl The Temptations official audio Topic",
+    "hit": {
+      "youtubeId": "y3KJ7d2qBoA",
+      "title": "The Temptations - My Girl (Lyric Video)",
+      "author": "TheTemptationsVEVO"
+    }
+  },
+  "mus-grapevine": {
+    "key": "mus-grapevine",
+    "decade": "1960s",
+    "title": "I Heard It Through the Grapevine",
+    "themeName": "Marvin Gaye",
+    "year": 1968,
+    "aliases": [
+      "heard it through the grapevine"
+    ],
+    "q": "I Heard It Through the Grapevine Marvin Gaye official audio Topic",
+    "hit": {
+      "youtubeId": "VWG3npfEoHo",
+      "title": "I Heard It Through The Grapevine (Single Version)",
+      "author": "Marvin Gaye - Topic"
+    }
+  },
+  "mus-want-you-back": {
+    "key": "mus-want-you-back",
+    "decade": "1960s",
+    "title": "I Want You Back",
+    "themeName": "The Jackson 5",
+    "year": 1969,
+    "aliases": [],
+    "q": "I Want You Back Jackson 5 official audio Topic",
+    "hit": {
+      "youtubeId": "UvynvnxZJ3Q",
+      "title": "I Want You Back",
+      "author": "Jackson 5 - Topic"
+    }
+  },
+  "mus-unchained": {
+    "key": "mus-unchained",
+    "decade": "1960s",
+    "title": "Unchained Melody",
+    "themeName": "The Righteous Brothers",
+    "year": 1965,
+    "aliases": [],
+    "q": "Unchained Melody Righteous Brothers official audio Topic",
+    "hit": {
+      "youtubeId": "Zv8czIoAw5w",
+      "title": "Unchained Melody (Remastered)",
+      "author": "The Righteous Brothers - Topic"
+    }
+  },
+  "mus-good-vibrations": {
+    "key": "mus-good-vibrations",
+    "decade": "1960s",
+    "title": "Good Vibrations",
+    "themeName": "The Beach Boys",
+    "year": 1966,
+    "aliases": [],
+    "q": "Good Vibrations Beach Boys official audio Topic",
+    "hit": {
+      "youtubeId": "jkPyB-g3asI",
+      "title": "Good Vibrations",
+      "author": "The Beach Boys - Topic"
+    }
+  },
+  "mus-sweet-caroline": {
+    "key": "mus-sweet-caroline",
+    "decade": "1960s",
+    "title": "Sweet Caroline",
+    "themeName": "Neil Diamond",
+    "year": 1969,
+    "aliases": [],
+    "q": "Sweet Caroline Neil Diamond official audio Topic",
+    "hit": {
+      "youtubeId": "5JfU4PKgmJc",
+      "title": "Sweet Caroline",
+      "author": "Neil Diamond - Topic"
+    }
+  },
+  "mus-space-oddity": {
+    "key": "mus-space-oddity",
+    "decade": "1960s",
+    "title": "Space Oddity",
+    "themeName": "David Bowie",
+    "year": 1969,
+    "aliases": [],
+    "q": "Space Oddity David Bowie official audio Topic",
+    "hit": {
+      "youtubeId": "tRNpjt29n6Y",
+      "title": "Space Oddity (2009 Remaster)",
+      "author": "David Bowie - Topic"
+    }
+  },
+  "mus-suspicious": {
+    "key": "mus-suspicious",
+    "decade": "1960s",
+    "title": "Suspicious Minds",
+    "themeName": "Elvis Presley",
+    "year": 1969,
+    "aliases": [],
+    "q": "Suspicious Minds Elvis Presley official audio Topic",
+    "hit": {
+      "youtubeId": "RxOBOhRECoo",
+      "title": "Elvis Presley - Suspicious Minds (Official Audio)",
+      "author": "ElvisPresleyVEVO"
+    }
+  },
+  "mus-the-chain": {
+    "key": "mus-the-chain",
+    "decade": "1970s",
+    "title": "The Chain",
+    "themeName": "Fleetwood Mac",
+    "year": 1977,
+    "aliases": [],
+    "q": "The Chain Fleetwood Mac official audio Topic",
+    "hit": {
+      "youtubeId": "xwTPvcPYaOo",
+      "title": "Fleetwood Mac - The Chain (Official Audio)",
+      "author": "Fleetwood Mac"
+    }
+  },
+  "mus-dont-stop-fmac": {
+    "key": "mus-dont-stop-fmac",
+    "decade": "1970s",
+    "title": "Don't Stop",
+    "themeName": "Fleetwood Mac",
+    "year": 1977,
+    "aliases": [
+      "dont stop fleetwood"
+    ],
+    "q": "Don't Stop Fleetwood Mac official audio Topic",
+    "hit": {
+      "youtubeId": "0hGhl7ki3HM",
+      "title": "Don't Stop (2004 Remaster)",
+      "author": "Fleetwood Mac - Topic"
+    }
+  },
+  "mus-barracuda": {
+    "key": "mus-barracuda",
+    "decade": "1970s",
+    "title": "Barracuda",
+    "themeName": "Heart",
+    "year": 1977,
+    "aliases": [],
+    "q": "Barracuda Heart official audio Topic",
+    "hit": {
+      "youtubeId": "VdOkQ6THDVw",
+      "title": "Heart - Barracuda (Official Audio)",
+      "author": "HeartVEVO"
+    }
+  },
+  "mus-walk-this-way": {
+    "key": "mus-walk-this-way",
+    "decade": "1970s",
+    "title": "Walk This Way",
+    "themeName": "Aerosmith",
+    "year": 1975,
+    "aliases": [],
+    "q": "Walk This Way Aerosmith official audio Topic",
+    "hit": {
+      "youtubeId": "4c8O2n1Gfto",
+      "title": "Aerosmith - Walk This Way (Audio)",
+      "author": "AerosmithVEVO"
+    }
+  },
+  "mus-sweet-emotion": {
+    "key": "mus-sweet-emotion",
+    "decade": "1970s",
+    "title": "Sweet Emotion",
+    "themeName": "Aerosmith",
+    "year": 1975,
+    "aliases": [],
+    "q": "Sweet Emotion Aerosmith official audio Topic",
+    "hit": {
+      "youtubeId": "bHlbryOTgYM",
+      "title": "Aerosmith - Sweet Emotion (Audio)",
+      "author": "AerosmithVEVO"
+    }
+  },
+  "mus-kashmir": {
+    "key": "mus-kashmir",
+    "decade": "1970s",
+    "title": "Kashmir",
+    "themeName": "Led Zeppelin",
+    "year": 1975,
+    "aliases": [],
+    "q": "Kashmir Led Zeppelin official audio Topic",
+    "hit": {
+      "youtubeId": "ww9484EM2OQ",
+      "title": "Led Zeppelin - Kashmir (Remaster) (Official Audio)",
+      "author": "Led Zeppelin"
+    }
+  },
+  "mus-time-floyd": {
+    "key": "mus-time-floyd",
+    "decade": "1970s",
+    "title": "Time",
+    "themeName": "Pink Floyd",
+    "year": 1973,
+    "aliases": [],
+    "q": "Time Pink Floyd Dark Side official audio Topic",
+    "hit": {
+      "youtubeId": "Qr0-7Ds79zo",
+      "title": "Pink Floyd – Time (Official Audio)",
+      "author": "Pink Floyd"
+    }
+  },
+  "mus-roxanne": {
+    "key": "mus-roxanne",
+    "decade": "1970s",
+    "title": "Roxanne",
+    "themeName": "The Police",
+    "year": 1978,
+    "aliases": [],
+    "q": "Roxanne The Police official audio Topic",
+    "hit": {
+      "youtubeId": "Cdu3a2arXdw",
+      "title": "Roxanne",
+      "author": "The Police - Topic"
+    }
+  },
+  "mus-message-bottle": {
+    "key": "mus-message-bottle",
+    "decade": "1970s",
+    "title": "Message in a Bottle",
+    "themeName": "The Police",
+    "year": 1979,
+    "aliases": [],
+    "q": "Message in a Bottle The Police official audio Topic",
+    "hit": {
+      "youtubeId": "4m3CMTeo-nU",
+      "title": "Message In A Bottle",
+      "author": "The Police - Topic"
+    }
+  },
+  "mus-heart-of-glass": {
+    "key": "mus-heart-of-glass",
+    "decade": "1970s",
+    "title": "Heart of Glass",
+    "themeName": "Blondie",
+    "year": 1979,
+    "aliases": [],
+    "q": "Heart of Glass Blondie official audio Topic",
+    "hit": {
+      "youtubeId": "M6zdLTfH-As",
+      "title": "Heart Of Glass",
+      "author": "Blondie - Topic"
+    }
+  },
+  "mus-aint-sunshine": {
+    "key": "mus-aint-sunshine",
+    "decade": "1970s",
+    "title": "Ain't No Sunshine",
+    "themeName": "Bill Withers",
+    "year": 1971,
+    "aliases": [
+      "aint no sunshine"
+    ],
+    "q": "Ain't No Sunshine Bill Withers official audio Topic",
+    "hit": {
+      "youtubeId": "YuKfiH0Scao",
+      "title": "Bill Withers - Ain't No Sunshine (Official Audio)",
+      "author": "BillWithersVEVO"
+    }
+  },
+  "mus-lets-stay": {
+    "key": "mus-lets-stay",
+    "decade": "1970s",
+    "title": "Let's Stay Together",
+    "themeName": "Al Green",
+    "year": 1972,
+    "aliases": [
+      "lets stay together"
+    ],
+    "q": "Let's Stay Together Al Green official audio Topic",
+    "hit": {
+      "youtubeId": "XXx6RDzR6eM",
+      "title": "Al Green - Let's Stay Together (Official Audio)",
+      "author": "Al Green"
+    }
+  },
+  "mus-lean-on-me": {
+    "key": "mus-lean-on-me",
+    "decade": "1970s",
+    "title": "Lean on Me",
+    "themeName": "Bill Withers",
+    "year": 1972,
+    "aliases": [],
+    "q": "Lean on Me Bill Withers official audio Topic",
+    "hit": {
+      "youtubeId": "fOZ-MySzAac",
+      "title": "Lean on Me",
+      "author": "Bill Withers - Topic"
+    }
+  },
+  "mus-american-pie": {
+    "key": "mus-american-pie",
+    "decade": "1970s",
+    "title": "American Pie",
+    "themeName": "Don McLean",
+    "year": 1971,
+    "aliases": [],
+    "q": "American Pie Don McLean official audio Topic",
+    "hit": {
+      "youtubeId": "bETXDOrmIiM",
+      "title": "American Pie (Single Version)",
+      "author": "Don McLean - Topic"
+    }
+  },
+  "mus-bennie": {
+    "key": "mus-bennie",
+    "decade": "1970s",
+    "title": "Bennie and the Jets",
+    "themeName": "Elton John",
+    "year": 1974,
+    "aliases": [
+      "benny and the jets"
+    ],
+    "q": "Bennie and the Jets Elton John official audio Topic",
+    "hit": {
+      "youtubeId": "LO6vBPe8Zig",
+      "title": "Bennie And The Jets",
+      "author": "Elton John - Topic"
+    }
+  },
+  "mus-shout-tears": {
+    "key": "mus-shout-tears",
+    "decade": "1980s",
+    "title": "Shout",
+    "themeName": "Tears for Fears",
+    "year": 1985,
+    "aliases": [],
+    "q": "Shout Tears for Fears official audio Topic",
+    "hit": {
+      "youtubeId": "kek1EWf6OVQ",
+      "title": "Shout (U.S. Single Version)",
+      "author": "Tears For Fears - Topic"
+    }
+  },
+  "mus-everybody-rule": {
+    "key": "mus-everybody-rule",
+    "decade": "1980s",
+    "title": "Everybody Wants to Rule the World",
+    "themeName": "Tears for Fears",
+    "year": 1985,
+    "aliases": [],
+    "q": "Everybody Wants to Rule the World Tears for Fears official audio Topic",
+    "hit": {
+      "youtubeId": "aGCdLKXNF3w",
+      "title": "Tears For Fears - Everybody Wants To Rule The World (Official Music Video)",
+      "author": "TearsForFearsVEVO"
+    }
+  },
+  "mus-karma-chameleon": {
+    "key": "mus-karma-chameleon",
+    "decade": "1980s",
+    "title": "Karma Chameleon",
+    "themeName": "Culture Club",
+    "year": 1983,
+    "aliases": [],
+    "q": "Karma Chameleon Culture Club official audio Topic",
+    "hit": {
+      "youtubeId": "h5WA79F4UCs",
+      "title": "Karma Chameleon",
+      "author": "Culture Club - Topic"
+    }
+  },
+  "mus-time-after": {
+    "key": "mus-time-after",
+    "decade": "1980s",
+    "title": "Time After Time",
+    "themeName": "Cyndi Lauper",
+    "year": 1984,
+    "aliases": [],
+    "q": "Time After Time Cyndi Lauper official video VEVO",
+    "hit": {
+      "youtubeId": "VdQY7BusJNU",
+      "title": "Cyndi Lauper - Time After Time (Official HD Video)",
+      "author": "CyndiLauperVEVO"
+    }
+  },
+  "mus-material-girl": {
+    "key": "mus-material-girl",
+    "decade": "1980s",
+    "title": "Material Girl",
+    "themeName": "Madonna",
+    "year": 1984,
+    "aliases": [],
+    "q": "Material Girl Madonna official video VEVO",
+    "hit": {
+      "youtubeId": "6p-lDYPR2P8",
+      "title": "Madonna - Material Girl (Official Video) [HD]",
+      "author": "Madonna"
+    }
+  },
+  "mus-alone-heart": {
+    "key": "mus-alone-heart",
+    "decade": "1980s",
+    "title": "Alone",
+    "themeName": "Heart",
+    "year": 1987,
+    "aliases": [],
+    "q": "Alone Heart official audio Topic",
+    "hit": {
+      "youtubeId": "DIJ_oxrMZOM",
+      "title": "Alone",
+      "author": "Heart - Topic"
+    }
+  },
+  "mus-kickstart": {
+    "key": "mus-kickstart",
+    "decade": "1980s",
+    "title": "Kickstart My Heart",
+    "themeName": "Mötley Crüe",
+    "year": 1989,
+    "aliases": [
+      "kickstart my heart"
+    ],
+    "q": "Kickstart My Heart Motley Crue official video",
+    "hit": {
+      "youtubeId": "CmXWkMlKFkI",
+      "title": "Mötley Crüe - Kickstart My Heart (Official Music Video)",
+      "author": "MotleyCrueVEVO"
+    }
+  },
+  "mus-faithfully": {
+    "key": "mus-faithfully",
+    "decade": "1980s",
+    "title": "Faithfully",
+    "themeName": "Journey",
+    "year": 1983,
+    "aliases": [],
+    "q": "Faithfully Journey official audio Topic",
+    "hit": {
+      "youtubeId": "YalgKfrOdsI",
+      "title": "Faithfully (2024 Remaster)",
+      "author": "Journey - Topic"
+    }
+  },
+  "mus-separate-ways": {
+    "key": "mus-separate-ways",
+    "decade": "1980s",
+    "title": "Separate Ways (Worlds Apart)",
+    "themeName": "Journey",
+    "year": 1983,
+    "aliases": [
+      "separate ways"
+    ],
+    "q": "Separate Ways Journey official audio Topic",
+    "hit": {
+      "youtubeId": "uH64qV71uUQ",
+      "title": "Separate Ways (Worlds Apart) [2023 Remaster]",
+      "author": "Journey - Topic"
+    }
+  },
+  "mus-summer-69": {
+    "key": "mus-summer-69",
+    "decade": "1980s",
+    "title": "Summer of '69",
+    "themeName": "Bryan Adams",
+    "year": 1984,
+    "aliases": [
+      "summer of 69"
+    ],
+    "q": "Summer of 69 Bryan Adams official video VEVO",
+    "hit": {
+      "youtubeId": "9f06QZCVUHg",
+      "title": "Bryan Adams - Summer Of 69 (Official Music Video)",
+      "author": "Bryan Adams"
+    }
+  },
+  "mus-safety-dance": {
+    "key": "mus-safety-dance",
+    "decade": "1980s",
+    "title": "The Safety Dance",
+    "themeName": "Men Without Hats",
+    "year": 1982,
+    "aliases": [
+      "safety dance"
+    ],
+    "q": "The Safety Dance Men Without Hats official audio Topic",
+    "hit": {
+      "youtubeId": "_Mm7c7vGCGU",
+      "title": "The Safety Dance (Extended Dance Version)",
+      "author": "Men Without Hats - Topic"
+    }
+  },
+  "mus-here-i-go": {
+    "key": "mus-here-i-go",
+    "decade": "1980s",
+    "title": "Here I Go Again",
+    "themeName": "Whitesnake",
+    "year": 1987,
+    "aliases": [],
+    "q": "Here I Go Again Whitesnake official video",
+    "hit": {
+      "youtubeId": "WyF8RHM1OCg",
+      "title": "Whitesnake - Here I Go Again '87 (Official Music Video)",
+      "author": "Whitesnake TV"
+    }
+  },
+  "mus-come-on-eileen": {
+    "key": "mus-come-on-eileen",
+    "decade": "1980s",
+    "title": "Come On Eileen",
+    "themeName": "Dexys Midnight Runners",
+    "year": 1982,
+    "aliases": [],
+    "q": "Come On Eileen Dexys Midnight Runners official audio Topic",
+    "hit": {
+      "youtubeId": "6BODDyZRF6A",
+      "title": "Dexys Midnight Runners, Kevin Rowland - Come On Eileen (1982 Version)",
+      "author": "DexysMidnightRunVEVO"
+    }
+  },
+  "mus-dont-you-want": {
+    "key": "mus-dont-you-want",
+    "decade": "1980s",
+    "title": "Don't You Want Me",
+    "themeName": "The Human League",
+    "year": 1981,
+    "aliases": [
+      "dont you want me"
+    ],
+    "q": "Don't You Want Me Human League official audio Topic",
+    "hit": {
+      "youtubeId": "dcZjXy-_Fcc",
+      "title": "Don't You Want Me",
+      "author": "The Human League - Topic"
+    }
+  },
+  "mus-still-havent": {
+    "key": "mus-still-havent",
+    "decade": "1980s",
+    "title": "I Still Haven't Found What I'm Looking For",
+    "themeName": "U2",
+    "year": 1987,
+    "aliases": [
+      "i still havent found"
+    ],
+    "q": "I Still Haven't Found What I'm Looking For U2 official audio Topic",
+    "hit": {
+      "youtubeId": "neG5xgZbHOg",
+      "title": "I Still Haven't Found What I'm Looking For",
+      "author": "U2 - Topic"
+    }
+  },
+  "mus-streets-no-name": {
+    "key": "mus-streets-no-name",
+    "decade": "1980s",
+    "title": "Where the Streets Have No Name",
+    "themeName": "U2",
+    "year": 1987,
+    "aliases": [],
+    "q": "Where the Streets Have No Name U2 official audio Topic",
+    "hit": {
+      "youtubeId": "WfunypXsBO4",
+      "title": "Where The Streets Have No Name (Remastered)",
+      "author": "U2 - Topic"
+    }
+  },
+  "mus-dock-of-bay": {
+    "key": "mus-dock-of-bay",
+    "decade": "1960s",
+    "title": "(Sittin' On) The Dock of the Bay",
+    "themeName": "Otis Redding",
+    "year": 1968,
+    "aliases": [
+      "dock of the bay",
+      "sittin on the dock of the bay"
+    ],
+    "q": "Dock of the Bay Otis Redding official audio Topic",
+    "hit": {
+      "youtubeId": "7C-VscEQugk",
+      "title": "(Sittin' On) the Dock of the Bay [Mono]",
+      "author": "Otis Redding - Topic"
+    }
+  },
+  "mus-stand-by-me": {
+    "key": "mus-stand-by-me",
+    "decade": "1960s",
+    "title": "Stand by Me",
+    "themeName": "Ben E. King",
+    "year": 1961,
+    "aliases": [
+      "stand by me"
+    ],
+    "q": "Stand by Me Ben E King official audio Topic",
+    "hit": {
+      "youtubeId": "pKtLNYNWbBw",
+      "title": "Stand By Me",
+      "author": "Ben E. King - Topic"
+    }
+  },
+  "mus-wonderful-world": {
+    "key": "mus-wonderful-world",
+    "decade": "1960s",
+    "title": "What a Wonderful World",
+    "themeName": "Louis Armstrong",
+    "year": 1967,
+    "aliases": [
+      "wonderful world"
+    ],
+    "q": "What a Wonderful World Louis Armstrong official audio Topic",
+    "hit": {
+      "youtubeId": "rBrd_3VMC3c",
+      "title": "Louis Armstrong - What A Wonderful World (Official Video)",
+      "author": "LouisArmstrongVEVO"
+    }
+  },
+  "mus-house-rising": {
+    "key": "mus-house-rising",
+    "decade": "1960s",
+    "title": "The House of the Rising Sun",
+    "themeName": "The Animals",
+    "year": 1964,
+    "aliases": [
+      "house of the rising sun"
+    ],
+    "q": "House of the Rising Sun The Animals official audio Topic",
+    "hit": {
+      "youtubeId": "AEuFaRBGDcw",
+      "title": "House Of The Rising Sun",
+      "author": "The Animals - Topic"
+    }
+  },
+  "mus-killer-queen": {
+    "key": "mus-killer-queen",
+    "decade": "1970s",
+    "title": "Killer Queen",
+    "themeName": "Queen",
+    "year": 1974,
+    "aliases": [],
+    "q": "Killer Queen Queen official audio Topic",
+    "hit": {
+      "youtubeId": "9K-Jmg93Xj8",
+      "title": "Queen - Killer Queen (Official Lyric Video)",
+      "author": "Queen Official"
+    }
+  },
+  "mus-champions": {
+    "key": "mus-champions",
+    "decade": "1970s",
+    "title": "We Are the Champions",
+    "themeName": "Queen",
+    "year": 1977,
+    "aliases": [],
+    "q": "We Are the Champions Queen official audio Topic",
+    "hit": {
+      "youtubeId": "lxHuY6DgSJQ",
+      "title": "We Are The Champions",
+      "author": "Queen - Topic"
+    }
+  },
+  "mus-somebody-love": {
+    "key": "mus-somebody-love",
+    "decade": "1970s",
+    "title": "Somebody to Love",
+    "themeName": "Queen",
+    "year": 1976,
+    "aliases": [],
+    "q": "Somebody to Love Queen official audio Topic",
+    "hit": {
+      "youtubeId": "fveszT2DWfU",
+      "title": "Somebody To Love",
+      "author": "Queen - Topic"
+    }
+  },
+  "mus-landslide": {
+    "key": "mus-landslide",
+    "decade": "1970s",
+    "title": "Landslide",
+    "themeName": "Fleetwood Mac",
+    "year": 1975,
+    "aliases": [],
+    "q": "Landslide Fleetwood Mac official audio Topic",
+    "hit": {
+      "youtubeId": "mXonGAEPQp8",
+      "title": "Landslide (2004 Remaster)",
+      "author": "Fleetwood Mac - Topic"
+    }
+  },
+  "mus-layla": {
+    "key": "mus-layla",
+    "decade": "1970s",
+    "title": "Layla",
+    "themeName": "Derek and the Dominos",
+    "year": 1970,
+    "aliases": [],
+    "q": "Layla Derek and the Dominos official audio Topic",
+    "hit": {
+      "youtubeId": "TngViNw2pOo",
+      "title": "Layla",
+      "author": "Derek & The Dominos - Topic"
+    }
+  },
+  "mus-smoke-water": {
+    "key": "mus-smoke-water",
+    "decade": "1970s",
+    "title": "Smoke on the Water",
+    "themeName": "Deep Purple",
+    "year": 1972,
+    "aliases": [],
+    "q": "Smoke on the Water Deep Purple official audio Topic",
+    "hit": {
+      "youtubeId": "3pVQj2v7tBI",
+      "title": "Smoke on the Water (2024 Remaster)",
+      "author": "Deep Purple - Topic"
+    }
+  },
+  "mus-how-deep": {
+    "key": "mus-how-deep",
+    "decade": "1970s",
+    "title": "How Deep Is Your Love",
+    "themeName": "Bee Gees",
+    "year": 1977,
+    "aliases": [],
+    "q": "How Deep Is Your Love Bee Gees official audio Topic",
+    "hit": {
+      "youtubeId": "lQkB4i0KQa8",
+      "title": "How Deep Is Your Love",
+      "author": "Bee Gees - Topic"
+    }
+  },
+  "mus-night-fever": {
+    "key": "mus-night-fever",
+    "decade": "1970s",
+    "title": "Night Fever",
+    "themeName": "Bee Gees",
+    "year": 1977,
+    "aliases": [],
+    "q": "Night Fever Bee Gees official audio Topic",
+    "hit": {
+      "youtubeId": "Lc8uj8eId7E",
+      "title": "Night Fever (From \"Saturday Night Fever\" Soundtrack)",
+      "author": "Bee Gees - Topic"
+    }
+  },
+  "mus-life-on-mars": {
+    "key": "mus-life-on-mars",
+    "decade": "1970s",
+    "title": "Life on Mars?",
+    "themeName": "David Bowie",
+    "year": 1971,
+    "aliases": [
+      "life on mars"
+    ],
+    "q": "Life on Mars David Bowie official audio Topic",
+    "hit": {
+      "youtubeId": "4ZKqbPZ6tug",
+      "title": "Life On Mars?",
+      "author": "David Bowie - Topic"
+    }
+  },
+  "mus-runnin-devil": {
+    "key": "mus-runnin-devil",
+    "decade": "1970s",
+    "title": "Runnin' with the Devil",
+    "themeName": "Van Halen",
+    "year": 1978,
+    "aliases": [
+      "running with the devil"
+    ],
+    "q": "Runnin with the Devil Van Halen official audio Topic",
+    "hit": {
+      "youtubeId": "u-fJAn6IrRU",
+      "title": "Runnin' with the Devil",
+      "author": "Van Halen - Topic"
+    }
+  },
+  "mus-take-breath": {
+    "key": "mus-take-breath",
+    "decade": "1980s",
+    "title": "Take My Breath Away",
+    "themeName": "Berlin",
+    "year": 1986,
+    "aliases": [],
+    "q": "Take My Breath Away Berlin official audio Topic",
+    "hit": {
+      "youtubeId": "2509z0knTSk",
+      "title": "Take My Breath Away",
+      "author": "Berlin - Topic"
+    }
+  },
+  "mus-changes-bowie": {
+    "key": "mus-changes-bowie",
+    "decade": "1970s",
+    "title": "Changes",
+    "themeName": "David Bowie",
+    "year": 1971,
+    "aliases": [],
+    "q": "Changes David Bowie official audio Topic",
+    "hit": {
+      "youtubeId": "WcrPy1kzzaY",
+      "title": "Changes (2014 Remaster)",
+      "author": "David Bowie - Topic"
+    }
+  },
+  "mus-rhiannon": {
+    "key": "mus-rhiannon",
+    "decade": "1970s",
+    "title": "Rhiannon",
+    "themeName": "Fleetwood Mac",
+    "year": 1975,
+    "aliases": [],
+    "q": "Rhiannon Fleetwood Mac official audio Topic",
+    "hit": {
+      "youtubeId": "0xGPi-Al3zQ",
+      "title": "Rhiannon",
+      "author": "Fleetwood Mac - Topic"
+    }
+  },
+  "mus-maggie-may": {
+    "key": "mus-maggie-may",
+    "decade": "1970s",
+    "title": "Maggie May",
+    "themeName": "Rod Stewart",
+    "year": 1971,
+    "aliases": [],
+    "q": "Maggie May Rod Stewart official audio Topic",
+    "hit": {
+      "youtubeId": "jubOWUlkxuk",
+      "title": "Maggie May (Remastered Version)",
+      "author": "Rod Stewart - Topic"
+    }
+  },
+  "mus-sir-duke": {
+    "key": "mus-sir-duke",
+    "decade": "1970s",
+    "title": "Sir Duke",
+    "themeName": "Stevie Wonder",
+    "year": 1976,
+    "aliases": [],
+    "q": "Sir Duke Stevie Wonder official audio Topic",
+    "hit": {
+      "youtubeId": "Lp1wVzvqXfA",
+      "title": "Sir Duke",
+      "author": "Stevie Wonder - Topic"
+    }
+  },
+  "mus-hungry-wolf": {
+    "key": "mus-hungry-wolf",
+    "decade": "1980s",
+    "title": "Hungry Like the Wolf",
+    "themeName": "Duran Duran",
+    "year": 1982,
+    "aliases": [],
+    "q": "Hungry Like the Wolf Duran Duran official audio Topic",
+    "hit": {
+      "youtubeId": "yLrF5j7up9Q",
+      "title": "Hungry Like the Wolf (2001 Remaster)",
+      "author": "Duran Duran - Topic"
+    }
+  },
+  "mus-never-gonna": {
+    "key": "mus-never-gonna",
+    "decade": "1980s",
+    "title": "Never Gonna Give You Up",
+    "themeName": "Rick Astley",
+    "year": 1987,
+    "aliases": [],
+    "q": "Never Gonna Give You Up Rick Astley official audio Topic",
+    "hit": {
+      "youtubeId": "3BFTio5296w",
+      "title": "Never Gonna Give You Up (2022 Remaster)",
+      "author": "Rick Astley - Topic"
+    }
+  },
+  "mus-heaven-earth": {
+    "key": "mus-heaven-earth",
+    "decade": "1980s",
+    "title": "Heaven Is a Place on Earth",
+    "themeName": "Belinda Carlisle",
+    "year": 1987,
+    "aliases": [],
+    "q": "Heaven Is a Place on Earth Belinda Carlisle official video VEVO",
+    "hit": {
+      "youtubeId": "NOGEyBeoBGM",
+      "title": "Belinda Carlisle - Heaven Is A Place On Earth (Official Music Video)",
+      "author": "BelindaCarlisleVEVO"
+    }
+  },
+  "mus-wanted-dead": {
+    "key": "mus-wanted-dead",
+    "decade": "1980s",
+    "title": "Wanted Dead or Alive",
+    "themeName": "Bon Jovi",
+    "year": 1986,
+    "aliases": [],
+    "q": "Wanted Dead or Alive Bon Jovi official audio Topic",
+    "hit": null
+  },
+  "mus-anyway-want": {
+    "key": "mus-anyway-want",
+    "decade": "1980s",
+    "title": "Any Way You Want It",
+    "themeName": "Journey",
+    "year": 1980,
+    "aliases": [],
+    "q": "Any Way You Want It Journey official audio Topic",
+    "hit": {
+      "youtubeId": "kLDVTfQGDe4",
+      "title": "Any Way You Want It (2024 Remaster)",
+      "author": "Journey - Topic"
+    }
+  },
+  "mus-panama": {
+    "key": "mus-panama",
+    "decade": "1980s",
+    "title": "Panama",
+    "themeName": "Van Halen",
+    "year": 1984,
+    "aliases": [],
+    "q": "Panama Van Halen official video",
+    "hit": {
+      "youtubeId": "fuKDBPw8wQA",
+      "title": "Van Halen - Panama (Official Music Video)",
+      "author": "Van Halen"
+    }
+  },
+  "mus-99-red": {
+    "key": "mus-99-red",
+    "decade": "1980s",
+    "title": "99 Red Balloons",
+    "themeName": "Nena",
+    "year": 1983,
+    "aliases": [
+      "99 luftballons",
+      "99 red balloons"
+    ],
+    "q": "99 Red Balloons Nena official audio Topic",
+    "hit": {
+      "youtubeId": "TMSlTQmDLx4",
+      "title": "99 Luftballons",
+      "author": "Nena - Topic"
+    }
+  },
+  "mus-west-end": {
+    "key": "mus-west-end",
+    "decade": "1980s",
+    "title": "West End Girls",
+    "themeName": "Pet Shop Boys",
+    "year": 1985,
+    "aliases": [],
+    "q": "West End Girls Pet Shop Boys official audio Topic",
+    "hit": {
+      "youtubeId": "Y0KQNn3aL4Q",
+      "title": "West End Girls (2018 Remaster)",
+      "author": "Pet Shop Boys - Topic"
+    }
+  },
+  "mus-final-countdown": {
+    "key": "mus-final-countdown",
+    "decade": "1980s",
+    "title": "The Final Countdown",
+    "themeName": "Europe",
+    "year": 1986,
+    "aliases": [
+      "final countdown"
+    ],
+    "q": "The Final Countdown Europe official audio Topic",
+    "hit": {
+      "youtubeId": "4hj8M8XZpis",
+      "title": "The Final Countdown",
+      "author": "EUROPE - Topic"
+    }
+  },
+  "mus-brown-eyed": {
+    "key": "mus-brown-eyed",
+    "decade": "1960s",
+    "title": "Brown Eyed Girl",
+    "themeName": "Van Morrison",
+    "year": 1967,
+    "aliases": [],
+    "q": "Brown Eyed Girl Van Morrison official audio Topic",
+    "hit": {
+      "youtubeId": "UfmkgQRmmeE",
+      "title": "Van Morrison - Brown Eyed Girl (Official Audio)",
+      "author": "VanMorrisonVEVO"
+    }
+  },
+  "mus-california-dreamin": {
+    "key": "mus-california-dreamin",
+    "decade": "1960s",
+    "title": "California Dreamin'",
+    "themeName": "The Mamas & the Papas",
+    "year": 1965,
+    "aliases": [
+      "california dreamin"
+    ],
+    "q": "California Dreamin Mamas and the Papas official audio Topic",
+    "hit": {
+      "youtubeId": "f7ztKV_BJyo",
+      "title": "California Dreamin' (Mono Version)",
+      "author": "The Mamas & The Papas - Topic"
+    }
+  },
+  "mus-for-what-its": {
+    "key": "mus-for-what-its",
+    "decade": "1960s",
+    "title": "For What It's Worth",
+    "themeName": "Buffalo Springfield",
+    "year": 1966,
+    "aliases": [
+      "for what its worth"
+    ],
+    "q": "For What It's Worth Buffalo Springfield official audio Topic",
+    "hit": {
+      "youtubeId": "80_39eAx3z8",
+      "title": "Buffalo Springfield - For What It's Worth (Official Audio)",
+      "author": "RHINO"
+    }
+  },
+  "mus-you-really-got": {
+    "key": "mus-you-really-got",
+    "decade": "1960s",
+    "title": "You Really Got Me",
+    "themeName": "The Kinks",
+    "year": 1964,
+    "aliases": [],
+    "q": "You Really Got Me The Kinks official audio Topic",
+    "hit": {
+      "youtubeId": "fTTsY-oz6Go",
+      "title": "The Kinks - You Really Got Me (Official Audio)",
+      "author": "The Kinks"
+    }
+  },
+  "mus-cant-hurry-love": {
+    "key": "mus-cant-hurry-love",
+    "decade": "1960s",
+    "title": "You Can't Hurry Love",
+    "themeName": "The Supremes",
+    "year": 1966,
+    "aliases": [
+      "you cant hurry love"
+    ],
+    "q": "You Can't Hurry Love The Supremes official audio Topic",
+    "hit": {
+      "youtubeId": "nq_TX5ZR0rU",
+      "title": "You Can't Hurry Love (Mono)",
+      "author": "The Supremes - Topic"
+    }
+  },
+  "mus-stop-in-name": {
+    "key": "mus-stop-in-name",
+    "decade": "1960s",
+    "title": "Stop! In the Name of Love",
+    "themeName": "The Supremes",
+    "year": 1965,
+    "aliases": [
+      "stop in the name of love"
+    ],
+    "q": "Stop In the Name of Love The Supremes official audio Topic",
+    "hit": {
+      "youtubeId": "9JiS02O4fEk",
+      "title": "Stop! In The Name Of Love",
+      "author": "The Supremes - Topic"
+    }
+  },
+  "mus-i-got-you": {
+    "key": "mus-i-got-you",
+    "decade": "1960s",
+    "title": "I Got You (I Feel Good)",
+    "themeName": "James Brown",
+    "year": 1965,
+    "aliases": [
+      "i feel good",
+      "i got you"
+    ],
+    "q": "I Got You I Feel Good James Brown official audio Topic",
+    "hit": {
+      "youtubeId": "inNTZTINTtM",
+      "title": "I Got You (I Feel Good)",
+      "author": "James Brown - Topic"
+    }
+  },
+  "mus-help-beatles": {
+    "key": "mus-help-beatles",
+    "decade": "1960s",
+    "title": "Help!",
+    "themeName": "The Beatles",
+    "year": 1965,
+    "aliases": [
+      "help"
+    ],
+    "q": "Help The Beatles official audio Topic",
+    "hit": {
+      "youtubeId": "N4KvafPbauw",
+      "title": "Help! (Remastered 2015)",
+      "author": "The Beatles - Topic"
+    }
+  },
+  "mus-youre-so-vain": {
+    "key": "mus-youre-so-vain",
+    "decade": "1970s",
+    "title": "You're So Vain",
+    "themeName": "Carly Simon",
+    "year": 1972,
+    "aliases": [
+      "youre so vain"
+    ],
+    "q": "You're So Vain Carly Simon official audio Topic",
+    "hit": {
+      "youtubeId": "-GoJQxAxEfU",
+      "title": "You're So Vain (2015 Remaster)",
+      "author": "Carly Simon - Topic"
+    }
+  },
+  "mus-crocodile-rock": {
+    "key": "mus-crocodile-rock",
+    "decade": "1970s",
+    "title": "Crocodile Rock",
+    "themeName": "Elton John",
+    "year": 1972,
+    "aliases": [],
+    "q": "Crocodile Rock Elton John official audio Topic",
+    "hit": {
+      "youtubeId": "75r0nQu-hMs",
+      "title": "Crocodile Rock",
+      "author": "Elton John - Topic"
+    }
+  },
+  "mus-my-sharona": {
+    "key": "mus-my-sharona",
+    "decade": "1970s",
+    "title": "My Sharona",
+    "themeName": "The Knack",
+    "year": 1979,
+    "aliases": [],
+    "q": "My Sharona The Knack official audio Topic",
+    "hit": {
+      "youtubeId": "OXk2wK819IA",
+      "title": "My Sharona",
+      "author": "The Knack - Topic"
+    }
+  },
+  "mus-who-are-you": {
+    "key": "mus-who-are-you",
+    "decade": "1970s",
+    "title": "Who Are You",
+    "themeName": "The Who",
+    "year": 1978,
+    "aliases": [],
+    "q": "Who Are You The Who official audio Topic",
+    "hit": {
+      "youtubeId": "LYb_nqU_43w",
+      "title": "Who Are You",
+      "author": "The Who - Topic"
+    }
+  },
+  "mus-dust-in-wind": {
+    "key": "mus-dust-in-wind",
+    "decade": "1970s",
+    "title": "Dust in the Wind",
+    "themeName": "Kansas",
+    "year": 1977,
+    "aliases": [],
+    "q": "Dust in the Wind Kansas official audio Topic",
+    "hit": {
+      "youtubeId": "zVokojoF_lY",
+      "title": "Dust in the Wind",
+      "author": "Kansas - Topic"
+    }
+  },
+  "mus-total-eclipse": {
+    "key": "mus-total-eclipse",
+    "decade": "1980s",
+    "title": "Total Eclipse of the Heart",
+    "themeName": "Bonnie Tyler",
+    "year": 1983,
+    "aliases": [],
+    "q": "Total Eclipse of the Heart Bonnie Tyler official audio Topic",
+    "hit": {
+      "youtubeId": "LSYGIljR6sQ",
+      "title": "Bonnie Tyler - Turn Around (Total Eclipse Of The Heart Official Audio)",
+      "author": "bonnietylerVEVO"
+    }
+  },
+  "mus-walk-egyptian": {
+    "key": "mus-walk-egyptian",
+    "decade": "1980s",
+    "title": "Walk Like an Egyptian",
+    "themeName": "The Bangles",
+    "year": 1986,
+    "aliases": [],
+    "q": "Walk Like an Egyptian The Bangles official audio Topic",
+    "hit": {
+      "youtubeId": "-tZ-iH_pkSo",
+      "title": "Walk Like an Egyptian",
+      "author": "The Bangles - Topic"
+    }
+  },
+  "mus-love-shack": {
+    "key": "mus-love-shack",
+    "decade": "1980s",
+    "title": "Love Shack",
+    "themeName": "The B-52s",
+    "year": 1989,
+    "aliases": [],
+    "q": "Love Shack The B-52s official audio Topic",
+    "hit": {
+      "youtubeId": "9SOryJvTAGs",
+      "title": "The B-52's - Love Shack (Official Music Video)",
+      "author": "RHINO"
+    }
+  },
+  "mus-spin-me-round": {
+    "key": "mus-spin-me-round",
+    "decade": "1980s",
+    "title": "You Spin Me Round (Like a Record)",
+    "themeName": "Dead or Alive",
+    "year": 1984,
+    "aliases": [
+      "you spin me round",
+      "spin me right round"
+    ],
+    "q": "You Spin Me Round Dead or Alive official audio Topic",
+    "hit": {
+      "youtubeId": "rc6vowZjWOs",
+      "title": "You Spin Me Round (Like a Record)",
+      "author": "Dead Or Alive - Topic"
+    }
+  },
+  "mus-sledgehammer": {
+    "key": "mus-sledgehammer",
+    "decade": "1980s",
+    "title": "Sledgehammer",
+    "themeName": "Peter Gabriel",
+    "year": 1986,
+    "aliases": [],
+    "q": "Sledgehammer Peter Gabriel official audio Topic",
+    "hit": {
+      "youtubeId": "D6I9MD7IExY",
+      "title": "Sledgehammer",
+      "author": "Peter Gabriel - Topic"
+    }
+  },
+  "mus-know-what-love": {
+    "key": "mus-know-what-love",
+    "decade": "1980s",
+    "title": "I Want to Know What Love Is",
+    "themeName": "Foreigner",
+    "year": 1984,
+    "aliases": [],
+    "q": "I Want to Know What Love Is Foreigner official audio Topic",
+    "hit": {
+      "youtubeId": "qVOd3umzelg",
+      "title": "I Want to Know What Love Is (2017 Remaster)",
+      "author": "Foreigner - Topic"
+    }
+  }
+}

@@ -25,7 +25,7 @@ export function HowToPlay({ onClose }: HowToPlayProps) {
         <ol className="space-y-3 text-sm leading-relaxed text-cream/90">
           <li>
             <span className="font-semibold text-movie">1.</span> Pick a category — TV Shows, Anime,
-            Movies, or Video Games.
+            Movies, Video Games, Jingles, or Music.
           </li>
           <li>
             <span className="font-semibold text-movie">2.</span> Hit play. You only get a short
@@ -33,7 +33,8 @@ export function HowToPlay({ onClose }: HowToPlayProps) {
           </li>
           <li>
             <span className="font-semibold text-movie">3.</span> Type the specific title — Halo:
-            Combat Evolved, not just Halo. The list will suggest answers as you go.
+            Combat Evolved, not just Halo. Jingles want the brand. Music wants the song — type
+            an artist to see every track of theirs. The list will suggest answers as you go.
           </li>
           <li>
             <span className="font-semibold text-movie">4.</span> A miss or a skip plays more from
@@ -56,7 +57,7 @@ export function HowToPlay({ onClose }: HowToPlayProps) {
           Daily is one puzzle per category, with a new track at midnight ET. This computer or
           phone remembers your guesses if you close the tab. A different device is its own game.
           Unlimited randomizes so you can play as much as you want. The answer is the specific
-          title of that show, film, or game.
+          title of that show, film, game, brand, or song.
         </p>
       </div>
     </div>

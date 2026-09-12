@@ -1,4 +1,4 @@
-export const CATEGORY_IDS = ['tv', 'anime', 'movie', 'game'] as const
+export const CATEGORY_IDS = ['tv', 'anime', 'movie', 'game', 'jingle', 'music'] as const
 
 export type CategoryId = (typeof CATEGORY_IDS)[number]
 

@@ -1,10 +1,11 @@
 import { useEffect, useState, type CSSProperties } from 'react'
-import { artworkFor, youtubeArtworkFallback } from '../lib/artwork.ts'
+import { playbackVolume } from '../data/categories.ts'
 import { MAX_GUESSES } from '../lib/clips.ts'
 import { easternDateKey, formatCountdown, nextEasternMidnight } from '../lib/daily.ts'
 import { dailyShareText, shareOrCopy } from '../lib/share.ts'
 import type { CategoryMeta, GameStats, GuessDist, GuessEntry, Theme } from '../types.ts'
 import { GuessBars } from './GuessBars.tsx'
+import { ResultTrack } from './ResultTrack.tsx'
 
 type ResultOverlayProps = {
   theme: Theme
@@ -44,7 +45,6 @@ export function ResultOverlay({
   onHome,
 }: ResultOverlayProps) {
   const [showVideo, setShowVideo] = useState(true)
-  const [art, setArt] = useState<string | null>(null)
   const [shareStatus, setShareStatus] = useState<'idle' | 'shared' | 'copied'>('idle')
   const [untilReset, setUntilReset] = useState(() =>
     formatCountdown(nextEasternMidnight().getTime() - Date.now()),
@@ -56,17 +56,6 @@ export function ResultOverlay({
     const id = window.setInterval(tick, 1000)
     return () => window.clearInterval(id)
   }, [daily])
-
-  useEffect(() => {
-    let cancelled = false
-    setArt(null)
-    void artworkFor(theme).then((url) => {
-      if (!cancelled) setArt(url)
-    })
-    return () => {
-      cancelled = true
-    }
-  }, [theme])
 
   async function share() {
     const text = daily
@@ -127,37 +116,21 @@ export function ResultOverlay({
         </p>
 
         {showVideo && (
-          <div className="relative mt-4 overflow-hidden rounded-xl border border-line bg-ink">
+          <div className="relative">
             <button
               type="button"
               onClick={() => setShowVideo(false)}
-              className="absolute top-2 right-2 z-10 grid h-8 w-8 place-items-center rounded-full bg-ink/80 text-cream hover:bg-ink"
-              aria-label="Close video"
+              className="absolute top-6 right-2 z-10 grid h-8 w-8 place-items-center rounded-full bg-ink/80 text-cream hover:bg-ink"
+              aria-label="Stop track"
             >
               ✕
             </button>
-            <a
-              href={`https://www.youtube.com/watch?v=${theme.youtubeId}&t=${Math.floor(theme.start)}`}
-              target="_blank"
-              rel="noreferrer"
-              className="relative block aspect-video w-full"
-            >
-              {art && (
-                <img
-                  src={art}
-                  alt={theme.title}
-                  className="absolute inset-0 h-full w-full object-cover object-[center_20%]"
-                  onError={(event) => {
-                    const fallback = youtubeArtworkFallback(theme.youtubeId)
-                    if (event.currentTarget.src !== fallback) event.currentTarget.src = fallback
-                  }}
-                />
-              )}
-              <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/45 to-ink/10" />
-              <span className="absolute inset-x-0 bottom-0 px-3 pb-3 text-center text-sm text-cream underline-offset-4 hover:underline">
-                Watch the official clip on YouTube
-              </span>
-            </a>
+            <ResultTrack
+              youtubeId={theme.youtubeId}
+              start={theme.start}
+              title={theme.title}
+              volume={playbackVolume(theme.category)}
+            />
           </div>
         )}
 

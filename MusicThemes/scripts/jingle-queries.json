@@ -1,0 +1,6323 @@
+[
+  {
+    "key": "jing-mcdonalds-lovin",
+    "category": "jingle",
+    "title": "McDonald's",
+    "themeName": "I'm Lovin' It",
+    "year": 2003,
+    "aliases": [
+      "mcdonalds",
+      "im lovin it",
+      "i m lovin it"
+    ],
+    "q": "I'm Lovin It McDonald's Justin Timberlake Topic official"
+  },
+  {
+    "key": "jing-mcdonalds-break",
+    "category": "jingle",
+    "title": "McDonald's",
+    "themeName": "You Deserve a Break Today",
+    "year": 1971,
+    "aliases": [
+      "mcdonalds",
+      "you deserve a break today"
+    ],
+    "q": "You Deserve a Break Today McDonald's official Topic"
+  },
+  {
+    "key": "jing-mcdonalds-patties",
+    "category": "jingle",
+    "title": "McDonald's",
+    "themeName": "Two All Beef Patties",
+    "year": 1975,
+    "aliases": [
+      "mcdonalds",
+      "two all beef patties"
+    ],
+    "q": "Two All Beef Patties McDonald's official Topic"
+  },
+  {
+    "key": "jing-bk-have-it",
+    "category": "jingle",
+    "title": "Burger King",
+    "themeName": "Have It Your Way",
+    "year": 1974,
+    "aliases": [
+      "have it your way"
+    ],
+    "q": "Have It Your Way Burger King official Topic"
+  },
+  {
+    "key": "jing-bk-your-way",
+    "category": "jingle",
+    "title": "Burger King",
+    "themeName": "Be Your Way",
+    "year": 2014,
+    "aliases": [
+      "be your way"
+    ],
+    "q": "Burger King Be Your Way official commercial"
+  },
+  {
+    "key": "jing-wendys-wheres",
+    "category": "jingle",
+    "title": "Wendy's",
+    "themeName": "Where's the Beef?",
+    "year": 1984,
+    "aliases": [
+      "wendys",
+      "wheres the beef"
+    ],
+    "q": "Where's the Beef Wendy's official Topic"
+  },
+  {
+    "key": "jing-taco-bell-bong",
+    "category": "jingle",
+    "title": "Taco Bell",
+    "themeName": "Taco Bell Bong",
+    "year": 1997,
+    "aliases": [
+      "yo quiero taco bell"
+    ],
+    "q": "Taco Bell bong official Topic jingle"
+  },
+  {
+    "key": "jing-kfc-finger",
+    "category": "jingle",
+    "title": "KFC",
+    "themeName": "Finger Lickin' Good",
+    "year": 1956,
+    "aliases": [
+      "kentucky fried chicken",
+      "finger lickin good"
+    ],
+    "q": "KFC Finger Lickin Good official Topic"
+  },
+  {
+    "key": "jing-pizza-hut",
+    "category": "jingle",
+    "title": "Pizza Hut",
+    "themeName": "Putt-Putt to the Pizza Hut",
+    "year": 1965,
+    "aliases": [
+      "pizzahut"
+    ],
+    "q": "Pizza Hut jingle official Topic"
+  },
+  {
+    "key": "jing-subway-five",
+    "category": "jingle",
+    "title": "Subway",
+    "themeName": "$5 Footlong",
+    "year": 2008,
+    "aliases": [
+      "five dollar footlong",
+      "5 footlong"
+    ],
+    "q": "Subway 5 dollar footlong official jingle Topic"
+  },
+  {
+    "key": "jing-chickfila",
+    "category": "jingle",
+    "title": "Chick-fil-A",
+    "themeName": "Eat Mor Chikin",
+    "year": 1995,
+    "aliases": [
+      "chick fil a",
+      "eat more chicken",
+      "eat mor chikin"
+    ],
+    "q": "Chick-fil-A Eat Mor Chikin official"
+  },
+  {
+    "key": "jing-sonic",
+    "category": "jingle",
+    "title": "Sonic",
+    "themeName": "Sonic America's Drive-In",
+    "year": 1990,
+    "aliases": [
+      "sonic drive in"
+    ],
+    "q": "Sonic Drive-In official jingle Topic"
+  },
+  {
+    "key": "jing-arbys",
+    "category": "jingle",
+    "title": "Arby's",
+    "themeName": "We Have the Meats",
+    "year": 2014,
+    "aliases": [
+      "arbys",
+      "we have the meats"
+    ],
+    "q": "Arby's We Have the Meats official"
+  },
+  {
+    "key": "jing-dq",
+    "category": "jingle",
+    "title": "Dairy Queen",
+    "themeName": "DQ Something Different",
+    "year": 2000,
+    "aliases": [
+      "dq"
+    ],
+    "q": "Dairy Queen official jingle Topic"
+  },
+  {
+    "key": "jing-jack",
+    "category": "jingle",
+    "title": "Jack in the Box",
+    "themeName": "Jack's Back",
+    "year": 1994,
+    "aliases": [
+      "jack in the box"
+    ],
+    "q": "Jack in the Box official jingle Topic"
+  },
+  {
+    "key": "jing-popeyes",
+    "category": "jingle",
+    "title": "Popeyes",
+    "themeName": "Love That Chicken",
+    "year": 1980,
+    "aliases": [
+      "popeyes chicken",
+      "love that chicken from popeyes"
+    ],
+    "q": "Love That Chicken from Popeyes official Topic"
+  },
+  {
+    "key": "jing-dominos",
+    "category": "jingle",
+    "title": "Domino's",
+    "themeName": "Oh Yes We Did",
+    "year": 2009,
+    "aliases": [
+      "dominos",
+      "dominos pizza"
+    ],
+    "q": "Domino's Pizza official jingle Topic"
+  },
+  {
+    "key": "jing-little-caesars",
+    "category": "jingle",
+    "title": "Little Caesars",
+    "themeName": "Pizza Pizza",
+    "year": 1979,
+    "aliases": [
+      "little caesars pizza pizza"
+    ],
+    "q": "Little Caesars Pizza Pizza official Topic"
+  },
+  {
+    "key": "jing-papajohns",
+    "category": "jingle",
+    "title": "Papa John's",
+    "themeName": "Better Ingredients Better Pizza",
+    "year": 1995,
+    "aliases": [
+      "papa johns"
+    ],
+    "q": "Papa John's Better Ingredients official"
+  },
+  {
+    "key": "jing-coke-hilltop",
+    "category": "jingle",
+    "title": "Coca-Cola",
+    "themeName": "I'd Like to Buy the World a Coke",
+    "year": 1971,
+    "aliases": [
+      "coke",
+      "id like to buy the world a coke",
+      "id like to teach the world to sing"
+    ],
+    "q": "I'd Like to Buy the World a Coke official Topic"
+  },
+  {
+    "key": "jing-coke-real",
+    "category": "jingle",
+    "title": "Coca-Cola",
+    "themeName": "It's the Real Thing",
+    "year": 1969,
+    "aliases": [
+      "coke",
+      "its the real thing"
+    ],
+    "q": "Coca-Cola It's the Real Thing official Topic"
+  },
+  {
+    "key": "jing-coke-taste",
+    "category": "jingle",
+    "title": "Coca-Cola",
+    "themeName": "Taste the Feeling",
+    "year": 2016,
+    "aliases": [
+      "coke"
+    ],
+    "q": "Coca-Cola Taste the Feeling official Topic"
+  },
+  {
+    "key": "jing-pepsi-generation",
+    "category": "jingle",
+    "title": "Pepsi",
+    "themeName": "The Pepsi Generation",
+    "year": 1963,
+    "aliases": [
+      "youre in the pepsi generation"
+    ],
+    "q": "Pepsi Generation official jingle Topic"
+  },
+  {
+    "key": "jing-pepsi-choice",
+    "category": "jingle",
+    "title": "Pepsi",
+    "themeName": "The Choice of a New Generation",
+    "year": 1984,
+    "aliases": [],
+    "q": "Pepsi Choice of a New Generation official Topic"
+  },
+  {
+    "key": "jing-drpepper",
+    "category": "jingle",
+    "title": "Dr Pepper",
+    "themeName": "Be a Pepper",
+    "year": 1977,
+    "aliases": [
+      "dr pepper",
+      "im a pepper"
+    ],
+    "q": "I'm a Pepper Dr Pepper official Topic"
+  },
+  {
+    "key": "jing-sprite",
+    "category": "jingle",
+    "title": "Sprite",
+    "themeName": "Obey Your Thirst",
+    "year": 1994,
+    "aliases": [],
+    "q": "Sprite Obey Your Thirst official Topic"
+  },
+  {
+    "key": "jing-mtn-dew",
+    "category": "jingle",
+    "title": "Mountain Dew",
+    "themeName": "Do the Dew",
+    "year": 1990,
+    "aliases": [
+      "mtn dew",
+      "do the dew"
+    ],
+    "q": "Mountain Dew Do the Dew official Topic"
+  },
+  {
+    "key": "jing-7up",
+    "category": "jingle",
+    "title": "7UP",
+    "themeName": "The Uncola",
+    "year": 1967,
+    "aliases": [
+      "7 up",
+      "seven up",
+      "uncola"
+    ],
+    "q": "7UP Uncola official jingle Topic"
+  },
+  {
+    "key": "jing-fanta",
+    "category": "jingle",
+    "title": "Fanta",
+    "themeName": "Wanta Fanta",
+    "year": 2002,
+    "aliases": [
+      "wanta fanta"
+    ],
+    "q": "Wanta Fanta official Topic"
+  },
+  {
+    "key": "jing-redbull",
+    "category": "jingle",
+    "title": "Red Bull",
+    "themeName": "Gives You Wings",
+    "year": 1997,
+    "aliases": [
+      "redbull",
+      "red bull gives you wings"
+    ],
+    "q": "Red Bull Gives You Wings official Topic"
+  },
+  {
+    "key": "jing-gatorade",
+    "category": "jingle",
+    "title": "Gatorade",
+    "themeName": "Is It In You",
+    "year": 1997,
+    "aliases": [
+      "is it in you"
+    ],
+    "q": "Gatorade Is It In You official Topic"
+  },
+  {
+    "key": "jing-allstate",
+    "category": "jingle",
+    "title": "Allstate",
+    "themeName": "You're in Good Hands",
+    "year": 1950,
+    "aliases": [
+      "youre in good hands",
+      "good hands"
+    ],
+    "q": "Allstate You're in Good Hands official Topic"
+  },
+  {
+    "key": "jing-statefarm",
+    "category": "jingle",
+    "title": "State Farm",
+    "themeName": "Like a Good Neighbor",
+    "year": 1971,
+    "aliases": [
+      "like a good neighbor state farm is there"
+    ],
+    "q": "Like a Good Neighbor State Farm official Topic"
+  },
+  {
+    "key": "jing-statefarm-magic",
+    "category": "jingle",
+    "title": "State Farm",
+    "themeName": "Magic Jingle",
+    "year": 2011,
+    "aliases": [
+      "state farm jingle",
+      "jake from state farm"
+    ],
+    "q": "State Farm magic jingle official Weezer Topic"
+  },
+  {
+    "key": "jing-geico",
+    "category": "jingle",
+    "title": "GEICO",
+    "themeName": "Fifteen Minutes Could Save You Fifteen Percent",
+    "year": 1999,
+    "aliases": [
+      "geico",
+      "15 minutes could save you 15 percent"
+    ],
+    "q": "GEICO 15 minutes official jingle Topic"
+  },
+  {
+    "key": "jing-nationwide",
+    "category": "jingle",
+    "title": "Nationwide",
+    "themeName": "Nationwide Is On Your Side",
+    "year": 1965,
+    "aliases": [
+      "nationwide is on your side"
+    ],
+    "q": "Nationwide is on your side official Topic"
+  },
+  {
+    "key": "jing-progressive",
+    "category": "jingle",
+    "title": "Progressive",
+    "themeName": "Flo",
+    "year": 2008,
+    "aliases": [
+      "progressive insurance"
+    ],
+    "q": "Progressive Insurance official jingle Flo"
+  },
+  {
+    "key": "jing-farmers",
+    "category": "jingle",
+    "title": "Farmers Insurance",
+    "themeName": "We Are Farmers",
+    "year": 2010,
+    "aliases": [
+      "farmers",
+      "we are farmers bum ba dum"
+    ],
+    "q": "We Are Farmers official jingle Topic"
+  },
+  {
+    "key": "jing-liberty",
+    "category": "jingle",
+    "title": "Liberty Mutual",
+    "themeName": "Liberty Mutual Theme",
+    "year": 2008,
+    "aliases": [
+      "liberty mutual",
+      "only pay for what you need"
+    ],
+    "q": "Liberty Mutual official jingle Topic"
+  },
+  {
+    "key": "jing-aflac",
+    "category": "jingle",
+    "title": "Aflac",
+    "themeName": "Aflac Duck",
+    "year": 2000,
+    "aliases": [
+      "aflac duck"
+    ],
+    "q": "Aflac duck official jingle Topic"
+  },
+  {
+    "key": "jing-kitkat",
+    "category": "jingle",
+    "title": "Kit Kat",
+    "themeName": "Gimme a Break",
+    "year": 1981,
+    "aliases": [
+      "kitkat",
+      "give me a break"
+    ],
+    "q": "Gimme a Break Kit Kat official Topic"
+  },
+  {
+    "key": "jing-oscar-mayer",
+    "category": "jingle",
+    "title": "Oscar Mayer",
+    "themeName": "I Wish I Were an Oscar Mayer Wiener",
+    "year": 1963,
+    "aliases": [
+      "oscar mayer wiener",
+      "oscar meyer"
+    ],
+    "q": "Oscar Mayer Wiener jingle official Topic"
+  },
+  {
+    "key": "jing-oscar-bologna",
+    "category": "jingle",
+    "title": "Oscar Mayer",
+    "themeName": "My Bologna Has a First Name",
+    "year": 1973,
+    "aliases": [
+      "my bologna has a first name"
+    ],
+    "q": "My bologna has a first name Oscar Mayer Topic"
+  },
+  {
+    "key": "jing-folgers",
+    "category": "jingle",
+    "title": "Folgers",
+    "themeName": "The Best Part of Wakin' Up",
+    "year": 1984,
+    "aliases": [
+      "best part of waking up",
+      "folgers in your cup"
+    ],
+    "q": "The Best Part of Wakin Up Folgers official Topic"
+  },
+  {
+    "key": "jing-maxwell",
+    "category": "jingle",
+    "title": "Maxwell House",
+    "themeName": "Good to the Last Drop",
+    "year": 1915,
+    "aliases": [],
+    "q": "Maxwell House Good to the Last Drop official Topic"
+  },
+  {
+    "key": "jing-meowmix",
+    "category": "jingle",
+    "title": "Meow Mix",
+    "themeName": "Meow Meow Meow Meow",
+    "year": 1970,
+    "aliases": [
+      "meow mix"
+    ],
+    "q": "Meow Mix jingle official Topic"
+  },
+  {
+    "key": "jing-bandaid",
+    "category": "jingle",
+    "title": "Band-Aid",
+    "themeName": "I Am Stuck on Band-Aid",
+    "year": 1975,
+    "aliases": [
+      "bandaid",
+      "stuck on band aid"
+    ],
+    "q": "I am stuck on Band-Aid official Topic"
+  },
+  {
+    "key": "jing-toysrus",
+    "category": "jingle",
+    "title": "Toys \"R\" Us",
+    "themeName": "I Don't Wanna Grow Up",
+    "year": 1982,
+    "aliases": [
+      "toys r us",
+      "toysrus",
+      "i dont wanna grow up"
+    ],
+    "q": "I don't wanna grow up Toys R Us official Topic"
+  },
+  {
+    "key": "jing-intel",
+    "category": "jingle",
+    "title": "Intel",
+    "themeName": "Intel Bong",
+    "year": 1994,
+    "aliases": [
+      "intel inside"
+    ],
+    "q": "Intel Inside bong official Topic jingle"
+  },
+  {
+    "key": "jing-nbc",
+    "category": "jingle",
+    "title": "NBC",
+    "themeName": "NBC Chimes",
+    "year": 1929,
+    "aliases": [
+      "nbc chimes"
+    ],
+    "q": "NBC chimes official Topic"
+  },
+  {
+    "key": "jing-doublemint",
+    "category": "jingle",
+    "title": "Doublemint",
+    "themeName": "Double Your Pleasure",
+    "year": 1960,
+    "aliases": [
+      "wrigley doublemint"
+    ],
+    "q": "Doublemint gum jingle official Topic"
+  },
+  {
+    "key": "jing-juicyfruit",
+    "category": "jingle",
+    "title": "Juicy Fruit",
+    "themeName": "The Taste Is Gonna Move Ya",
+    "year": 1980,
+    "aliases": [
+      "juicy fruit"
+    ],
+    "q": "Juicy Fruit gum jingle official Topic"
+  },
+  {
+    "key": "jing-alkaseltzer",
+    "category": "jingle",
+    "title": "Alka-Seltzer",
+    "themeName": "Plop Plop Fizz Fizz",
+    "year": 1976,
+    "aliases": [
+      "alka seltzer",
+      "plop plop fizz fizz"
+    ],
+    "q": "Plop Plop Fizz Fizz Alka-Seltzer official Topic"
+  },
+  {
+    "key": "jing-ricearoni",
+    "category": "jingle",
+    "title": "Rice-A-Roni",
+    "themeName": "The San Francisco Treat",
+    "year": 1961,
+    "aliases": [
+      "rice a roni"
+    ],
+    "q": "Rice-A-Roni San Francisco Treat official Topic"
+  },
+  {
+    "key": "jing-chevy-rock",
+    "category": "jingle",
+    "title": "Chevrolet",
+    "themeName": "Like a Rock",
+    "year": 1991,
+    "aliases": [
+      "chevy",
+      "like a rock"
+    ],
+    "q": "Chevrolet Like a Rock Bob Seger official Topic"
+  },
+  {
+    "key": "jing-chevy-heartbeat",
+    "category": "jingle",
+    "title": "Chevrolet",
+    "themeName": "Heartbeat of America",
+    "year": 1986,
+    "aliases": [
+      "chevy",
+      "the heartbeat of america"
+    ],
+    "q": "Chevrolet Heartbeat of America official Topic"
+  },
+  {
+    "key": "jing-chevy-baseball",
+    "category": "jingle",
+    "title": "Chevrolet",
+    "themeName": "Baseball, Hot Dogs, Apple Pie and Chevrolet",
+    "year": 1975,
+    "aliases": [
+      "chevy"
+    ],
+    "q": "Baseball hot dogs apple pie Chevrolet official Topic"
+  },
+  {
+    "key": "jing-toyota",
+    "category": "jingle",
+    "title": "Toyota",
+    "themeName": "Oh What a Feeling",
+    "year": 1975,
+    "aliases": [
+      "oh what a feeling toyota"
+    ],
+    "q": "Oh What a Feeling Toyota official Topic"
+  },
+  {
+    "key": "jing-honda",
+    "category": "jingle",
+    "title": "Honda",
+    "themeName": "The Honda Way",
+    "year": 1980,
+    "aliases": [],
+    "q": "Honda official jingle Topic"
+  },
+  {
+    "key": "jing-ford-tough",
+    "category": "jingle",
+    "title": "Ford",
+    "themeName": "Built Ford Tough",
+    "year": 1979,
+    "aliases": [
+      "built ford tough"
+    ],
+    "q": "Built Ford Tough official Topic"
+  },
+  {
+    "key": "jing-ford-have-you",
+    "category": "jingle",
+    "title": "Ford",
+    "themeName": "Have You Driven a Ford Lately",
+    "year": 1981,
+    "aliases": [],
+    "q": "Have You Driven a Ford Lately official Topic"
+  },
+  {
+    "key": "jing-bmw",
+    "category": "jingle",
+    "title": "BMW",
+    "themeName": "The Ultimate Driving Machine",
+    "year": 1975,
+    "aliases": [],
+    "q": "BMW Ultimate Driving Machine official"
+  },
+  {
+    "key": "jing-vw",
+    "category": "jingle",
+    "title": "Volkswagen",
+    "themeName": "Drivers Wanted",
+    "year": 1995,
+    "aliases": [
+      "vw"
+    ],
+    "q": "Volkswagen Drivers Wanted official jingle"
+  },
+  {
+    "key": "jing-nissan",
+    "category": "jingle",
+    "title": "Nissan",
+    "themeName": "Shift",
+    "year": 2002,
+    "aliases": [],
+    "q": "Nissan Shift official jingle Topic"
+  },
+  {
+    "key": "jing-jeep",
+    "category": "jingle",
+    "title": "Jeep",
+    "themeName": "Walk On",
+    "year": 2000,
+    "aliases": [],
+    "q": "Jeep official jingle Topic"
+  },
+  {
+    "key": "jing-harley",
+    "category": "jingle",
+    "title": "Harley-Davidson",
+    "themeName": "Harley-Davidson Theme",
+    "year": 1980,
+    "aliases": [
+      "harley davidson"
+    ],
+    "q": "Harley-Davidson official theme Topic"
+  },
+  {
+    "key": "jing-michelin",
+    "category": "jingle",
+    "title": "Michelin",
+    "themeName": "Michelin Man",
+    "year": 1970,
+    "aliases": [
+      "bibendum"
+    ],
+    "q": "Michelin official jingle Topic"
+  },
+  {
+    "key": "jing-snickers",
+    "category": "jingle",
+    "title": "Snickers",
+    "themeName": "You're Not You When You're Hungry",
+    "year": 2010,
+    "aliases": [
+      "youre not you when youre hungry"
+    ],
+    "q": "Snickers You're Not You When You're Hungry official"
+  },
+  {
+    "key": "jing-mms",
+    "category": "jingle",
+    "title": "M&M's",
+    "themeName": "Melts in Your Mouth",
+    "year": 1954,
+    "aliases": [
+      "m and ms",
+      "mms",
+      "melts in your mouth not in your hands"
+    ],
+    "q": "M&M's melts in your mouth official Topic"
+  },
+  {
+    "key": "jing-reeses",
+    "category": "jingle",
+    "title": "Reese's",
+    "themeName": "Two Great Tastes",
+    "year": 1970,
+    "aliases": [
+      "reeses",
+      "reeses pieces"
+    ],
+    "q": "Reese's two great tastes official Topic"
+  },
+  {
+    "key": "jing-twix",
+    "category": "jingle",
+    "title": "Twix",
+    "themeName": "Try Both Try Both",
+    "year": 2012,
+    "aliases": [
+      "left twix right twix"
+    ],
+    "q": "Twix official jingle Topic"
+  },
+  {
+    "key": "jing-skittles",
+    "category": "jingle",
+    "title": "Skittles",
+    "themeName": "Taste the Rainbow",
+    "year": 1994,
+    "aliases": [],
+    "q": "Skittles Taste the Rainbow official Topic"
+  },
+  {
+    "key": "jing-starburst",
+    "category": "jingle",
+    "title": "Starburst",
+    "themeName": "Unexplainably Juicy",
+    "year": 2000,
+    "aliases": [],
+    "q": "Starburst official jingle Topic"
+  },
+  {
+    "key": "jing-oreo",
+    "category": "jingle",
+    "title": "Oreo",
+    "themeName": "Wonderfilled",
+    "year": 2013,
+    "aliases": [],
+    "q": "Oreo Wonderfilled official Topic"
+  },
+  {
+    "key": "jing-lucky-charms",
+    "category": "jingle",
+    "title": "Lucky Charms",
+    "themeName": "They're Magically Delicious",
+    "year": 1964,
+    "aliases": [
+      "luckycharms",
+      "magically delicious"
+    ],
+    "q": "Lucky Charms magically delicious official Topic"
+  },
+  {
+    "key": "jing-frosted-flakes",
+    "category": "jingle",
+    "title": "Frosted Flakes",
+    "themeName": "They're Grrreat",
+    "year": 1952,
+    "aliases": [
+      "tony the tiger",
+      "frosted flakes"
+    ],
+    "q": "Frosted Flakes they're grrreat official Topic"
+  },
+  {
+    "key": "jing-cheerios",
+    "category": "jingle",
+    "title": "Cheerios",
+    "themeName": "The One and Only Cheerios",
+    "year": 1950,
+    "aliases": [],
+    "q": "Cheerios official jingle Topic"
+  },
+  {
+    "key": "jing-rice-krispies",
+    "category": "jingle",
+    "title": "Rice Krispies",
+    "themeName": "Snap Crackle Pop",
+    "year": 1932,
+    "aliases": [
+      "snap crackle pop"
+    ],
+    "q": "Rice Krispies Snap Crackle Pop official Topic"
+  },
+  {
+    "key": "jing-cocoa-puffs",
+    "category": "jingle",
+    "title": "Cocoa Puffs",
+    "themeName": "I'm Cuckoo for Cocoa Puffs",
+    "year": 1963,
+    "aliases": [
+      "cuckoo for cocoa puffs"
+    ],
+    "q": "I'm cuckoo for Cocoa Puffs official Topic"
+  },
+  {
+    "key": "jing-trix",
+    "category": "jingle",
+    "title": "Trix",
+    "themeName": "Silly Rabbit Trix Are for Kids",
+    "year": 1954,
+    "aliases": [
+      "trix are for kids"
+    ],
+    "q": "Trix are for kids official Topic"
+  },
+  {
+    "key": "jing-froot-loops",
+    "category": "jingle",
+    "title": "Froot Loops",
+    "themeName": "Follow My Nose",
+    "year": 1963,
+    "aliases": [
+      "fruit loops"
+    ],
+    "q": "Froot Loops Toucan Sam official Topic"
+  },
+  {
+    "key": "jing-capn",
+    "category": "jingle",
+    "title": "Cap'n Crunch",
+    "themeName": "Cap'n Crunch Theme",
+    "year": 1963,
+    "aliases": [
+      "captain crunch"
+    ],
+    "q": "Cap'n Crunch official jingle Topic"
+  },
+  {
+    "key": "jing-wheaties",
+    "category": "jingle",
+    "title": "Wheaties",
+    "themeName": "Breakfast of Champions",
+    "year": 1933,
+    "aliases": [],
+    "q": "Wheaties Breakfast of Champions official Topic"
+  },
+  {
+    "key": "jing-heinz",
+    "category": "jingle",
+    "title": "Heinz",
+    "themeName": "Anticipation",
+    "year": 1970,
+    "aliases": [
+      "heinz ketchup"
+    ],
+    "q": "Heinz ketchup Anticipation official Topic"
+  },
+  {
+    "key": "jing-campbells",
+    "category": "jingle",
+    "title": "Campbell's",
+    "themeName": "Mm Mm Good",
+    "year": 1935,
+    "aliases": [
+      "campbells",
+      "mmm good"
+    ],
+    "q": "Campbell's soup mm mm good official Topic"
+  },
+  {
+    "key": "jing-kraft",
+    "category": "jingle",
+    "title": "Kraft",
+    "themeName": "Kraft Macaroni and Cheese",
+    "year": 1980,
+    "aliases": [
+      "kraft mac and cheese"
+    ],
+    "q": "Kraft Macaroni and Cheese official jingle Topic"
+  },
+  {
+    "key": "jing-velveeta",
+    "category": "jingle",
+    "title": "Velveeta",
+    "themeName": "Velveeta Shells and Cheese",
+    "year": 1984,
+    "aliases": [],
+    "q": "Velveeta official jingle Topic"
+  },
+  {
+    "key": "jing-jif",
+    "category": "jingle",
+    "title": "Jif",
+    "themeName": "Choosy Mothers Choose Jif",
+    "year": 1960,
+    "aliases": [
+      "choosy moms choose jif"
+    ],
+    "q": "Choosy mothers choose Jif official Topic"
+  },
+  {
+    "key": "jing-skippy",
+    "category": "jingle",
+    "title": "Skippy",
+    "themeName": "Skippy Peanut Butter",
+    "year": 1980,
+    "aliases": [],
+    "q": "Skippy peanut butter official jingle Topic"
+  },
+  {
+    "key": "jing-nutella",
+    "category": "jingle",
+    "title": "Nutella",
+    "themeName": "Wake Up to Nutella",
+    "year": 2010,
+    "aliases": [],
+    "q": "Nutella official jingle Topic"
+  },
+  {
+    "key": "jing-eggo",
+    "category": "jingle",
+    "title": "Eggo",
+    "themeName": "L'Eggo My Eggo",
+    "year": 1972,
+    "aliases": [
+      "leggo my eggo"
+    ],
+    "q": "L'Eggo My Eggo official Topic"
+  },
+  {
+    "key": "jing-pillsbury",
+    "category": "jingle",
+    "title": "Pillsbury",
+    "themeName": "Nothin' Says Lovin'",
+    "year": 1965,
+    "aliases": [
+      "pillsbury doughboy"
+    ],
+    "q": "Pillsbury Nothin Says Lovin official Topic"
+  },
+  {
+    "key": "jing-jello",
+    "category": "jingle",
+    "title": "Jell-O",
+    "themeName": "Watch It Wiggle",
+    "year": 1980,
+    "aliases": [
+      "jello"
+    ],
+    "q": "Jell-O official jingle Topic"
+  },
+  {
+    "key": "jing-coolwhip",
+    "category": "jingle",
+    "title": "Cool Whip",
+    "themeName": "Cool Whip Theme",
+    "year": 1970,
+    "aliases": [
+      "coolwhip"
+    ],
+    "q": "Cool Whip official jingle Topic"
+  },
+  {
+    "key": "jing-doritos",
+    "category": "jingle",
+    "title": "Doritos",
+    "themeName": "Eat the Heat",
+    "year": 1990,
+    "aliases": [],
+    "q": "Doritos official jingle Topic"
+  },
+  {
+    "key": "jing-cheetos",
+    "category": "jingle",
+    "title": "Cheetos",
+    "themeName": "It Ain't Easy Being Cheesy",
+    "year": 1980,
+    "aliases": [
+      "chester cheetah"
+    ],
+    "q": "Cheetos official jingle Topic"
+  },
+  {
+    "key": "jing-lays",
+    "category": "jingle",
+    "title": "Lay's",
+    "themeName": "Betcha Can't Eat Just One",
+    "year": 1963,
+    "aliases": [
+      "lays",
+      "betcha cant eat just one"
+    ],
+    "q": "Lay's betcha can't eat just one official Topic"
+  },
+  {
+    "key": "jing-pringles",
+    "category": "jingle",
+    "title": "Pringles",
+    "themeName": "Once You Pop",
+    "year": 1980,
+    "aliases": [
+      "once you pop you cant stop"
+    ],
+    "q": "Pringles Once You Pop official Topic"
+  },
+  {
+    "key": "jing-goldfish",
+    "category": "jingle",
+    "title": "Goldfish",
+    "themeName": "The Snack That Smiles Back",
+    "year": 1997,
+    "aliases": [],
+    "q": "Goldfish the snack that smiles back official Topic"
+  },
+  {
+    "key": "jing-ritz",
+    "category": "jingle",
+    "title": "Ritz",
+    "themeName": "Put a Little Ritz",
+    "year": 1980,
+    "aliases": [],
+    "q": "Ritz crackers official jingle Topic"
+  },
+  {
+    "key": "jing-tide",
+    "category": "jingle",
+    "title": "Tide",
+    "themeName": "Tide's In Dirt's Out",
+    "year": 1950,
+    "aliases": [],
+    "q": "Tide official jingle Topic"
+  },
+  {
+    "key": "jing-gain",
+    "category": "jingle",
+    "title": "Gain",
+    "themeName": "Gain Scent",
+    "year": 2000,
+    "aliases": [],
+    "q": "Gain laundry official jingle Topic"
+  },
+  {
+    "key": "jing-downy",
+    "category": "jingle",
+    "title": "Downy",
+    "themeName": "April Fresh",
+    "year": 1970,
+    "aliases": [],
+    "q": "Downy April Fresh official Topic"
+  },
+  {
+    "key": "jing-dawn",
+    "category": "jingle",
+    "title": "Dawn",
+    "themeName": "Dawn Takes Grease Out",
+    "year": 1973,
+    "aliases": [],
+    "q": "Dawn dish soap official jingle Topic"
+  },
+  {
+    "key": "jing-mrclean",
+    "category": "jingle",
+    "title": "Mr. Clean",
+    "themeName": "Mr. Clean Theme",
+    "year": 1958,
+    "aliases": [
+      "mr clean"
+    ],
+    "q": "Mr. Clean jingle official Topic"
+  },
+  {
+    "key": "jing-clorox",
+    "category": "jingle",
+    "title": "Clorox",
+    "themeName": "Clorox Bleach",
+    "year": 1970,
+    "aliases": [],
+    "q": "Clorox official jingle Topic"
+  },
+  {
+    "key": "jing-windex",
+    "category": "jingle",
+    "title": "Windex",
+    "themeName": "Shine On",
+    "year": 1980,
+    "aliases": [],
+    "q": "Windex official jingle Topic"
+  },
+  {
+    "key": "jing-febreze",
+    "category": "jingle",
+    "title": "Febreze",
+    "themeName": "It's a Breath of Fresh Air",
+    "year": 1998,
+    "aliases": [
+      "febreeze"
+    ],
+    "q": "Febreze official jingle Topic"
+  },
+  {
+    "key": "jing-charmin",
+    "category": "jingle",
+    "title": "Charmin",
+    "themeName": "Please Don't Squeeze the Charmin",
+    "year": 1964,
+    "aliases": [
+      "mr whipple"
+    ],
+    "q": "Please don't squeeze the Charmin official Topic"
+  },
+  {
+    "key": "jing-bounty",
+    "category": "jingle",
+    "title": "Bounty",
+    "themeName": "The Quicker Picker Upper",
+    "year": 1971,
+    "aliases": [
+      "quicker picker upper"
+    ],
+    "q": "Bounty quicker picker upper official Topic"
+  },
+  {
+    "key": "jing-kleenex",
+    "category": "jingle",
+    "title": "Kleenex",
+    "themeName": "Kleenex Theme",
+    "year": 1980,
+    "aliases": [],
+    "q": "Kleenex official jingle Topic"
+  },
+  {
+    "key": "jing-oldspice",
+    "category": "jingle",
+    "title": "Old Spice",
+    "themeName": "The Man Your Man Could Smell Like",
+    "year": 2010,
+    "aliases": [
+      "old spice",
+      "look at your man"
+    ],
+    "q": "Old Spice man your man could smell like official"
+  },
+  {
+    "key": "jing-axe",
+    "category": "jingle",
+    "title": "Axe",
+    "themeName": "Axe Effect",
+    "year": 2002,
+    "aliases": [
+      "lynx"
+    ],
+    "q": "Axe Effect official jingle Topic"
+  },
+  {
+    "key": "jing-gillette",
+    "category": "jingle",
+    "title": "Gillette",
+    "themeName": "The Best a Man Can Get",
+    "year": 1989,
+    "aliases": [],
+    "q": "Gillette The Best a Man Can Get official Topic"
+  },
+  {
+    "key": "jing-secret",
+    "category": "jingle",
+    "title": "Secret",
+    "themeName": "Strong Enough for a Man",
+    "year": 1970,
+    "aliases": [],
+    "q": "Secret deodorant official jingle Topic"
+  },
+  {
+    "key": "jing-dove",
+    "category": "jingle",
+    "title": "Dove",
+    "themeName": "Dove Campaign for Real Beauty",
+    "year": 2004,
+    "aliases": [],
+    "q": "Dove official jingle Topic"
+  },
+  {
+    "key": "jing-crest",
+    "category": "jingle",
+    "title": "Crest",
+    "themeName": "Look Ma No Cavities",
+    "year": 1958,
+    "aliases": [
+      "look ma no cavities"
+    ],
+    "q": "Crest Look Ma No Cavities official Topic"
+  },
+  {
+    "key": "jing-colgate",
+    "category": "jingle",
+    "title": "Colgate",
+    "themeName": "Colgate Toothpaste",
+    "year": 1970,
+    "aliases": [],
+    "q": "Colgate official jingle Topic"
+  },
+  {
+    "key": "jing-listerine",
+    "category": "jingle",
+    "title": "Listerine",
+    "themeName": "Kills Germs That Cause Bad Breath",
+    "year": 1970,
+    "aliases": [],
+    "q": "Listerine official jingle Topic"
+  },
+  {
+    "key": "jing-mentos",
+    "category": "jingle",
+    "title": "Mentos",
+    "themeName": "The Freshmaker",
+    "year": 1992,
+    "aliases": [
+      "mentos freshmaker"
+    ],
+    "q": "Mentos the Freshmaker official Topic"
+  },
+  {
+    "key": "jing-extra",
+    "category": "jingle",
+    "title": "Extra",
+    "themeName": "Give Extra Get Extra",
+    "year": 2015,
+    "aliases": [
+      "extra gum"
+    ],
+    "q": "Extra gum official jingle Topic"
+  },
+  {
+    "key": "jing-orbit",
+    "category": "jingle",
+    "title": "Orbit",
+    "themeName": "Clean Feeling",
+    "year": 2001,
+    "aliases": [
+      "orbit gum"
+    ],
+    "q": "Orbit gum official jingle Topic"
+  },
+  {
+    "key": "jing-tylenol",
+    "category": "jingle",
+    "title": "Tylenol",
+    "themeName": "Tylenol Theme",
+    "year": 1980,
+    "aliases": [],
+    "q": "Tylenol official jingle Topic"
+  },
+  {
+    "key": "jing-pepto",
+    "category": "jingle",
+    "title": "Pepto-Bismol",
+    "themeName": "Nausea Heartburn Indigestion",
+    "year": 1970,
+    "aliases": [
+      "pepto bismol",
+      "nausea heartburn indigestion upset stomach diarrhea"
+    ],
+    "q": "Pepto-Bismol jingle official Topic"
+  },
+  {
+    "key": "jing-tums",
+    "category": "jingle",
+    "title": "Tums",
+    "themeName": "Tums for the Tummy",
+    "year": 1970,
+    "aliases": [],
+    "q": "Tums official jingle Topic"
+  },
+  {
+    "key": "jing-nyquil",
+    "category": "jingle",
+    "title": "NyQuil",
+    "themeName": "The Nighttime Sniffling Sneezing",
+    "year": 1980,
+    "aliases": [
+      "nyquil"
+    ],
+    "q": "NyQuil official jingle Topic"
+  },
+  {
+    "key": "jing-vicks",
+    "category": "jingle",
+    "title": "Vicks",
+    "themeName": "Vicks VapoRub",
+    "year": 1980,
+    "aliases": [
+      "vaporub"
+    ],
+    "q": "Vicks official jingle Topic"
+  },
+  {
+    "key": "jing-halls",
+    "category": "jingle",
+    "title": "Halls",
+    "themeName": "Halls Relief",
+    "year": 1980,
+    "aliases": [],
+    "q": "Halls cough drops official jingle Topic"
+  },
+  {
+    "key": "jing-empire",
+    "category": "jingle",
+    "title": "Empire Today",
+    "themeName": "800-588-2300 Empire",
+    "year": 1974,
+    "aliases": [
+      "empire carpet",
+      "588 2300"
+    ],
+    "q": "800-588-2300 Empire Today official Topic"
+  },
+  {
+    "key": "jing-kars4kids",
+    "category": "jingle",
+    "title": "Kars4Kids",
+    "themeName": "1-877-Kars-4-Kids",
+    "year": 1995,
+    "aliases": [
+      "kars for kids",
+      "1-877-kars-4-kids"
+    ],
+    "q": "Kars4Kids official jingle Topic"
+  },
+  {
+    "key": "jing-headon",
+    "category": "jingle",
+    "title": "HeadOn",
+    "themeName": "Apply Directly to the Forehead",
+    "year": 2006,
+    "aliases": [
+      "head on"
+    ],
+    "q": "HeadOn apply directly to the forehead official"
+  },
+  {
+    "key": "jing-headshoulders",
+    "category": "jingle",
+    "title": "Head & Shoulders",
+    "themeName": "You Never Get a Second Chance",
+    "year": 1980,
+    "aliases": [
+      "head and shoulders"
+    ],
+    "q": "Head and Shoulders official jingle Topic"
+  },
+  {
+    "key": "jing-pantene",
+    "category": "jingle",
+    "title": "Pantene",
+    "themeName": "Don't Hate Me Because I'm Beautiful",
+    "year": 1980,
+    "aliases": [],
+    "q": "Pantene official jingle Topic"
+  },
+  {
+    "key": "jing-olay",
+    "category": "jingle",
+    "title": "Olay",
+    "themeName": "Ageless",
+    "year": 2000,
+    "aliases": [
+      "oil of olay"
+    ],
+    "q": "Olay official jingle Topic"
+  },
+  {
+    "key": "jing-covergirl",
+    "category": "jingle",
+    "title": "CoverGirl",
+    "themeName": "Easy Breezy Beautiful",
+    "year": 1997,
+    "aliases": [
+      "cover girl"
+    ],
+    "q": "CoverGirl Easy Breezy Beautiful official Topic"
+  },
+  {
+    "key": "jing-maybelline",
+    "category": "jingle",
+    "title": "Maybelline",
+    "themeName": "Maybe She's Born With It",
+    "year": 1991,
+    "aliases": [
+      "maybe its maybelline"
+    ],
+    "q": "Maybe she's born with it Maybelline official Topic"
+  },
+  {
+    "key": "jing-loreal",
+    "category": "jingle",
+    "title": "L'Oréal",
+    "themeName": "Because You're Worth It",
+    "year": 1973,
+    "aliases": [
+      "loreal",
+      "because im worth it"
+    ],
+    "q": "L'Oreal Because You're Worth It official Topic"
+  },
+  {
+    "key": "jing-nike",
+    "category": "jingle",
+    "title": "Nike",
+    "themeName": "Just Do It",
+    "year": 1988,
+    "aliases": [],
+    "q": "Nike Just Do It official jingle Topic"
+  },
+  {
+    "key": "jing-adidas",
+    "category": "jingle",
+    "title": "Adidas",
+    "themeName": "Impossible Is Nothing",
+    "year": 2004,
+    "aliases": [],
+    "q": "Adidas Impossible Is Nothing official"
+  },
+  {
+    "key": "jing-underarmour",
+    "category": "jingle",
+    "title": "Under Armour",
+    "themeName": "Protect This House",
+    "year": 2003,
+    "aliases": [
+      "under armour",
+      "protect this house"
+    ],
+    "q": "Under Armour Protect This House official"
+  },
+  {
+    "key": "jing-target",
+    "category": "jingle",
+    "title": "Target",
+    "themeName": "Expect More Pay Less",
+    "year": 1990,
+    "aliases": [],
+    "q": "Target Expect More Pay Less official jingle"
+  },
+  {
+    "key": "jing-walmart",
+    "category": "jingle",
+    "title": "Walmart",
+    "themeName": "Save Money Live Better",
+    "year": 2007,
+    "aliases": [
+      "wal-mart"
+    ],
+    "q": "Walmart Save Money Live Better official"
+  },
+  {
+    "key": "jing-kmart",
+    "category": "jingle",
+    "title": "Kmart",
+    "themeName": "Attention Kmart Shoppers",
+    "year": 1970,
+    "aliases": [
+      "k mart"
+    ],
+    "q": "Kmart official jingle Topic"
+  },
+  {
+    "key": "jing-sears",
+    "category": "jingle",
+    "title": "Sears",
+    "themeName": "The Softer Side of Sears",
+    "year": 1993,
+    "aliases": [],
+    "q": "The Softer Side of Sears official Topic"
+  },
+  {
+    "key": "jing-oldnavy",
+    "category": "jingle",
+    "title": "Old Navy",
+    "themeName": "Old Navy Super Bowl",
+    "year": 1990,
+    "aliases": [],
+    "q": "Old Navy official jingle Topic"
+  },
+  {
+    "key": "jing-gap",
+    "category": "jingle",
+    "title": "Gap",
+    "themeName": "Fall Into the Gap",
+    "year": 1974,
+    "aliases": [
+      "fall into the gap"
+    ],
+    "q": "Fall into the Gap official Topic"
+  },
+  {
+    "key": "jing-ikea",
+    "category": "jingle",
+    "title": "IKEA",
+    "themeName": "Welcome to the Wonderful Everyday",
+    "year": 2010,
+    "aliases": [],
+    "q": "IKEA official jingle Topic"
+  },
+  {
+    "key": "jing-homedepot",
+    "category": "jingle",
+    "title": "The Home Depot",
+    "themeName": "You Can Do It We Can Help",
+    "year": 2003,
+    "aliases": [
+      "home depot"
+    ],
+    "q": "Home Depot You Can Do It We Can Help official"
+  },
+  {
+    "key": "jing-lowes",
+    "category": "jingle",
+    "title": "Lowe's",
+    "themeName": "Never Stop Improving",
+    "year": 2012,
+    "aliases": [
+      "lowes"
+    ],
+    "q": "Lowe's Never Stop Improving official"
+  },
+  {
+    "key": "jing-bestbuy",
+    "category": "jingle",
+    "title": "Best Buy",
+    "themeName": "Expert Service Unbeatable Price",
+    "year": 2000,
+    "aliases": [],
+    "q": "Best Buy official jingle Topic"
+  },
+  {
+    "key": "jing-blockbuster",
+    "category": "jingle",
+    "title": "Blockbuster",
+    "themeName": "Make It a Blockbuster Night",
+    "year": 1989,
+    "aliases": [
+      "blockbuster video"
+    ],
+    "q": "Make it a Blockbuster Night official Topic"
+  },
+  {
+    "key": "jing-radioshack",
+    "category": "jingle",
+    "title": "RadioShack",
+    "themeName": "You've Got Questions We've Got Answers",
+    "year": 1980,
+    "aliases": [
+      "radio shack"
+    ],
+    "q": "RadioShack you've got questions official Topic"
+  },
+  {
+    "key": "jing-circuitcity",
+    "category": "jingle",
+    "title": "Circuit City",
+    "themeName": "Circuit City Theme",
+    "year": 1980,
+    "aliases": [],
+    "q": "Circuit City official jingle Topic"
+  },
+  {
+    "key": "jing-tmobile",
+    "category": "jingle",
+    "title": "T-Mobile",
+    "themeName": "T-Mobile Magenta",
+    "year": 2002,
+    "aliases": [
+      "t mobile"
+    ],
+    "q": "T-Mobile official jingle Topic"
+  },
+  {
+    "key": "jing-verizon",
+    "category": "jingle",
+    "title": "Verizon",
+    "themeName": "Can You Hear Me Now",
+    "year": 2002,
+    "aliases": [
+      "can you hear me now"
+    ],
+    "q": "Verizon Can You Hear Me Now official Topic"
+  },
+  {
+    "key": "jing-att",
+    "category": "jingle",
+    "title": "AT&T",
+    "themeName": "Reach Out and Touch Someone",
+    "year": 1979,
+    "aliases": [
+      "at and t",
+      "reach out and touch someone"
+    ],
+    "q": "AT&T Reach Out and Touch Someone official Topic"
+  },
+  {
+    "key": "jing-sprint",
+    "category": "jingle",
+    "title": "Sprint",
+    "themeName": "The Now Network",
+    "year": 2006,
+    "aliases": [],
+    "q": "Sprint official jingle Topic"
+  },
+  {
+    "key": "jing-directv",
+    "category": "jingle",
+    "title": "DIRECTV",
+    "themeName": "Don't Be Like This",
+    "year": 2006,
+    "aliases": [
+      "direct tv"
+    ],
+    "q": "DIRECTV official jingle Topic"
+  },
+  {
+    "key": "jing-xfinity",
+    "category": "jingle",
+    "title": "Xfinity",
+    "themeName": "Xfinity Theme",
+    "year": 2010,
+    "aliases": [
+      "comcast"
+    ],
+    "q": "Xfinity official jingle Topic"
+  },
+  {
+    "key": "jing-visa",
+    "category": "jingle",
+    "title": "Visa",
+    "themeName": "It's Everywhere You Want to Be",
+    "year": 1985,
+    "aliases": [],
+    "q": "Visa it's everywhere you want to be official Topic"
+  },
+  {
+    "key": "jing-mastercard",
+    "category": "jingle",
+    "title": "Mastercard",
+    "themeName": "Priceless",
+    "year": 1997,
+    "aliases": [
+      "there are some things money can't buy"
+    ],
+    "q": "Mastercard Priceless official Topic"
+  },
+  {
+    "key": "jing-amex",
+    "category": "jingle",
+    "title": "American Express",
+    "themeName": "Don't Leave Home Without It",
+    "year": 1975,
+    "aliases": [
+      "amex"
+    ],
+    "q": "American Express Don't Leave Home Without It Topic"
+  },
+  {
+    "key": "jing-capitalone",
+    "category": "jingle",
+    "title": "Capital One",
+    "themeName": "What's in Your Wallet",
+    "year": 2000,
+    "aliases": [
+      "whats in your wallet"
+    ],
+    "q": "Capital One What's in Your Wallet official"
+  },
+  {
+    "key": "jing-discover",
+    "category": "jingle",
+    "title": "Discover",
+    "themeName": "It Pays to Discover",
+    "year": 1986,
+    "aliases": [],
+    "q": "Discover card official jingle Topic"
+  },
+  {
+    "key": "jing-apple",
+    "category": "jingle",
+    "title": "Apple",
+    "themeName": "Think Different",
+    "year": 1997,
+    "aliases": [],
+    "q": "Apple Think Different official"
+  },
+  {
+    "key": "jing-microsoft",
+    "category": "jingle",
+    "title": "Microsoft",
+    "themeName": "Start Me Up",
+    "year": 1995,
+    "aliases": [
+      "windows 95"
+    ],
+    "q": "Microsoft Start Me Up Windows 95 official"
+  },
+  {
+    "key": "jing-ibm",
+    "category": "jingle",
+    "title": "IBM",
+    "themeName": "IBM Theme",
+    "year": 1980,
+    "aliases": [],
+    "q": "IBM official jingle Topic"
+  },
+  {
+    "key": "jing-amazon",
+    "category": "jingle",
+    "title": "Amazon",
+    "themeName": "Amazon Smile",
+    "year": 2013,
+    "aliases": [],
+    "q": "Amazon official jingle Topic"
+  },
+  {
+    "key": "jing-google",
+    "category": "jingle",
+    "title": "Google",
+    "themeName": "Google Chrome",
+    "year": 2008,
+    "aliases": [],
+    "q": "Google official jingle Topic"
+  },
+  {
+    "key": "jing-youtube",
+    "category": "jingle",
+    "title": "YouTube",
+    "themeName": "YouTube Rewind",
+    "year": 2010,
+    "aliases": [],
+    "q": "YouTube official audio ident Topic"
+  },
+  {
+    "key": "jing-budweiser",
+    "category": "jingle",
+    "title": "Budweiser",
+    "themeName": "This Bud's for You",
+    "year": 1979,
+    "aliases": [
+      "this buds for you"
+    ],
+    "q": "This Bud's for You Budweiser official Topic"
+  },
+  {
+    "key": "jing-bud-wassup",
+    "category": "jingle",
+    "title": "Budweiser",
+    "themeName": "Whassup",
+    "year": 1999,
+    "aliases": [
+      "wassup",
+      "whassup"
+    ],
+    "q": "Budweiser Whassup official Topic"
+  },
+  {
+    "key": "jing-budlight",
+    "category": "jingle",
+    "title": "Bud Light",
+    "themeName": "Here We Go",
+    "year": 2000,
+    "aliases": [],
+    "q": "Bud Light official jingle Topic"
+  },
+  {
+    "key": "jing-coors",
+    "category": "jingle",
+    "title": "Coors Light",
+    "themeName": "Silver Bullet",
+    "year": 1980,
+    "aliases": [
+      "coors"
+    ],
+    "q": "Coors Light official jingle Topic"
+  },
+  {
+    "key": "jing-corona",
+    "category": "jingle",
+    "title": "Corona",
+    "themeName": "Find Your Beach",
+    "year": 2000,
+    "aliases": [],
+    "q": "Corona Find Your Beach official"
+  },
+  {
+    "key": "jing-heineken",
+    "category": "jingle",
+    "title": "Heineken",
+    "themeName": "Open Your World",
+    "year": 2011,
+    "aliases": [],
+    "q": "Heineken official jingle Topic"
+  },
+  {
+    "key": "jing-guinness",
+    "category": "jingle",
+    "title": "Guinness",
+    "themeName": "Made of More",
+    "year": 2012,
+    "aliases": [],
+    "q": "Guinness official jingle Topic"
+  },
+  {
+    "key": "jing-miller",
+    "category": "jingle",
+    "title": "Miller Lite",
+    "themeName": "Tastes Great Less Filling",
+    "year": 1973,
+    "aliases": [
+      "miller light"
+    ],
+    "q": "Miller Lite Tastes Great Less Filling official Topic"
+  },
+  {
+    "key": "jing-dunkin",
+    "category": "jingle",
+    "title": "Dunkin'",
+    "themeName": "America Runs on Dunkin",
+    "year": 2006,
+    "aliases": [
+      "dunkin donuts",
+      "dunkin'"
+    ],
+    "q": "America Runs on Dunkin official Topic"
+  },
+  {
+    "key": "jing-starbucks",
+    "category": "jingle",
+    "title": "Starbucks",
+    "themeName": "Starbucks Theme",
+    "year": 2000,
+    "aliases": [],
+    "q": "Starbucks official jingle Topic"
+  },
+  {
+    "key": "jing-timhortons",
+    "category": "jingle",
+    "title": "Tim Hortons",
+    "themeName": "Always Fresh",
+    "year": 2000,
+    "aliases": [
+      "tim hortons"
+    ],
+    "q": "Tim Hortons official jingle Topic"
+  },
+  {
+    "key": "jing-krispy",
+    "category": "jingle",
+    "title": "Krispy Kreme",
+    "themeName": "Hot Now",
+    "year": 1990,
+    "aliases": [],
+    "q": "Krispy Kreme official jingle Topic"
+  },
+  {
+    "key": "jing-baskin",
+    "category": "jingle",
+    "title": "Baskin-Robbins",
+    "themeName": "31 Flavors",
+    "year": 1953,
+    "aliases": [
+      "baskin robbins"
+    ],
+    "q": "Baskin-Robbins official jingle Topic"
+  },
+  {
+    "key": "jing-coldstone",
+    "category": "jingle",
+    "title": "Cold Stone Creamery",
+    "themeName": "Cold Stone Theme",
+    "year": 2000,
+    "aliases": [
+      "coldstone"
+    ],
+    "q": "Cold Stone Creamery official jingle Topic"
+  },
+  {
+    "key": "jing-7eleven",
+    "category": "jingle",
+    "title": "7-Eleven",
+    "themeName": "Oh Thank Heaven",
+    "year": 1960,
+    "aliases": [
+      "7 eleven",
+      "oh thank heaven for 7 eleven"
+    ],
+    "q": "Oh Thank Heaven for 7-Eleven official Topic"
+  },
+  {
+    "key": "jing-wawa",
+    "category": "jingle",
+    "title": "Wawa",
+    "themeName": "Wawa Theme",
+    "year": 2000,
+    "aliases": [],
+    "q": "Wawa official jingle Topic"
+  },
+  {
+    "key": "jing-shell",
+    "category": "jingle",
+    "title": "Shell",
+    "themeName": "Shell Theme",
+    "year": 1980,
+    "aliases": [],
+    "q": "Shell official jingle Topic"
+  },
+  {
+    "key": "jing-bp",
+    "category": "jingle",
+    "title": "BP",
+    "themeName": "Beyond Petroleum",
+    "year": 2000,
+    "aliases": [],
+    "q": "BP official jingle Topic"
+  },
+  {
+    "key": "jing-exxon",
+    "category": "jingle",
+    "title": "Exxon",
+    "themeName": "Put a Tiger in Your Tank",
+    "year": 1964,
+    "aliases": [
+      "put a tiger in your tank"
+    ],
+    "q": "Exxon put a tiger in your tank official Topic"
+  },
+  {
+    "key": "jing-mobil",
+    "category": "jingle",
+    "title": "Mobil",
+    "themeName": "Mobil Theme",
+    "year": 1980,
+    "aliases": [],
+    "q": "Mobil official jingle Topic"
+  },
+  {
+    "key": "jing-texaco",
+    "category": "jingle",
+    "title": "Texaco",
+    "themeName": "You Can Trust Your Car",
+    "year": 1960,
+    "aliases": [
+      "you can trust your car to the man who wears the star"
+    ],
+    "q": "Texaco you can trust your car official Topic"
+  },
+  {
+    "key": "jing-purina",
+    "category": "jingle",
+    "title": "Purina",
+    "themeName": "Purina Cat Chow Chow Chow Chow",
+    "year": 1970,
+    "aliases": [
+      "cat chow chow chow"
+    ],
+    "q": "Purina Cat Chow Chow Chow official Topic"
+  },
+  {
+    "key": "jing-9lives",
+    "category": "jingle",
+    "title": "9Lives",
+    "themeName": "Morris the Cat",
+    "year": 1968,
+    "aliases": [
+      "nine lives"
+    ],
+    "q": "9Lives Morris the Cat official Topic"
+  },
+  {
+    "key": "jing-pedigree",
+    "category": "jingle",
+    "title": "Pedigree",
+    "themeName": "Dogs Rule",
+    "year": 2000,
+    "aliases": [],
+    "q": "Pedigree Dogs Rule official Topic"
+  },
+  {
+    "key": "jing-iams",
+    "category": "jingle",
+    "title": "Iams",
+    "themeName": "Iams Theme",
+    "year": 2000,
+    "aliases": [],
+    "q": "Iams official jingle Topic"
+  },
+  {
+    "key": "jing-fancyfeast",
+    "category": "jingle",
+    "title": "Fancy Feast",
+    "themeName": "Fancy Feast Theme",
+    "year": 1982,
+    "aliases": [],
+    "q": "Fancy Feast official jingle Topic"
+  },
+  {
+    "key": "jing-milkbone",
+    "category": "jingle",
+    "title": "Milk-Bone",
+    "themeName": "Milk-Bone Theme",
+    "year": 1970,
+    "aliases": [
+      "milk bone"
+    ],
+    "q": "Milk-Bone official jingle Topic"
+  },
+  {
+    "key": "jing-alpo",
+    "category": "jingle",
+    "title": "Alpo",
+    "themeName": "Alpo Theme",
+    "year": 1970,
+    "aliases": [],
+    "q": "Alpo dog food official jingle Topic"
+  },
+  {
+    "key": "jing-chikfila2",
+    "category": "jingle",
+    "title": "Chick-fil-A",
+    "themeName": "Chick-fil-A Theme",
+    "year": 2010,
+    "aliases": [
+      "chick fil a"
+    ],
+    "q": "Chick-fil-A official commercial jingle"
+  },
+  {
+    "key": "jing-mcdonalds-im",
+    "category": "jingle",
+    "title": "McDonald's",
+    "themeName": "Ba Da Ba Ba Ba",
+    "year": 2003,
+    "aliases": [
+      "mcdonalds",
+      "bada ba ba ba"
+    ],
+    "q": "McDonald's ba da ba ba ba official Topic"
+  },
+  {
+    "key": "jing-bk-whopper",
+    "category": "jingle",
+    "title": "Burger King",
+    "themeName": "It Takes Two Hands to Handle a Whopper",
+    "year": 1970,
+    "aliases": [],
+    "q": "Burger King Whopper jingle official Topic"
+  },
+  {
+    "key": "jing-wendys-hot",
+    "category": "jingle",
+    "title": "Wendy's",
+    "themeName": "Hot Juicy Cheeseburgers",
+    "year": 2012,
+    "aliases": [
+      "wendys"
+    ],
+    "q": "Wendy's official jingle Topic"
+  },
+  {
+    "key": "jing-tb-live",
+    "category": "jingle",
+    "title": "Taco Bell",
+    "themeName": "Live Mas",
+    "year": 2012,
+    "aliases": [
+      "live más"
+    ],
+    "q": "Taco Bell Live Mas official"
+  },
+  {
+    "key": "jing-kfc-colonel",
+    "category": "jingle",
+    "title": "KFC",
+    "themeName": "It's Finger Lickin' Good",
+    "year": 2010,
+    "aliases": [
+      "kentucky fried chicken"
+    ],
+    "q": "KFC official commercial jingle"
+  },
+  {
+    "key": "jing-coke-open",
+    "category": "jingle",
+    "title": "Coca-Cola",
+    "themeName": "Open Happiness",
+    "year": 2009,
+    "aliases": [
+      "coke"
+    ],
+    "q": "Coca-Cola Open Happiness official Topic"
+  },
+  {
+    "key": "jing-pepsi-joy",
+    "category": "jingle",
+    "title": "Pepsi",
+    "themeName": "Joy of Pepsi",
+    "year": 1999,
+    "aliases": [],
+    "q": "The Joy of Pepsi official Topic"
+  },
+  {
+    "key": "jing-dietcoke",
+    "category": "jingle",
+    "title": "Diet Coke",
+    "themeName": "Just for the Taste of It",
+    "year": 1982,
+    "aliases": [],
+    "q": "Diet Coke Just for the Taste of It official Topic"
+  },
+  {
+    "key": "jing-sprite-obey2",
+    "category": "jingle",
+    "title": "Sprite",
+    "themeName": "Image Is Nothing",
+    "year": 1994,
+    "aliases": [
+      "image is nothing thirst is everything"
+    ],
+    "q": "Sprite Image is Nothing official Topic"
+  },
+  {
+    "key": "jing-geico-gecko",
+    "category": "jingle",
+    "title": "GEICO",
+    "themeName": "GEICO Gecko",
+    "year": 1999,
+    "aliases": [
+      "geico gecko"
+    ],
+    "q": "GEICO gecko official"
+  },
+  {
+    "key": "jing-geico-caveman",
+    "category": "jingle",
+    "title": "GEICO",
+    "themeName": "So Easy a Caveman Can Do It",
+    "year": 2004,
+    "aliases": [
+      "geico"
+    ],
+    "q": "GEICO so easy a caveman can do it official"
+  },
+  {
+    "key": "jing-progressive-flo2",
+    "category": "jingle",
+    "title": "Progressive",
+    "themeName": "Name Your Price Tool",
+    "year": 2010,
+    "aliases": [],
+    "q": "Progressive Flo official commercial"
+  },
+  {
+    "key": "jing-usaa",
+    "category": "jingle",
+    "title": "USAA",
+    "themeName": "USAA Theme",
+    "year": 2000,
+    "aliases": [],
+    "q": "USAA official jingle Topic"
+  },
+  {
+    "key": "jing-hartford",
+    "category": "jingle",
+    "title": "The Hartford",
+    "themeName": "The Hartford Stag",
+    "year": 2000,
+    "aliases": [
+      "hartford"
+    ],
+    "q": "The Hartford official jingle Topic"
+  },
+  {
+    "key": "jing-metlife",
+    "category": "jingle",
+    "title": "MetLife",
+    "themeName": "Get Met It Pays",
+    "year": 1974,
+    "aliases": [
+      "met life",
+      "snoopy"
+    ],
+    "q": "Get Met It Pays MetLife official Topic"
+  },
+  {
+    "key": "jing-prudential",
+    "category": "jingle",
+    "title": "Prudential",
+    "themeName": "The Rock",
+    "year": 1980,
+    "aliases": [],
+    "q": "Prudential official jingle Topic"
+  },
+  {
+    "key": "jing-nationwide2",
+    "category": "jingle",
+    "title": "Nationwide",
+    "themeName": "Nationwide Super Bowl",
+    "year": 2015,
+    "aliases": [],
+    "q": "Nationwide official commercial jingle"
+  },
+  {
+    "key": "jing-statefarm-jake",
+    "category": "jingle",
+    "title": "State Farm",
+    "themeName": "Jake From State Farm",
+    "year": 2011,
+    "aliases": [
+      "jake from state farm"
+    ],
+    "q": "Jake from State Farm official commercial"
+  },
+  {
+    "key": "jing-allstate-mayhem",
+    "category": "jingle",
+    "title": "Allstate",
+    "themeName": "Mayhem",
+    "year": 2010,
+    "aliases": [
+      "allstate mayhem"
+    ],
+    "q": "Allstate Mayhem official commercial"
+  },
+  {
+    "key": "jing-kitkat2",
+    "category": "jingle",
+    "title": "Kit Kat",
+    "themeName": "Have a Break Have a Kit Kat",
+    "year": 1957,
+    "aliases": [
+      "kitkat",
+      "have a break"
+    ],
+    "q": "Have a break have a Kit Kat official Topic"
+  },
+  {
+    "key": "jing-hershey",
+    "category": "jingle",
+    "title": "Hershey's",
+    "themeName": "Hershey's Kisses",
+    "year": 1989,
+    "aliases": [
+      "hersheys"
+    ],
+    "q": "Hershey's official jingle Topic"
+  },
+  {
+    "key": "jing-toblerone",
+    "category": "jingle",
+    "title": "Toblerone",
+    "themeName": "Toblerone Theme",
+    "year": 1990,
+    "aliases": [],
+    "q": "Toblerone official jingle Topic"
+  },
+  {
+    "key": "jing-butterfinger",
+    "category": "jingle",
+    "title": "Butterfinger",
+    "themeName": "Nobody Better Lay a Finger",
+    "year": 1988,
+    "aliases": [
+      "nobody better lay a finger on my butterfinger"
+    ],
+    "q": "Butterfinger Bart Simpson official Topic"
+  },
+  {
+    "key": "jing-babyruth",
+    "category": "jingle",
+    "title": "Baby Ruth",
+    "themeName": "Baby Ruth Theme",
+    "year": 1980,
+    "aliases": [],
+    "q": "Baby Ruth official jingle Topic"
+  },
+  {
+    "key": "jing-milkyway",
+    "category": "jingle",
+    "title": "Milky Way",
+    "themeName": "Milky Way Theme",
+    "year": 1980,
+    "aliases": [],
+    "q": "Milky Way official jingle Topic"
+  },
+  {
+    "key": "jing-three-musk",
+    "category": "jingle",
+    "title": "3 Musketeers",
+    "themeName": "Big on Chocolate",
+    "year": 1980,
+    "aliases": [
+      "three musketeers"
+    ],
+    "q": "3 Musketeers official jingle Topic"
+  },
+  {
+    "key": "jing-york",
+    "category": "jingle",
+    "title": "York Peppermint Pattie",
+    "themeName": "Get the Sensation",
+    "year": 1970,
+    "aliases": [
+      "york pattie"
+    ],
+    "q": "York Peppermint Pattie Get the Sensation Topic"
+  },
+  {
+    "key": "jing-life-savers",
+    "category": "jingle",
+    "title": "Life Savers",
+    "themeName": "Life Savers Theme",
+    "year": 1980,
+    "aliases": [
+      "lifesavers"
+    ],
+    "q": "Life Savers official jingle Topic"
+  },
+  {
+    "key": "jing-tootsie",
+    "category": "jingle",
+    "title": "Tootsie Roll",
+    "themeName": "How Many Licks",
+    "year": 1970,
+    "aliases": [
+      "tootsie pop",
+      "how many licks"
+    ],
+    "q": "Tootsie Pop how many licks official Topic"
+  },
+  {
+    "key": "jing-twizzlers",
+    "category": "jingle",
+    "title": "Twizzlers",
+    "themeName": "Twizzlers Theme",
+    "year": 1990,
+    "aliases": [],
+    "q": "Twizzlers official jingle Topic"
+  },
+  {
+    "key": "jing-sourpatch",
+    "category": "jingle",
+    "title": "Sour Patch Kids",
+    "themeName": "Sour Then Sweet",
+    "year": 2000,
+    "aliases": [],
+    "q": "Sour Patch Kids official jingle Topic"
+  },
+  {
+    "key": "jing-chipsahoy",
+    "category": "jingle",
+    "title": "Chips Ahoy!",
+    "themeName": "Chips Ahoy Theme",
+    "year": 1980,
+    "aliases": [
+      "chips ahoy"
+    ],
+    "q": "Chips Ahoy official jingle Topic"
+  },
+  {
+    "key": "jing-nutterbutter",
+    "category": "jingle",
+    "title": "Nutter Butter",
+    "themeName": "Nutter Butter Theme",
+    "year": 1980,
+    "aliases": [],
+    "q": "Nutter Butter official jingle Topic"
+  },
+  {
+    "key": "jing-wheatthins",
+    "category": "jingle",
+    "title": "Wheat Thins",
+    "themeName": "Wheat Thins Theme",
+    "year": 1980,
+    "aliases": [],
+    "q": "Wheat Thins official jingle Topic"
+  },
+  {
+    "key": "jing-cheezit",
+    "category": "jingle",
+    "title": "Cheez-It",
+    "themeName": "Cheez-It Theme",
+    "year": 1980,
+    "aliases": [
+      "cheez it"
+    ],
+    "q": "Cheez-It official jingle Topic"
+  },
+  {
+    "key": "jing-fritos",
+    "category": "jingle",
+    "title": "Fritos",
+    "themeName": "Munch a Bunch",
+    "year": 1960,
+    "aliases": [],
+    "q": "Fritos official jingle Topic"
+  },
+  {
+    "key": "jing-ruffles",
+    "category": "jingle",
+    "title": "Ruffles",
+    "themeName": "Ruffles Have Ridges",
+    "year": 1960,
+    "aliases": [],
+    "q": "Ruffles have ridges official Topic"
+  },
+  {
+    "key": "jing-tostitos",
+    "category": "jingle",
+    "title": "Tostitos",
+    "themeName": "Tostitos Theme",
+    "year": 1990,
+    "aliases": [],
+    "q": "Tostitos official jingle Topic"
+  },
+  {
+    "key": "jing-planters",
+    "category": "jingle",
+    "title": "Planters",
+    "themeName": "Mr. Peanut",
+    "year": 1970,
+    "aliases": [
+      "mr peanut"
+    ],
+    "q": "Planters Mr. Peanut official Topic"
+  },
+  {
+    "key": "jing-smuckers",
+    "category": "jingle",
+    "title": "Smucker's",
+    "themeName": "With a Name Like Smucker's",
+    "year": 1962,
+    "aliases": [
+      "smuckers",
+      "with a name like smuckers it has to be good"
+    ],
+    "q": "With a name like Smucker's official Topic"
+  },
+  {
+    "key": "jing-hunts",
+    "category": "jingle",
+    "title": "Hunt's",
+    "themeName": "Hunt's Ketchup",
+    "year": 1980,
+    "aliases": [
+      "hunts"
+    ],
+    "q": "Hunt's official jingle Topic"
+  },
+  {
+    "key": "jing-frenchs",
+    "category": "jingle",
+    "title": "French's",
+    "themeName": "French's Mustard",
+    "year": 1980,
+    "aliases": [
+      "frenchs"
+    ],
+    "q": "French's mustard official jingle Topic"
+  },
+  {
+    "key": "jing-greypoupon",
+    "category": "jingle",
+    "title": "Grey Poupon",
+    "themeName": "Pardon Me",
+    "year": 1981,
+    "aliases": [
+      "pardon me would you have any grey poupon"
+    ],
+    "q": "Grey Poupon pardon me official Topic"
+  },
+  {
+    "key": "jing-a1",
+    "category": "jingle",
+    "title": "A.1.",
+    "themeName": "A.1. Sauce",
+    "year": 1980,
+    "aliases": [
+      "a1 steak sauce"
+    ],
+    "q": "A.1. Steak Sauce official jingle Topic"
+  },
+  {
+    "key": "jing-tabasco",
+    "category": "jingle",
+    "title": "Tabasco",
+    "themeName": "Tabasco Theme",
+    "year": 1980,
+    "aliases": [],
+    "q": "Tabasco official jingle Topic"
+  },
+  {
+    "key": "jing-hiddenvalley",
+    "category": "jingle",
+    "title": "Hidden Valley",
+    "themeName": "Hidden Valley Ranch",
+    "year": 1980,
+    "aliases": [],
+    "q": "Hidden Valley Ranch official jingle Topic"
+  },
+  {
+    "key": "jing-hamburgerhelper",
+    "category": "jingle",
+    "title": "Hamburger Helper",
+    "themeName": "Hamburger Helper Theme",
+    "year": 1970,
+    "aliases": [],
+    "q": "Hamburger Helper official jingle Topic"
+  },
+  {
+    "key": "jing-stouffers",
+    "category": "jingle",
+    "title": "Stouffer's",
+    "themeName": "Nothing Comes Closer to Home",
+    "year": 1980,
+    "aliases": [
+      "stouffers"
+    ],
+    "q": "Stouffer's official jingle Topic"
+  },
+  {
+    "key": "jing-digiorno",
+    "category": "jingle",
+    "title": "DiGiorno",
+    "themeName": "It's Not Delivery It's DiGiorno",
+    "year": 1995,
+    "aliases": [
+      "digiorno"
+    ],
+    "q": "It's not delivery it's DiGiorno official Topic"
+  },
+  {
+    "key": "jing-tombstone",
+    "category": "jingle",
+    "title": "Tombstone",
+    "themeName": "What Do You Want on Your Tombstone",
+    "year": 1980,
+    "aliases": [],
+    "q": "Tombstone pizza official jingle Topic"
+  },
+  {
+    "key": "jing-hotpockets",
+    "category": "jingle",
+    "title": "Hot Pockets",
+    "themeName": "Hot Pockets Theme",
+    "year": 1990,
+    "aliases": [],
+    "q": "Hot Pockets official jingle Topic"
+  },
+  {
+    "key": "jing-totinos",
+    "category": "jingle",
+    "title": "Totino's",
+    "themeName": "Totino's Pizza Rolls",
+    "year": 1990,
+    "aliases": [
+      "totinos"
+    ],
+    "q": "Totino's official jingle Topic"
+  },
+  {
+    "key": "jing-redbaron",
+    "category": "jingle",
+    "title": "Red Baron",
+    "themeName": "Red Baron Pizza",
+    "year": 1980,
+    "aliases": [],
+    "q": "Red Baron pizza official jingle Topic"
+  },
+  {
+    "key": "jing-hungryman",
+    "category": "jingle",
+    "title": "Hungry-Man",
+    "themeName": "Hungry-Man Dinner",
+    "year": 1970,
+    "aliases": [
+      "hungry man"
+    ],
+    "q": "Hungry-Man official jingle Topic"
+  },
+  {
+    "key": "jing-swanson",
+    "category": "jingle",
+    "title": "Swanson",
+    "themeName": "Swanson TV Dinner",
+    "year": 1960,
+    "aliases": [],
+    "q": "Swanson official jingle Topic"
+  },
+  {
+    "key": "jing-betty",
+    "category": "jingle",
+    "title": "Betty Crocker",
+    "themeName": "Betty Crocker Theme",
+    "year": 1970,
+    "aliases": [],
+    "q": "Betty Crocker official jingle Topic"
+  },
+  {
+    "key": "jing-duncan",
+    "category": "jingle",
+    "title": "Duncan Hines",
+    "themeName": "Duncan Hines Theme",
+    "year": 1980,
+    "aliases": [],
+    "q": "Duncan Hines official jingle Topic"
+  },
+  {
+    "key": "jing-bisquick",
+    "category": "jingle",
+    "title": "Bisquick",
+    "themeName": "Bisquick Theme",
+    "year": 1970,
+    "aliases": [],
+    "q": "Bisquick official jingle Topic"
+  },
+  {
+    "key": "jing-auntjemima",
+    "category": "jingle",
+    "title": "Pearl Milling Company",
+    "themeName": "Aunt Jemima Theme",
+    "year": 1970,
+    "aliases": [
+      "aunt jemima"
+    ],
+    "q": "Aunt Jemima official jingle Topic"
+  },
+  {
+    "key": "jing-haagen",
+    "category": "jingle",
+    "title": "Häagen-Dazs",
+    "themeName": "Häagen-Dazs Theme",
+    "year": 1980,
+    "aliases": [
+      "haagen dazs"
+    ],
+    "q": "Haagen-Dazs official jingle Topic"
+  },
+  {
+    "key": "jing-benjerry",
+    "category": "jingle",
+    "title": "Ben & Jerry's",
+    "themeName": "Ben & Jerry's Theme",
+    "year": 1990,
+    "aliases": [
+      "ben and jerrys"
+    ],
+    "q": "Ben and Jerry's official jingle Topic"
+  },
+  {
+    "key": "jing-breyers",
+    "category": "jingle",
+    "title": "Breyers",
+    "themeName": "Breyers Theme",
+    "year": 1980,
+    "aliases": [],
+    "q": "Breyers official jingle Topic"
+  },
+  {
+    "key": "jing-goodhumor",
+    "category": "jingle",
+    "title": "Good Humor",
+    "themeName": "Good Humor Ice Cream",
+    "year": 1970,
+    "aliases": [],
+    "q": "Good Humor official jingle Topic"
+  },
+  {
+    "key": "jing-drumstick",
+    "category": "jingle",
+    "title": "Drumstick",
+    "themeName": "Drumstick Theme",
+    "year": 1980,
+    "aliases": [],
+    "q": "Drumstick ice cream official jingle Topic"
+  },
+  {
+    "key": "jing-popsicle",
+    "category": "jingle",
+    "title": "Popsicle",
+    "themeName": "Popsicle Theme",
+    "year": 1980,
+    "aliases": [],
+    "q": "Popsicle official jingle Topic"
+  },
+  {
+    "key": "jing-lysol",
+    "category": "jingle",
+    "title": "Lysol",
+    "themeName": "Lysol Theme",
+    "year": 1980,
+    "aliases": [],
+    "q": "Lysol official jingle Topic"
+  },
+  {
+    "key": "jing-pinesol",
+    "category": "jingle",
+    "title": "Pine-Sol",
+    "themeName": "Pine-Sol Theme",
+    "year": 1980,
+    "aliases": [
+      "pine sol"
+    ],
+    "q": "Pine-Sol official jingle Topic"
+  },
+  {
+    "key": "jing-cascade",
+    "category": "jingle",
+    "title": "Cascade",
+    "themeName": "Cascade Theme",
+    "year": 1980,
+    "aliases": [],
+    "q": "Cascade dishwasher official jingle Topic"
+  },
+  {
+    "key": "jing-bounce",
+    "category": "jingle",
+    "title": "Bounce",
+    "themeName": "Bounce Dryer Sheets",
+    "year": 1980,
+    "aliases": [],
+    "q": "Bounce dryer sheets official jingle Topic"
+  },
+  {
+    "key": "jing-glade",
+    "category": "jingle",
+    "title": "Glade",
+    "themeName": "Glade Theme",
+    "year": 1980,
+    "aliases": [],
+    "q": "Glade official jingle Topic"
+  },
+  {
+    "key": "jing-airwick",
+    "category": "jingle",
+    "title": "Air Wick",
+    "themeName": "Air Wick Theme",
+    "year": 1980,
+    "aliases": [
+      "airwick"
+    ],
+    "q": "Air Wick official jingle Topic"
+  },
+  {
+    "key": "jing-scott",
+    "category": "jingle",
+    "title": "Scott",
+    "themeName": "Scott Tissue",
+    "year": 1980,
+    "aliases": [],
+    "q": "Scott tissue official jingle Topic"
+  },
+  {
+    "key": "jing-cottonelle",
+    "category": "jingle",
+    "title": "Cottonelle",
+    "themeName": "Cottonelle Theme",
+    "year": 1990,
+    "aliases": [],
+    "q": "Cottonelle official jingle Topic"
+  },
+  {
+    "key": "jing-pampers",
+    "category": "jingle",
+    "title": "Pampers",
+    "themeName": "Pampers Theme",
+    "year": 1980,
+    "aliases": [],
+    "q": "Pampers official jingle Topic"
+  },
+  {
+    "key": "jing-huggies",
+    "category": "jingle",
+    "title": "Huggies",
+    "themeName": "Huggies Theme",
+    "year": 1980,
+    "aliases": [],
+    "q": "Huggies official jingle Topic"
+  },
+  {
+    "key": "jing-always",
+    "category": "jingle",
+    "title": "Always",
+    "themeName": "Always Theme",
+    "year": 1990,
+    "aliases": [],
+    "q": "Always feminine care official jingle Topic"
+  },
+  {
+    "key": "jing-tampax",
+    "category": "jingle",
+    "title": "Tampax",
+    "themeName": "Tampax Theme",
+    "year": 1980,
+    "aliases": [],
+    "q": "Tampax official jingle Topic"
+  },
+  {
+    "key": "jing-schick",
+    "category": "jingle",
+    "title": "Schick",
+    "themeName": "Schick Theme",
+    "year": 1980,
+    "aliases": [],
+    "q": "Schick official jingle Topic"
+  },
+  {
+    "key": "jing-degree",
+    "category": "jingle",
+    "title": "Degree",
+    "themeName": "Degree Theme",
+    "year": 1990,
+    "aliases": [],
+    "q": "Degree deodorant official jingle Topic"
+  },
+  {
+    "key": "jing-irishspring",
+    "category": "jingle",
+    "title": "Irish Spring",
+    "themeName": "Irish Spring Theme",
+    "year": 1970,
+    "aliases": [],
+    "q": "Irish Spring official jingle Topic"
+  },
+  {
+    "key": "jing-ivory",
+    "category": "jingle",
+    "title": "Ivory",
+    "themeName": "Ivory Soap",
+    "year": 1970,
+    "aliases": [
+      "99 and 44 100 percent pure"
+    ],
+    "q": "Ivory soap official jingle Topic"
+  },
+  {
+    "key": "jing-dial",
+    "category": "jingle",
+    "title": "Dial",
+    "themeName": "Aren't You Glad You Use Dial",
+    "year": 1953,
+    "aliases": [],
+    "q": "Aren't you glad you use Dial official Topic"
+  },
+  {
+    "key": "jing-zest",
+    "category": "jingle",
+    "title": "Zest",
+    "themeName": "Zestfully Clean",
+    "year": 1970,
+    "aliases": [],
+    "q": "Zest soap official jingle Topic"
+  },
+  {
+    "key": "jing-aquafresh",
+    "category": "jingle",
+    "title": "Aquafresh",
+    "themeName": "Aquafresh Theme",
+    "year": 1980,
+    "aliases": [],
+    "q": "Aquafresh official jingle Topic"
+  },
+  {
+    "key": "jing-sensodyne",
+    "category": "jingle",
+    "title": "Sensodyne",
+    "themeName": "Sensodyne Theme",
+    "year": 1990,
+    "aliases": [],
+    "q": "Sensodyne official jingle Topic"
+  },
+  {
+    "key": "jing-scope",
+    "category": "jingle",
+    "title": "Scope",
+    "themeName": "Scope Mouthwash",
+    "year": 1980,
+    "aliases": [],
+    "q": "Scope mouthwash official jingle Topic"
+  },
+  {
+    "key": "jing-trident",
+    "category": "jingle",
+    "title": "Trident",
+    "themeName": "Four Out of Five Dentists",
+    "year": 1960,
+    "aliases": [
+      "4 out of 5 dentists"
+    ],
+    "q": "Trident four out of five dentists official Topic"
+  },
+  {
+    "key": "jing-hubba",
+    "category": "jingle",
+    "title": "Hubba Bubba",
+    "themeName": "Hubba Bubba Theme",
+    "year": 1979,
+    "aliases": [],
+    "q": "Hubba Bubba official jingle Topic"
+  },
+  {
+    "key": "jing-bubbleyum",
+    "category": "jingle",
+    "title": "Bubble Yum",
+    "themeName": "Bubble Yum Theme",
+    "year": 1970,
+    "aliases": [],
+    "q": "Bubble Yum official jingle Topic"
+  },
+  {
+    "key": "jing-advil",
+    "category": "jingle",
+    "title": "Advil",
+    "themeName": "Advil Theme",
+    "year": 1980,
+    "aliases": [],
+    "q": "Advil official jingle Topic"
+  },
+  {
+    "key": "jing-aleve",
+    "category": "jingle",
+    "title": "Aleve",
+    "themeName": "Aleve Theme",
+    "year": 1994,
+    "aliases": [],
+    "q": "Aleve official jingle Topic"
+  },
+  {
+    "key": "jing-bayer",
+    "category": "jingle",
+    "title": "Bayer",
+    "themeName": "Bayer Aspirin",
+    "year": 1980,
+    "aliases": [],
+    "q": "Bayer aspirin official jingle Topic"
+  },
+  {
+    "key": "jing-excedrin",
+    "category": "jingle",
+    "title": "Excedrin",
+    "themeName": "Excedrin Headache",
+    "year": 1980,
+    "aliases": [],
+    "q": "Excedrin official jingle Topic"
+  },
+  {
+    "key": "jing-robitussin",
+    "category": "jingle",
+    "title": "Robitussin",
+    "themeName": "Robitussin Theme",
+    "year": 1980,
+    "aliases": [],
+    "q": "Robitussin official jingle Topic"
+  },
+  {
+    "key": "jing-mucinex",
+    "category": "jingle",
+    "title": "Mucinex",
+    "themeName": "Mucinex Theme",
+    "year": 2004,
+    "aliases": [
+      "mr mucus"
+    ],
+    "q": "Mucinex official jingle Topic"
+  },
+  {
+    "key": "jing-ricola",
+    "category": "jingle",
+    "title": "Ricola",
+    "themeName": "Ri-co-la",
+    "year": 1980,
+    "aliases": [],
+    "q": "Ricola official jingle Topic"
+  },
+  {
+    "key": "jing-chapstick",
+    "category": "jingle",
+    "title": "ChapStick",
+    "themeName": "ChapStick Theme",
+    "year": 1980,
+    "aliases": [
+      "chap stick"
+    ],
+    "q": "ChapStick official jingle Topic"
+  },
+  {
+    "key": "jing-carmex",
+    "category": "jingle",
+    "title": "Carmex",
+    "themeName": "Carmex Theme",
+    "year": 1990,
+    "aliases": [],
+    "q": "Carmex official jingle Topic"
+  },
+  {
+    "key": "jing-vaseline",
+    "category": "jingle",
+    "title": "Vaseline",
+    "themeName": "Vaseline Theme",
+    "year": 1980,
+    "aliases": [],
+    "q": "Vaseline official jingle Topic"
+  },
+  {
+    "key": "jing-coppertone",
+    "category": "jingle",
+    "title": "Coppertone",
+    "themeName": "Coppertone Theme",
+    "year": 1970,
+    "aliases": [],
+    "q": "Coppertone official jingle Topic"
+  },
+  {
+    "key": "jing-neutrogena",
+    "category": "jingle",
+    "title": "Neutrogena",
+    "themeName": "Neutrogena Theme",
+    "year": 1990,
+    "aliases": [],
+    "q": "Neutrogena official jingle Topic"
+  },
+  {
+    "key": "jing-revlon",
+    "category": "jingle",
+    "title": "Revlon",
+    "themeName": "Revlon Theme",
+    "year": 1980,
+    "aliases": [],
+    "q": "Revlon official jingle Topic"
+  },
+  {
+    "key": "jing-herbal",
+    "category": "jingle",
+    "title": "Herbal Essences",
+    "themeName": "Herbal Essences Theme",
+    "year": 1997,
+    "aliases": [
+      "yes yes yes"
+    ],
+    "q": "Herbal Essences official jingle Topic"
+  },
+  {
+    "key": "jing-tresemme",
+    "category": "jingle",
+    "title": "TRESemmé",
+    "themeName": "TRESemmé Theme",
+    "year": 2000,
+    "aliases": [
+      "tresemme"
+    ],
+    "q": "TRESemme official jingle Topic"
+  },
+  {
+    "key": "jing-reebok",
+    "category": "jingle",
+    "title": "Reebok",
+    "themeName": "Reebok Theme",
+    "year": 1990,
+    "aliases": [],
+    "q": "Reebok official jingle Topic"
+  },
+  {
+    "key": "jing-llbean",
+    "category": "jingle",
+    "title": "L.L.Bean",
+    "themeName": "L.L.Bean Theme",
+    "year": 1990,
+    "aliases": [
+      "ll bean"
+    ],
+    "q": "L.L.Bean official jingle Topic"
+  },
+  {
+    "key": "jing-macys",
+    "category": "jingle",
+    "title": "Macy's",
+    "themeName": "Macy's Theme",
+    "year": 1990,
+    "aliases": [
+      "macys"
+    ],
+    "q": "Macy's official jingle Topic"
+  },
+  {
+    "key": "jing-kohls",
+    "category": "jingle",
+    "title": "Kohl's",
+    "themeName": "Kohl's Theme",
+    "year": 2000,
+    "aliases": [
+      "kohls"
+    ],
+    "q": "Kohl's official jingle Topic"
+  },
+  {
+    "key": "jing-jcpenney",
+    "category": "jingle",
+    "title": "JCPenney",
+    "themeName": "JCPenney Theme",
+    "year": 1980,
+    "aliases": [
+      "jc penney",
+      "penneys"
+    ],
+    "q": "JCPenney official jingle Topic"
+  },
+  {
+    "key": "jing-ace",
+    "category": "jingle",
+    "title": "Ace Hardware",
+    "themeName": "Ace Is the Place",
+    "year": 1970,
+    "aliases": [
+      "ace is the place with the helpful hardware man"
+    ],
+    "q": "Ace is the place official Topic"
+  },
+  {
+    "key": "jing-menards",
+    "category": "jingle",
+    "title": "Menards",
+    "themeName": "Save Big Money at Menards",
+    "year": 1970,
+    "aliases": [],
+    "q": "Save big money at Menards official Topic"
+  },
+  {
+    "key": "jing-staples",
+    "category": "jingle",
+    "title": "Staples",
+    "themeName": "That Was Easy",
+    "year": 2003,
+    "aliases": [
+      "staples easy button"
+    ],
+    "q": "Staples That Was Easy official"
+  },
+  {
+    "key": "jing-officedepot",
+    "category": "jingle",
+    "title": "Office Depot",
+    "themeName": "Office Depot Theme",
+    "year": 1990,
+    "aliases": [],
+    "q": "Office Depot official jingle Topic"
+  },
+  {
+    "key": "jing-gamestop",
+    "category": "jingle",
+    "title": "GameStop",
+    "themeName": "GameStop Theme",
+    "year": 2000,
+    "aliases": [
+      "game stop"
+    ],
+    "q": "GameStop official jingle Topic"
+  },
+  {
+    "key": "jing-barnes",
+    "category": "jingle",
+    "title": "Barnes & Noble",
+    "themeName": "Barnes & Noble Theme",
+    "year": 1990,
+    "aliases": [
+      "barnes and noble"
+    ],
+    "q": "Barnes and Noble official jingle Topic"
+  },
+  {
+    "key": "jing-boost",
+    "category": "jingle",
+    "title": "Boost Mobile",
+    "themeName": "Where You At",
+    "year": 2002,
+    "aliases": [
+      "boost mobile"
+    ],
+    "q": "Boost Mobile Where You At official Topic"
+  },
+  {
+    "key": "jing-nextel",
+    "category": "jingle",
+    "title": "Nextel",
+    "themeName": "Nextel Chirp",
+    "year": 2000,
+    "aliases": [],
+    "q": "Nextel official jingle Topic"
+  },
+  {
+    "key": "jing-dish",
+    "category": "jingle",
+    "title": "DISH",
+    "themeName": "DISH Network",
+    "year": 2000,
+    "aliases": [
+      "dish network"
+    ],
+    "q": "DISH Network official jingle Topic"
+  },
+  {
+    "key": "jing-paypal",
+    "category": "jingle",
+    "title": "PayPal",
+    "themeName": "PayPal Theme",
+    "year": 2005,
+    "aliases": [],
+    "q": "PayPal official jingle Topic"
+  },
+  {
+    "key": "jing-chase",
+    "category": "jingle",
+    "title": "Chase",
+    "themeName": "Chase Theme",
+    "year": 2000,
+    "aliases": [],
+    "q": "Chase bank official jingle Topic"
+  },
+  {
+    "key": "jing-wellsfargo",
+    "category": "jingle",
+    "title": "Wells Fargo",
+    "themeName": "Wells Fargo Stagecoach",
+    "year": 1990,
+    "aliases": [],
+    "q": "Wells Fargo official jingle Topic"
+  },
+  {
+    "key": "jing-bofa",
+    "category": "jingle",
+    "title": "Bank of America",
+    "themeName": "Bank of America Theme",
+    "year": 2000,
+    "aliases": [],
+    "q": "Bank of America official jingle Topic"
+  },
+  {
+    "key": "jing-citi",
+    "category": "jingle",
+    "title": "Citi",
+    "themeName": "Citi Theme",
+    "year": 2000,
+    "aliases": [
+      "citibank"
+    ],
+    "q": "Citi official jingle Topic"
+  },
+  {
+    "key": "jing-dell",
+    "category": "jingle",
+    "title": "Dell",
+    "themeName": "Dude You're Getting a Dell",
+    "year": 2000,
+    "aliases": [
+      "dude youre getting a dell"
+    ],
+    "q": "Dude you're getting a Dell official Topic"
+  },
+  {
+    "key": "jing-hp",
+    "category": "jingle",
+    "title": "HP",
+    "themeName": "HP Theme",
+    "year": 2000,
+    "aliases": [
+      "hewlett packard"
+    ],
+    "q": "HP official jingle Topic"
+  },
+  {
+    "key": "jing-cisco",
+    "category": "jingle",
+    "title": "Cisco",
+    "themeName": "Welcome to the Human Network",
+    "year": 2005,
+    "aliases": [],
+    "q": "Cisco official jingle Topic"
+  },
+  {
+    "key": "jing-oracle",
+    "category": "jingle",
+    "title": "Oracle",
+    "themeName": "Oracle Theme",
+    "year": 2000,
+    "aliases": [],
+    "q": "Oracle official jingle Topic"
+  },
+  {
+    "key": "jing-ebay",
+    "category": "jingle",
+    "title": "eBay",
+    "themeName": "eBay Theme",
+    "year": 2000,
+    "aliases": [],
+    "q": "eBay official jingle Topic"
+  },
+  {
+    "key": "jing-corona2",
+    "category": "jingle",
+    "title": "Corona",
+    "themeName": "Corona Extra",
+    "year": 1990,
+    "aliases": [],
+    "q": "Corona Extra official jingle Topic"
+  },
+  {
+    "key": "jing-stella",
+    "category": "jingle",
+    "title": "Stella Artois",
+    "themeName": "Stella Artois Theme",
+    "year": 2000,
+    "aliases": [],
+    "q": "Stella Artois official jingle Topic"
+  },
+  {
+    "key": "jing-dos-equis",
+    "category": "jingle",
+    "title": "Dos Equis",
+    "themeName": "The Most Interesting Man in the World",
+    "year": 2006,
+    "aliases": [
+      "stay thirsty my friends"
+    ],
+    "q": "Dos Equis most interesting man official"
+  },
+  {
+    "key": "jing-modelo",
+    "category": "jingle",
+    "title": "Modelo",
+    "themeName": "Modelo Theme",
+    "year": 2010,
+    "aliases": [],
+    "q": "Modelo official jingle Topic"
+  },
+  {
+    "key": "jing-michelob",
+    "category": "jingle",
+    "title": "Michelob Ultra",
+    "themeName": "Michelob Ultra Theme",
+    "year": 2002,
+    "aliases": [],
+    "q": "Michelob Ultra official jingle Topic"
+  },
+  {
+    "key": "jing-busch",
+    "category": "jingle",
+    "title": "Busch",
+    "themeName": "Head for the Mountains",
+    "year": 1979,
+    "aliases": [
+      "head for the mountains"
+    ],
+    "q": "Head for the mountains Busch official Topic"
+  },
+  {
+    "key": "jing-pabst",
+    "category": "jingle",
+    "title": "Pabst Blue Ribbon",
+    "themeName": "PBR Theme",
+    "year": 1980,
+    "aliases": [
+      "pbr"
+    ],
+    "q": "Pabst Blue Ribbon official jingle Topic"
+  },
+  {
+    "key": "jing-southwest",
+    "category": "jingle",
+    "title": "Southwest",
+    "themeName": "Ding",
+    "year": 2000,
+    "aliases": [
+      "southwest airlines"
+    ],
+    "q": "Southwest Airlines ding official Topic"
+  },
+  {
+    "key": "jing-united",
+    "category": "jingle",
+    "title": "United Airlines",
+    "themeName": "Rhapsody in Blue",
+    "year": 1987,
+    "aliases": [
+      "united"
+    ],
+    "q": "United Airlines Rhapsody in Blue official Topic"
+  },
+  {
+    "key": "jing-delta",
+    "category": "jingle",
+    "title": "Delta",
+    "themeName": "Delta Theme",
+    "year": 1990,
+    "aliases": [
+      "delta airlines"
+    ],
+    "q": "Delta Airlines official jingle Topic"
+  },
+  {
+    "key": "jing-americanair",
+    "category": "jingle",
+    "title": "American Airlines",
+    "themeName": "American Airlines Theme",
+    "year": 1990,
+    "aliases": [],
+    "q": "American Airlines official jingle Topic"
+  },
+  {
+    "key": "jing-jetblue",
+    "category": "jingle",
+    "title": "JetBlue",
+    "themeName": "JetBlue Theme",
+    "year": 2000,
+    "aliases": [
+      "jet blue"
+    ],
+    "q": "JetBlue official jingle Topic"
+  },
+  {
+    "key": "jing-spirit",
+    "category": "jingle",
+    "title": "Spirit",
+    "themeName": "Spirit Airlines Theme",
+    "year": 2010,
+    "aliases": [],
+    "q": "Spirit Airlines official jingle Topic"
+  },
+  {
+    "key": "jing-greyhound",
+    "category": "jingle",
+    "title": "Greyhound",
+    "themeName": "Go Greyhound",
+    "year": 1960,
+    "aliases": [
+      "go greyhound and leave the driving to us"
+    ],
+    "q": "Go Greyhound official Topic"
+  },
+  {
+    "key": "jing-ups",
+    "category": "jingle",
+    "title": "UPS",
+    "themeName": "What Can Brown Do for You",
+    "year": 2002,
+    "aliases": [
+      "what can brown do for you"
+    ],
+    "q": "UPS What Can Brown Do for You official Topic"
+  },
+  {
+    "key": "jing-fedex",
+    "category": "jingle",
+    "title": "FedEx",
+    "themeName": "FedEx Theme",
+    "year": 1990,
+    "aliases": [
+      "fed ex",
+      "federal express"
+    ],
+    "q": "FedEx official jingle Topic"
+  },
+  {
+    "key": "jing-usps",
+    "category": "jingle",
+    "title": "USPS",
+    "themeName": "USPS Theme",
+    "year": 1990,
+    "aliases": [
+      "united states postal service"
+    ],
+    "q": "USPS official jingle Topic"
+  },
+  {
+    "key": "jing-ge",
+    "category": "jingle",
+    "title": "GE",
+    "themeName": "We Bring Good Things to Life",
+    "year": 1979,
+    "aliases": [
+      "general electric"
+    ],
+    "q": "GE We Bring Good Things to Life official Topic"
+  },
+  {
+    "key": "jing-samsung",
+    "category": "jingle",
+    "title": "Samsung",
+    "themeName": "Samsung Theme",
+    "year": 2000,
+    "aliases": [],
+    "q": "Samsung official jingle Topic"
+  },
+  {
+    "key": "jing-lg",
+    "category": "jingle",
+    "title": "LG",
+    "themeName": "Life's Good",
+    "year": 2000,
+    "aliases": [
+      "lifes good"
+    ],
+    "q": "LG Life's Good official Topic"
+  },
+  {
+    "key": "jing-sony",
+    "category": "jingle",
+    "title": "Sony",
+    "themeName": "Sony Theme",
+    "year": 1990,
+    "aliases": [],
+    "q": "Sony official jingle Topic"
+  },
+  {
+    "key": "jing-panasonic",
+    "category": "jingle",
+    "title": "Panasonic",
+    "themeName": "Panasonic Theme",
+    "year": 1980,
+    "aliases": [],
+    "q": "Panasonic official jingle Topic"
+  },
+  {
+    "key": "jing-canon",
+    "category": "jingle",
+    "title": "Canon",
+    "themeName": "Canon Theme",
+    "year": 1990,
+    "aliases": [],
+    "q": "Canon official jingle Topic"
+  },
+  {
+    "key": "jing-nikon",
+    "category": "jingle",
+    "title": "Nikon",
+    "themeName": "Nikon Theme",
+    "year": 1990,
+    "aliases": [],
+    "q": "Nikon official jingle Topic"
+  },
+  {
+    "key": "jing-ad-mcdonalds-1",
+    "category": "jingle",
+    "title": "McDonald's",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "McDonald's official commercial"
+  },
+  {
+    "key": "jing-ad-mcdonalds-2",
+    "category": "jingle",
+    "title": "McDonald's",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "McDonald's official TV ad"
+  },
+  {
+    "key": "jing-ad-mcdonalds-3",
+    "category": "jingle",
+    "title": "McDonald's",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "McDonald's official jingle"
+  },
+  {
+    "key": "jing-ad-burger-king-1",
+    "category": "jingle",
+    "title": "Burger King",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Burger King official commercial"
+  },
+  {
+    "key": "jing-ad-burger-king-2",
+    "category": "jingle",
+    "title": "Burger King",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Burger King official TV ad"
+  },
+  {
+    "key": "jing-ad-burger-king-3",
+    "category": "jingle",
+    "title": "Burger King",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Burger King official jingle"
+  },
+  {
+    "key": "jing-ad-wendys-1",
+    "category": "jingle",
+    "title": "Wendy's",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Wendy's official commercial"
+  },
+  {
+    "key": "jing-ad-wendys-2",
+    "category": "jingle",
+    "title": "Wendy's",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Wendy's official TV ad"
+  },
+  {
+    "key": "jing-ad-wendys-3",
+    "category": "jingle",
+    "title": "Wendy's",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Wendy's official jingle"
+  },
+  {
+    "key": "jing-ad-taco-bell-1",
+    "category": "jingle",
+    "title": "Taco Bell",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Taco Bell official commercial"
+  },
+  {
+    "key": "jing-ad-taco-bell-2",
+    "category": "jingle",
+    "title": "Taco Bell",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Taco Bell official TV ad"
+  },
+  {
+    "key": "jing-ad-taco-bell-3",
+    "category": "jingle",
+    "title": "Taco Bell",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Taco Bell official jingle"
+  },
+  {
+    "key": "jing-ad-kfc-1",
+    "category": "jingle",
+    "title": "KFC",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "KFC official commercial"
+  },
+  {
+    "key": "jing-ad-kfc-2",
+    "category": "jingle",
+    "title": "KFC",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "KFC official TV ad"
+  },
+  {
+    "key": "jing-ad-kfc-3",
+    "category": "jingle",
+    "title": "KFC",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "KFC official jingle"
+  },
+  {
+    "key": "jing-ad-subway-1",
+    "category": "jingle",
+    "title": "Subway",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Subway official commercial"
+  },
+  {
+    "key": "jing-ad-subway-2",
+    "category": "jingle",
+    "title": "Subway",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Subway official TV ad"
+  },
+  {
+    "key": "jing-ad-subway-3",
+    "category": "jingle",
+    "title": "Subway",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Subway official jingle"
+  },
+  {
+    "key": "jing-ad-chickfila-1",
+    "category": "jingle",
+    "title": "Chick-fil-A",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Chick-fil-A official commercial"
+  },
+  {
+    "key": "jing-ad-chickfila-2",
+    "category": "jingle",
+    "title": "Chick-fil-A",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Chick-fil-A official TV ad"
+  },
+  {
+    "key": "jing-ad-chickfila-3",
+    "category": "jingle",
+    "title": "Chick-fil-A",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Chick-fil-A official jingle"
+  },
+  {
+    "key": "jing-ad-sonic-1",
+    "category": "jingle",
+    "title": "Sonic",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Sonic official commercial"
+  },
+  {
+    "key": "jing-ad-sonic-2",
+    "category": "jingle",
+    "title": "Sonic",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Sonic official TV ad"
+  },
+  {
+    "key": "jing-ad-sonic-3",
+    "category": "jingle",
+    "title": "Sonic",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Sonic official jingle"
+  },
+  {
+    "key": "jing-ad-arbys-1",
+    "category": "jingle",
+    "title": "Arby's",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Arby's official commercial"
+  },
+  {
+    "key": "jing-ad-arbys-2",
+    "category": "jingle",
+    "title": "Arby's",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Arby's official TV ad"
+  },
+  {
+    "key": "jing-ad-arbys-3",
+    "category": "jingle",
+    "title": "Arby's",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Arby's official jingle"
+  },
+  {
+    "key": "jing-ad-dairy-queen-1",
+    "category": "jingle",
+    "title": "Dairy Queen",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Dairy Queen official commercial"
+  },
+  {
+    "key": "jing-ad-dairy-queen-2",
+    "category": "jingle",
+    "title": "Dairy Queen",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Dairy Queen official TV ad"
+  },
+  {
+    "key": "jing-ad-dairy-queen-3",
+    "category": "jingle",
+    "title": "Dairy Queen",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Dairy Queen official jingle"
+  },
+  {
+    "key": "jing-ad-popeyes-1",
+    "category": "jingle",
+    "title": "Popeyes",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Popeyes official commercial"
+  },
+  {
+    "key": "jing-ad-popeyes-2",
+    "category": "jingle",
+    "title": "Popeyes",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Popeyes official TV ad"
+  },
+  {
+    "key": "jing-ad-popeyes-3",
+    "category": "jingle",
+    "title": "Popeyes",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Popeyes official jingle"
+  },
+  {
+    "key": "jing-ad-dominos-1",
+    "category": "jingle",
+    "title": "Domino's",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Domino's official commercial"
+  },
+  {
+    "key": "jing-ad-dominos-2",
+    "category": "jingle",
+    "title": "Domino's",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Domino's official TV ad"
+  },
+  {
+    "key": "jing-ad-dominos-3",
+    "category": "jingle",
+    "title": "Domino's",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Domino's official jingle"
+  },
+  {
+    "key": "jing-ad-little-caesars-1",
+    "category": "jingle",
+    "title": "Little Caesars",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Little Caesars official commercial"
+  },
+  {
+    "key": "jing-ad-little-caesars-2",
+    "category": "jingle",
+    "title": "Little Caesars",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Little Caesars official TV ad"
+  },
+  {
+    "key": "jing-ad-little-caesars-3",
+    "category": "jingle",
+    "title": "Little Caesars",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Little Caesars official jingle"
+  },
+  {
+    "key": "jing-ad-papajohns-1",
+    "category": "jingle",
+    "title": "Papa John's",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Papa John's official commercial"
+  },
+  {
+    "key": "jing-ad-papajohns-2",
+    "category": "jingle",
+    "title": "Papa John's",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Papa John's official TV ad"
+  },
+  {
+    "key": "jing-ad-papajohns-3",
+    "category": "jingle",
+    "title": "Papa John's",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Papa John's official jingle"
+  },
+  {
+    "key": "jing-ad-coke-1",
+    "category": "jingle",
+    "title": "Coca-Cola",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Coca-Cola official commercial"
+  },
+  {
+    "key": "jing-ad-coke-2",
+    "category": "jingle",
+    "title": "Coca-Cola",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Coca-Cola official TV ad"
+  },
+  {
+    "key": "jing-ad-coke-3",
+    "category": "jingle",
+    "title": "Coca-Cola",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Coca-Cola official jingle"
+  },
+  {
+    "key": "jing-ad-pepsi-1",
+    "category": "jingle",
+    "title": "Pepsi",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Pepsi official commercial"
+  },
+  {
+    "key": "jing-ad-pepsi-2",
+    "category": "jingle",
+    "title": "Pepsi",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Pepsi official TV ad"
+  },
+  {
+    "key": "jing-ad-pepsi-3",
+    "category": "jingle",
+    "title": "Pepsi",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Pepsi official jingle"
+  },
+  {
+    "key": "jing-ad-drpepper-1",
+    "category": "jingle",
+    "title": "Dr Pepper",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Dr Pepper official commercial"
+  },
+  {
+    "key": "jing-ad-drpepper-2",
+    "category": "jingle",
+    "title": "Dr Pepper",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Dr Pepper official TV ad"
+  },
+  {
+    "key": "jing-ad-drpepper-3",
+    "category": "jingle",
+    "title": "Dr Pepper",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Dr Pepper official jingle"
+  },
+  {
+    "key": "jing-ad-sprite-1",
+    "category": "jingle",
+    "title": "Sprite",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Sprite official commercial"
+  },
+  {
+    "key": "jing-ad-sprite-2",
+    "category": "jingle",
+    "title": "Sprite",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Sprite official TV ad"
+  },
+  {
+    "key": "jing-ad-sprite-3",
+    "category": "jingle",
+    "title": "Sprite",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Sprite official jingle"
+  },
+  {
+    "key": "jing-ad-mtndew-1",
+    "category": "jingle",
+    "title": "Mountain Dew",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Mountain Dew official commercial"
+  },
+  {
+    "key": "jing-ad-mtndew-2",
+    "category": "jingle",
+    "title": "Mountain Dew",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Mountain Dew official TV ad"
+  },
+  {
+    "key": "jing-ad-mtndew-3",
+    "category": "jingle",
+    "title": "Mountain Dew",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Mountain Dew official jingle"
+  },
+  {
+    "key": "jing-ad-fanta-1",
+    "category": "jingle",
+    "title": "Fanta",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Fanta official commercial"
+  },
+  {
+    "key": "jing-ad-fanta-2",
+    "category": "jingle",
+    "title": "Fanta",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Fanta official TV ad"
+  },
+  {
+    "key": "jing-ad-fanta-3",
+    "category": "jingle",
+    "title": "Fanta",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Fanta official jingle"
+  },
+  {
+    "key": "jing-ad-redbull-1",
+    "category": "jingle",
+    "title": "Red Bull",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Red Bull official commercial"
+  },
+  {
+    "key": "jing-ad-redbull-2",
+    "category": "jingle",
+    "title": "Red Bull",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Red Bull official TV ad"
+  },
+  {
+    "key": "jing-ad-redbull-3",
+    "category": "jingle",
+    "title": "Red Bull",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Red Bull official jingle"
+  },
+  {
+    "key": "jing-ad-gatorade-1",
+    "category": "jingle",
+    "title": "Gatorade",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Gatorade official commercial"
+  },
+  {
+    "key": "jing-ad-gatorade-2",
+    "category": "jingle",
+    "title": "Gatorade",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Gatorade official TV ad"
+  },
+  {
+    "key": "jing-ad-gatorade-3",
+    "category": "jingle",
+    "title": "Gatorade",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Gatorade official jingle"
+  },
+  {
+    "key": "jing-ad-allstate-1",
+    "category": "jingle",
+    "title": "Allstate",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Allstate official commercial"
+  },
+  {
+    "key": "jing-ad-allstate-2",
+    "category": "jingle",
+    "title": "Allstate",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Allstate official TV ad"
+  },
+  {
+    "key": "jing-ad-allstate-3",
+    "category": "jingle",
+    "title": "Allstate",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Allstate official jingle"
+  },
+  {
+    "key": "jing-ad-statefarm-1",
+    "category": "jingle",
+    "title": "State Farm",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "State Farm official commercial"
+  },
+  {
+    "key": "jing-ad-statefarm-2",
+    "category": "jingle",
+    "title": "State Farm",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "State Farm official TV ad"
+  },
+  {
+    "key": "jing-ad-statefarm-3",
+    "category": "jingle",
+    "title": "State Farm",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "State Farm official jingle"
+  },
+  {
+    "key": "jing-ad-geico-1",
+    "category": "jingle",
+    "title": "GEICO",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "GEICO official commercial"
+  },
+  {
+    "key": "jing-ad-geico-2",
+    "category": "jingle",
+    "title": "GEICO",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "GEICO official TV ad"
+  },
+  {
+    "key": "jing-ad-geico-3",
+    "category": "jingle",
+    "title": "GEICO",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "GEICO official jingle"
+  },
+  {
+    "key": "jing-ad-nationwide-1",
+    "category": "jingle",
+    "title": "Nationwide",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Nationwide official commercial"
+  },
+  {
+    "key": "jing-ad-nationwide-2",
+    "category": "jingle",
+    "title": "Nationwide",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Nationwide official TV ad"
+  },
+  {
+    "key": "jing-ad-nationwide-3",
+    "category": "jingle",
+    "title": "Nationwide",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Nationwide official jingle"
+  },
+  {
+    "key": "jing-ad-progressive-1",
+    "category": "jingle",
+    "title": "Progressive",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Progressive official commercial"
+  },
+  {
+    "key": "jing-ad-progressive-2",
+    "category": "jingle",
+    "title": "Progressive",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Progressive official TV ad"
+  },
+  {
+    "key": "jing-ad-progressive-3",
+    "category": "jingle",
+    "title": "Progressive",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Progressive official jingle"
+  },
+  {
+    "key": "jing-ad-farmers-1",
+    "category": "jingle",
+    "title": "Farmers Insurance",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Farmers Insurance official commercial"
+  },
+  {
+    "key": "jing-ad-farmers-2",
+    "category": "jingle",
+    "title": "Farmers Insurance",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Farmers Insurance official TV ad"
+  },
+  {
+    "key": "jing-ad-farmers-3",
+    "category": "jingle",
+    "title": "Farmers Insurance",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Farmers Insurance official jingle"
+  },
+  {
+    "key": "jing-ad-liberty-1",
+    "category": "jingle",
+    "title": "Liberty Mutual",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Liberty Mutual official commercial"
+  },
+  {
+    "key": "jing-ad-liberty-2",
+    "category": "jingle",
+    "title": "Liberty Mutual",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Liberty Mutual official TV ad"
+  },
+  {
+    "key": "jing-ad-liberty-3",
+    "category": "jingle",
+    "title": "Liberty Mutual",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Liberty Mutual official jingle"
+  },
+  {
+    "key": "jing-ad-aflac-1",
+    "category": "jingle",
+    "title": "Aflac",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Aflac official commercial"
+  },
+  {
+    "key": "jing-ad-aflac-2",
+    "category": "jingle",
+    "title": "Aflac",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Aflac official TV ad"
+  },
+  {
+    "key": "jing-ad-aflac-3",
+    "category": "jingle",
+    "title": "Aflac",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Aflac official jingle"
+  },
+  {
+    "key": "jing-ad-kitkat-1",
+    "category": "jingle",
+    "title": "Kit Kat",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Kit Kat official commercial"
+  },
+  {
+    "key": "jing-ad-kitkat-2",
+    "category": "jingle",
+    "title": "Kit Kat",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Kit Kat official TV ad"
+  },
+  {
+    "key": "jing-ad-kitkat-3",
+    "category": "jingle",
+    "title": "Kit Kat",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Kit Kat official jingle"
+  },
+  {
+    "key": "jing-ad-oscarmayer-1",
+    "category": "jingle",
+    "title": "Oscar Mayer",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Oscar Mayer official commercial"
+  },
+  {
+    "key": "jing-ad-oscarmayer-2",
+    "category": "jingle",
+    "title": "Oscar Mayer",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Oscar Mayer official TV ad"
+  },
+  {
+    "key": "jing-ad-oscarmayer-3",
+    "category": "jingle",
+    "title": "Oscar Mayer",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Oscar Mayer official jingle"
+  },
+  {
+    "key": "jing-ad-folgers-1",
+    "category": "jingle",
+    "title": "Folgers",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Folgers official commercial"
+  },
+  {
+    "key": "jing-ad-folgers-2",
+    "category": "jingle",
+    "title": "Folgers",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Folgers official TV ad"
+  },
+  {
+    "key": "jing-ad-folgers-3",
+    "category": "jingle",
+    "title": "Folgers",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Folgers official jingle"
+  },
+  {
+    "key": "jing-ad-meowmix-1",
+    "category": "jingle",
+    "title": "Meow Mix",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Meow Mix official commercial"
+  },
+  {
+    "key": "jing-ad-meowmix-2",
+    "category": "jingle",
+    "title": "Meow Mix",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Meow Mix official TV ad"
+  },
+  {
+    "key": "jing-ad-meowmix-3",
+    "category": "jingle",
+    "title": "Meow Mix",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Meow Mix official jingle"
+  },
+  {
+    "key": "jing-ad-bandaid-1",
+    "category": "jingle",
+    "title": "Band-Aid",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Band-Aid official commercial"
+  },
+  {
+    "key": "jing-ad-bandaid-2",
+    "category": "jingle",
+    "title": "Band-Aid",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Band-Aid official TV ad"
+  },
+  {
+    "key": "jing-ad-bandaid-3",
+    "category": "jingle",
+    "title": "Band-Aid",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Band-Aid official jingle"
+  },
+  {
+    "key": "jing-ad-intel-1",
+    "category": "jingle",
+    "title": "Intel",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Intel official commercial"
+  },
+  {
+    "key": "jing-ad-intel-2",
+    "category": "jingle",
+    "title": "Intel",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Intel official TV ad"
+  },
+  {
+    "key": "jing-ad-intel-3",
+    "category": "jingle",
+    "title": "Intel",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Intel official jingle"
+  },
+  {
+    "key": "jing-ad-chevy-1",
+    "category": "jingle",
+    "title": "Chevrolet",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Chevrolet official commercial"
+  },
+  {
+    "key": "jing-ad-chevy-2",
+    "category": "jingle",
+    "title": "Chevrolet",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Chevrolet official TV ad"
+  },
+  {
+    "key": "jing-ad-chevy-3",
+    "category": "jingle",
+    "title": "Chevrolet",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Chevrolet official jingle"
+  },
+  {
+    "key": "jing-ad-ford-1",
+    "category": "jingle",
+    "title": "Ford",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Ford official commercial"
+  },
+  {
+    "key": "jing-ad-ford-2",
+    "category": "jingle",
+    "title": "Ford",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Ford official TV ad"
+  },
+  {
+    "key": "jing-ad-ford-3",
+    "category": "jingle",
+    "title": "Ford",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Ford official jingle"
+  },
+  {
+    "key": "jing-ad-toyota-1",
+    "category": "jingle",
+    "title": "Toyota",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Toyota official commercial"
+  },
+  {
+    "key": "jing-ad-toyota-2",
+    "category": "jingle",
+    "title": "Toyota",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Toyota official TV ad"
+  },
+  {
+    "key": "jing-ad-toyota-3",
+    "category": "jingle",
+    "title": "Toyota",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Toyota official jingle"
+  },
+  {
+    "key": "jing-ad-honda-1",
+    "category": "jingle",
+    "title": "Honda",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Honda official commercial"
+  },
+  {
+    "key": "jing-ad-honda-2",
+    "category": "jingle",
+    "title": "Honda",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Honda official TV ad"
+  },
+  {
+    "key": "jing-ad-honda-3",
+    "category": "jingle",
+    "title": "Honda",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Honda official jingle"
+  },
+  {
+    "key": "jing-ad-bmw-1",
+    "category": "jingle",
+    "title": "BMW",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "BMW official commercial"
+  },
+  {
+    "key": "jing-ad-bmw-2",
+    "category": "jingle",
+    "title": "BMW",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "BMW official TV ad"
+  },
+  {
+    "key": "jing-ad-bmw-3",
+    "category": "jingle",
+    "title": "BMW",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "BMW official jingle"
+  },
+  {
+    "key": "jing-ad-vw-1",
+    "category": "jingle",
+    "title": "Volkswagen",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Volkswagen official commercial"
+  },
+  {
+    "key": "jing-ad-vw-2",
+    "category": "jingle",
+    "title": "Volkswagen",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Volkswagen official TV ad"
+  },
+  {
+    "key": "jing-ad-vw-3",
+    "category": "jingle",
+    "title": "Volkswagen",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Volkswagen official jingle"
+  },
+  {
+    "key": "jing-ad-snickers-1",
+    "category": "jingle",
+    "title": "Snickers",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Snickers official commercial"
+  },
+  {
+    "key": "jing-ad-snickers-2",
+    "category": "jingle",
+    "title": "Snickers",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Snickers official TV ad"
+  },
+  {
+    "key": "jing-ad-snickers-3",
+    "category": "jingle",
+    "title": "Snickers",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Snickers official jingle"
+  },
+  {
+    "key": "jing-ad-mms-1",
+    "category": "jingle",
+    "title": "M&M's",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "M&M's official commercial"
+  },
+  {
+    "key": "jing-ad-mms-2",
+    "category": "jingle",
+    "title": "M&M's",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "M&M's official TV ad"
+  },
+  {
+    "key": "jing-ad-mms-3",
+    "category": "jingle",
+    "title": "M&M's",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "M&M's official jingle"
+  },
+  {
+    "key": "jing-ad-reeses-1",
+    "category": "jingle",
+    "title": "Reese's",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Reese's official commercial"
+  },
+  {
+    "key": "jing-ad-reeses-2",
+    "category": "jingle",
+    "title": "Reese's",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Reese's official TV ad"
+  },
+  {
+    "key": "jing-ad-reeses-3",
+    "category": "jingle",
+    "title": "Reese's",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Reese's official jingle"
+  },
+  {
+    "key": "jing-ad-skittles-1",
+    "category": "jingle",
+    "title": "Skittles",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Skittles official commercial"
+  },
+  {
+    "key": "jing-ad-skittles-2",
+    "category": "jingle",
+    "title": "Skittles",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Skittles official TV ad"
+  },
+  {
+    "key": "jing-ad-skittles-3",
+    "category": "jingle",
+    "title": "Skittles",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Skittles official jingle"
+  },
+  {
+    "key": "jing-ad-oreo-1",
+    "category": "jingle",
+    "title": "Oreo",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Oreo official commercial"
+  },
+  {
+    "key": "jing-ad-oreo-2",
+    "category": "jingle",
+    "title": "Oreo",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Oreo official TV ad"
+  },
+  {
+    "key": "jing-ad-oreo-3",
+    "category": "jingle",
+    "title": "Oreo",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Oreo official jingle"
+  },
+  {
+    "key": "jing-ad-luckycharms-1",
+    "category": "jingle",
+    "title": "Lucky Charms",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Lucky Charms official commercial"
+  },
+  {
+    "key": "jing-ad-luckycharms-2",
+    "category": "jingle",
+    "title": "Lucky Charms",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Lucky Charms official TV ad"
+  },
+  {
+    "key": "jing-ad-luckycharms-3",
+    "category": "jingle",
+    "title": "Lucky Charms",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Lucky Charms official jingle"
+  },
+  {
+    "key": "jing-ad-frostedflakes-1",
+    "category": "jingle",
+    "title": "Frosted Flakes",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Frosted Flakes official commercial"
+  },
+  {
+    "key": "jing-ad-frostedflakes-2",
+    "category": "jingle",
+    "title": "Frosted Flakes",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Frosted Flakes official TV ad"
+  },
+  {
+    "key": "jing-ad-frostedflakes-3",
+    "category": "jingle",
+    "title": "Frosted Flakes",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Frosted Flakes official jingle"
+  },
+  {
+    "key": "jing-ad-cheerios-1",
+    "category": "jingle",
+    "title": "Cheerios",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Cheerios official commercial"
+  },
+  {
+    "key": "jing-ad-cheerios-2",
+    "category": "jingle",
+    "title": "Cheerios",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Cheerios official TV ad"
+  },
+  {
+    "key": "jing-ad-cheerios-3",
+    "category": "jingle",
+    "title": "Cheerios",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Cheerios official jingle"
+  },
+  {
+    "key": "jing-ad-heinz-1",
+    "category": "jingle",
+    "title": "Heinz",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Heinz official commercial"
+  },
+  {
+    "key": "jing-ad-heinz-2",
+    "category": "jingle",
+    "title": "Heinz",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Heinz official TV ad"
+  },
+  {
+    "key": "jing-ad-heinz-3",
+    "category": "jingle",
+    "title": "Heinz",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Heinz official jingle"
+  },
+  {
+    "key": "jing-ad-kraft-1",
+    "category": "jingle",
+    "title": "Kraft",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Kraft official commercial"
+  },
+  {
+    "key": "jing-ad-kraft-2",
+    "category": "jingle",
+    "title": "Kraft",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Kraft official TV ad"
+  },
+  {
+    "key": "jing-ad-kraft-3",
+    "category": "jingle",
+    "title": "Kraft",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Kraft official jingle"
+  },
+  {
+    "key": "jing-ad-jif-1",
+    "category": "jingle",
+    "title": "Jif",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Jif official commercial"
+  },
+  {
+    "key": "jing-ad-jif-2",
+    "category": "jingle",
+    "title": "Jif",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Jif official TV ad"
+  },
+  {
+    "key": "jing-ad-jif-3",
+    "category": "jingle",
+    "title": "Jif",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Jif official jingle"
+  },
+  {
+    "key": "jing-ad-eggo-1",
+    "category": "jingle",
+    "title": "Eggo",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Eggo official commercial"
+  },
+  {
+    "key": "jing-ad-eggo-2",
+    "category": "jingle",
+    "title": "Eggo",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Eggo official TV ad"
+  },
+  {
+    "key": "jing-ad-eggo-3",
+    "category": "jingle",
+    "title": "Eggo",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Eggo official jingle"
+  },
+  {
+    "key": "jing-ad-doritos-1",
+    "category": "jingle",
+    "title": "Doritos",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Doritos official commercial"
+  },
+  {
+    "key": "jing-ad-doritos-2",
+    "category": "jingle",
+    "title": "Doritos",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Doritos official TV ad"
+  },
+  {
+    "key": "jing-ad-doritos-3",
+    "category": "jingle",
+    "title": "Doritos",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Doritos official jingle"
+  },
+  {
+    "key": "jing-ad-lays-1",
+    "category": "jingle",
+    "title": "Lay's",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Lay's official commercial"
+  },
+  {
+    "key": "jing-ad-lays-2",
+    "category": "jingle",
+    "title": "Lay's",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Lay's official TV ad"
+  },
+  {
+    "key": "jing-ad-lays-3",
+    "category": "jingle",
+    "title": "Lay's",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Lay's official jingle"
+  },
+  {
+    "key": "jing-ad-tide-1",
+    "category": "jingle",
+    "title": "Tide",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Tide official commercial"
+  },
+  {
+    "key": "jing-ad-tide-2",
+    "category": "jingle",
+    "title": "Tide",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Tide official TV ad"
+  },
+  {
+    "key": "jing-ad-tide-3",
+    "category": "jingle",
+    "title": "Tide",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Tide official jingle"
+  },
+  {
+    "key": "jing-ad-mrclean-1",
+    "category": "jingle",
+    "title": "Mr. Clean",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Mr. Clean official commercial"
+  },
+  {
+    "key": "jing-ad-mrclean-2",
+    "category": "jingle",
+    "title": "Mr. Clean",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Mr. Clean official TV ad"
+  },
+  {
+    "key": "jing-ad-mrclean-3",
+    "category": "jingle",
+    "title": "Mr. Clean",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Mr. Clean official jingle"
+  },
+  {
+    "key": "jing-ad-oldspice-1",
+    "category": "jingle",
+    "title": "Old Spice",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Old Spice official commercial"
+  },
+  {
+    "key": "jing-ad-oldspice-2",
+    "category": "jingle",
+    "title": "Old Spice",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Old Spice official TV ad"
+  },
+  {
+    "key": "jing-ad-oldspice-3",
+    "category": "jingle",
+    "title": "Old Spice",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Old Spice official jingle"
+  },
+  {
+    "key": "jing-ad-gillette-1",
+    "category": "jingle",
+    "title": "Gillette",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Gillette official commercial"
+  },
+  {
+    "key": "jing-ad-gillette-2",
+    "category": "jingle",
+    "title": "Gillette",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Gillette official TV ad"
+  },
+  {
+    "key": "jing-ad-gillette-3",
+    "category": "jingle",
+    "title": "Gillette",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Gillette official jingle"
+  },
+  {
+    "key": "jing-ad-crest-1",
+    "category": "jingle",
+    "title": "Crest",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Crest official commercial"
+  },
+  {
+    "key": "jing-ad-crest-2",
+    "category": "jingle",
+    "title": "Crest",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Crest official TV ad"
+  },
+  {
+    "key": "jing-ad-crest-3",
+    "category": "jingle",
+    "title": "Crest",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Crest official jingle"
+  },
+  {
+    "key": "jing-ad-nike-1",
+    "category": "jingle",
+    "title": "Nike",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Nike official commercial"
+  },
+  {
+    "key": "jing-ad-nike-2",
+    "category": "jingle",
+    "title": "Nike",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Nike official TV ad"
+  },
+  {
+    "key": "jing-ad-nike-3",
+    "category": "jingle",
+    "title": "Nike",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Nike official jingle"
+  },
+  {
+    "key": "jing-ad-target-1",
+    "category": "jingle",
+    "title": "Target",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Target official commercial"
+  },
+  {
+    "key": "jing-ad-target-2",
+    "category": "jingle",
+    "title": "Target",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Target official TV ad"
+  },
+  {
+    "key": "jing-ad-target-3",
+    "category": "jingle",
+    "title": "Target",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Target official jingle"
+  },
+  {
+    "key": "jing-ad-walmart-1",
+    "category": "jingle",
+    "title": "Walmart",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Walmart official commercial"
+  },
+  {
+    "key": "jing-ad-walmart-2",
+    "category": "jingle",
+    "title": "Walmart",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Walmart official TV ad"
+  },
+  {
+    "key": "jing-ad-walmart-3",
+    "category": "jingle",
+    "title": "Walmart",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Walmart official jingle"
+  },
+  {
+    "key": "jing-ad-tmobile-1",
+    "category": "jingle",
+    "title": "T-Mobile",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "T-Mobile official commercial"
+  },
+  {
+    "key": "jing-ad-tmobile-2",
+    "category": "jingle",
+    "title": "T-Mobile",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "T-Mobile official TV ad"
+  },
+  {
+    "key": "jing-ad-tmobile-3",
+    "category": "jingle",
+    "title": "T-Mobile",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "T-Mobile official jingle"
+  },
+  {
+    "key": "jing-ad-verizon-1",
+    "category": "jingle",
+    "title": "Verizon",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Verizon official commercial"
+  },
+  {
+    "key": "jing-ad-verizon-2",
+    "category": "jingle",
+    "title": "Verizon",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Verizon official TV ad"
+  },
+  {
+    "key": "jing-ad-verizon-3",
+    "category": "jingle",
+    "title": "Verizon",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Verizon official jingle"
+  },
+  {
+    "key": "jing-ad-att-1",
+    "category": "jingle",
+    "title": "AT&T",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "AT&T official commercial"
+  },
+  {
+    "key": "jing-ad-att-2",
+    "category": "jingle",
+    "title": "AT&T",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "AT&T official TV ad"
+  },
+  {
+    "key": "jing-ad-att-3",
+    "category": "jingle",
+    "title": "AT&T",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "AT&T official jingle"
+  },
+  {
+    "key": "jing-ad-visa-1",
+    "category": "jingle",
+    "title": "Visa",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Visa official commercial"
+  },
+  {
+    "key": "jing-ad-visa-2",
+    "category": "jingle",
+    "title": "Visa",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Visa official TV ad"
+  },
+  {
+    "key": "jing-ad-visa-3",
+    "category": "jingle",
+    "title": "Visa",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Visa official jingle"
+  },
+  {
+    "key": "jing-ad-mastercard-1",
+    "category": "jingle",
+    "title": "Mastercard",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Mastercard official commercial"
+  },
+  {
+    "key": "jing-ad-mastercard-2",
+    "category": "jingle",
+    "title": "Mastercard",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Mastercard official TV ad"
+  },
+  {
+    "key": "jing-ad-mastercard-3",
+    "category": "jingle",
+    "title": "Mastercard",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Mastercard official jingle"
+  },
+  {
+    "key": "jing-ad-capitalone-1",
+    "category": "jingle",
+    "title": "Capital One",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Capital One official commercial"
+  },
+  {
+    "key": "jing-ad-capitalone-2",
+    "category": "jingle",
+    "title": "Capital One",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Capital One official TV ad"
+  },
+  {
+    "key": "jing-ad-capitalone-3",
+    "category": "jingle",
+    "title": "Capital One",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Capital One official jingle"
+  },
+  {
+    "key": "jing-ad-apple-1",
+    "category": "jingle",
+    "title": "Apple",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Apple official commercial"
+  },
+  {
+    "key": "jing-ad-apple-2",
+    "category": "jingle",
+    "title": "Apple",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Apple official TV ad"
+  },
+  {
+    "key": "jing-ad-apple-3",
+    "category": "jingle",
+    "title": "Apple",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Apple official jingle"
+  },
+  {
+    "key": "jing-ad-microsoft-1",
+    "category": "jingle",
+    "title": "Microsoft",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Microsoft official commercial"
+  },
+  {
+    "key": "jing-ad-microsoft-2",
+    "category": "jingle",
+    "title": "Microsoft",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Microsoft official TV ad"
+  },
+  {
+    "key": "jing-ad-microsoft-3",
+    "category": "jingle",
+    "title": "Microsoft",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Microsoft official jingle"
+  },
+  {
+    "key": "jing-ad-bud-1",
+    "category": "jingle",
+    "title": "Budweiser",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Budweiser official commercial"
+  },
+  {
+    "key": "jing-ad-bud-2",
+    "category": "jingle",
+    "title": "Budweiser",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Budweiser official TV ad"
+  },
+  {
+    "key": "jing-ad-bud-3",
+    "category": "jingle",
+    "title": "Budweiser",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Budweiser official jingle"
+  },
+  {
+    "key": "jing-ad-budlight-1",
+    "category": "jingle",
+    "title": "Bud Light",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Bud Light official commercial"
+  },
+  {
+    "key": "jing-ad-budlight-2",
+    "category": "jingle",
+    "title": "Bud Light",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Bud Light official TV ad"
+  },
+  {
+    "key": "jing-ad-budlight-3",
+    "category": "jingle",
+    "title": "Bud Light",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Bud Light official jingle"
+  },
+  {
+    "key": "jing-ad-dunkin-1",
+    "category": "jingle",
+    "title": "Dunkin'",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Dunkin' official commercial"
+  },
+  {
+    "key": "jing-ad-dunkin-2",
+    "category": "jingle",
+    "title": "Dunkin'",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Dunkin' official TV ad"
+  },
+  {
+    "key": "jing-ad-dunkin-3",
+    "category": "jingle",
+    "title": "Dunkin'",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Dunkin' official jingle"
+  },
+  {
+    "key": "jing-ad-southwest-1",
+    "category": "jingle",
+    "title": "Southwest",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Southwest official commercial"
+  },
+  {
+    "key": "jing-ad-southwest-2",
+    "category": "jingle",
+    "title": "Southwest",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Southwest official TV ad"
+  },
+  {
+    "key": "jing-ad-southwest-3",
+    "category": "jingle",
+    "title": "Southwest",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Southwest official jingle"
+  },
+  {
+    "key": "jing-ad-ups-1",
+    "category": "jingle",
+    "title": "UPS",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "UPS official commercial"
+  },
+  {
+    "key": "jing-ad-ups-2",
+    "category": "jingle",
+    "title": "UPS",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "UPS official TV ad"
+  },
+  {
+    "key": "jing-ad-ups-3",
+    "category": "jingle",
+    "title": "UPS",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "UPS official jingle"
+  },
+  {
+    "key": "jing-ad-ge-1",
+    "category": "jingle",
+    "title": "GE",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "GE official commercial"
+  },
+  {
+    "key": "jing-ad-ge-2",
+    "category": "jingle",
+    "title": "GE",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "GE official TV ad"
+  },
+  {
+    "key": "jing-ad-ge-3",
+    "category": "jingle",
+    "title": "GE",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "GE official jingle"
+  },
+  {
+    "key": "jing-ad-samsung-1",
+    "category": "jingle",
+    "title": "Samsung",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Samsung official commercial"
+  },
+  {
+    "key": "jing-ad-samsung-2",
+    "category": "jingle",
+    "title": "Samsung",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Samsung official TV ad"
+  },
+  {
+    "key": "jing-ad-samsung-3",
+    "category": "jingle",
+    "title": "Samsung",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Samsung official jingle"
+  },
+  {
+    "key": "jing-ad-fedex-1",
+    "category": "jingle",
+    "title": "FedEx",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "FedEx official commercial"
+  },
+  {
+    "key": "jing-ad-fedex-2",
+    "category": "jingle",
+    "title": "FedEx",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "FedEx official TV ad"
+  },
+  {
+    "key": "jing-ad-fedex-3",
+    "category": "jingle",
+    "title": "FedEx",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "FedEx official jingle"
+  },
+  {
+    "key": "jing-ad-united-1",
+    "category": "jingle",
+    "title": "United Airlines",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "United Airlines official commercial"
+  },
+  {
+    "key": "jing-ad-united-2",
+    "category": "jingle",
+    "title": "United Airlines",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "United Airlines official TV ad"
+  },
+  {
+    "key": "jing-ad-united-3",
+    "category": "jingle",
+    "title": "United Airlines",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "United Airlines official jingle"
+  },
+  {
+    "key": "jing-ad-delta-1",
+    "category": "jingle",
+    "title": "Delta",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Delta official commercial"
+  },
+  {
+    "key": "jing-ad-delta-2",
+    "category": "jingle",
+    "title": "Delta",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Delta official TV ad"
+  },
+  {
+    "key": "jing-ad-delta-3",
+    "category": "jingle",
+    "title": "Delta",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Delta official jingle"
+  },
+  {
+    "key": "jing-ad-usaa-1",
+    "category": "jingle",
+    "title": "USAA",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "USAA official commercial"
+  },
+  {
+    "key": "jing-ad-usaa-2",
+    "category": "jingle",
+    "title": "USAA",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "USAA official TV ad"
+  },
+  {
+    "key": "jing-ad-usaa-3",
+    "category": "jingle",
+    "title": "USAA",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "USAA official jingle"
+  },
+  {
+    "key": "jing-ad-metlife-1",
+    "category": "jingle",
+    "title": "MetLife",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "MetLife official commercial"
+  },
+  {
+    "key": "jing-ad-metlife-2",
+    "category": "jingle",
+    "title": "MetLife",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "MetLife official TV ad"
+  },
+  {
+    "key": "jing-ad-metlife-3",
+    "category": "jingle",
+    "title": "MetLife",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "MetLife official jingle"
+  },
+  {
+    "key": "jing-ad-digiorno-1",
+    "category": "jingle",
+    "title": "DiGiorno",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "DiGiorno official commercial"
+  },
+  {
+    "key": "jing-ad-digiorno-2",
+    "category": "jingle",
+    "title": "DiGiorno",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "DiGiorno official TV ad"
+  },
+  {
+    "key": "jing-ad-digiorno-3",
+    "category": "jingle",
+    "title": "DiGiorno",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "DiGiorno official jingle"
+  },
+  {
+    "key": "jing-ad-empire-1",
+    "category": "jingle",
+    "title": "Empire Today",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Empire Today official commercial"
+  },
+  {
+    "key": "jing-ad-empire-2",
+    "category": "jingle",
+    "title": "Empire Today",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Empire Today official TV ad"
+  },
+  {
+    "key": "jing-ad-empire-3",
+    "category": "jingle",
+    "title": "Empire Today",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Empire Today official jingle"
+  },
+  {
+    "key": "jing-ad-ace-1",
+    "category": "jingle",
+    "title": "Ace Hardware",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Ace Hardware official commercial"
+  },
+  {
+    "key": "jing-ad-ace-2",
+    "category": "jingle",
+    "title": "Ace Hardware",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Ace Hardware official TV ad"
+  },
+  {
+    "key": "jing-ad-ace-3",
+    "category": "jingle",
+    "title": "Ace Hardware",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Ace Hardware official jingle"
+  },
+  {
+    "key": "jing-ad-menards-1",
+    "category": "jingle",
+    "title": "Menards",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Menards official commercial"
+  },
+  {
+    "key": "jing-ad-menards-2",
+    "category": "jingle",
+    "title": "Menards",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Menards official TV ad"
+  },
+  {
+    "key": "jing-ad-menards-3",
+    "category": "jingle",
+    "title": "Menards",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Menards official jingle"
+  },
+  {
+    "key": "jing-ad-staples-1",
+    "category": "jingle",
+    "title": "Staples",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Staples official commercial"
+  },
+  {
+    "key": "jing-ad-staples-2",
+    "category": "jingle",
+    "title": "Staples",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Staples official TV ad"
+  },
+  {
+    "key": "jing-ad-staples-3",
+    "category": "jingle",
+    "title": "Staples",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Staples official jingle"
+  },
+  {
+    "key": "jing-ad-dosequis-1",
+    "category": "jingle",
+    "title": "Dos Equis",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Dos Equis official commercial"
+  },
+  {
+    "key": "jing-ad-dosequis-2",
+    "category": "jingle",
+    "title": "Dos Equis",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Dos Equis official TV ad"
+  },
+  {
+    "key": "jing-ad-dosequis-3",
+    "category": "jingle",
+    "title": "Dos Equis",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Dos Equis official jingle"
+  },
+  {
+    "key": "jing-ad-greyhound-1",
+    "category": "jingle",
+    "title": "Greyhound",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Greyhound official commercial"
+  },
+  {
+    "key": "jing-ad-greyhound-2",
+    "category": "jingle",
+    "title": "Greyhound",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Greyhound official TV ad"
+  },
+  {
+    "key": "jing-ad-greyhound-3",
+    "category": "jingle",
+    "title": "Greyhound",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Greyhound official jingle"
+  },
+  {
+    "key": "jing-ad-maybelline-1",
+    "category": "jingle",
+    "title": "Maybelline",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Maybelline official commercial"
+  },
+  {
+    "key": "jing-ad-maybelline-2",
+    "category": "jingle",
+    "title": "Maybelline",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Maybelline official TV ad"
+  },
+  {
+    "key": "jing-ad-maybelline-3",
+    "category": "jingle",
+    "title": "Maybelline",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Maybelline official jingle"
+  },
+  {
+    "key": "jing-ad-covergirl-1",
+    "category": "jingle",
+    "title": "CoverGirl",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "CoverGirl official commercial"
+  },
+  {
+    "key": "jing-ad-covergirl-2",
+    "category": "jingle",
+    "title": "CoverGirl",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "CoverGirl official TV ad"
+  },
+  {
+    "key": "jing-ad-covergirl-3",
+    "category": "jingle",
+    "title": "CoverGirl",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "CoverGirl official jingle"
+  },
+  {
+    "key": "jing-ad-loreal-1",
+    "category": "jingle",
+    "title": "L'Oréal",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "L'Oréal official commercial"
+  },
+  {
+    "key": "jing-ad-loreal-2",
+    "category": "jingle",
+    "title": "L'Oréal",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "L'Oréal official TV ad"
+  },
+  {
+    "key": "jing-ad-loreal-3",
+    "category": "jingle",
+    "title": "L'Oréal",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "L'Oréal official jingle"
+  },
+  {
+    "key": "jing-ad-underarmour-1",
+    "category": "jingle",
+    "title": "Under Armour",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Under Armour official commercial"
+  },
+  {
+    "key": "jing-ad-underarmour-2",
+    "category": "jingle",
+    "title": "Under Armour",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Under Armour official TV ad"
+  },
+  {
+    "key": "jing-ad-underarmour-3",
+    "category": "jingle",
+    "title": "Under Armour",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Under Armour official jingle"
+  },
+  {
+    "key": "jing-ad-homedepot-1",
+    "category": "jingle",
+    "title": "The Home Depot",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "The Home Depot official commercial"
+  },
+  {
+    "key": "jing-ad-homedepot-2",
+    "category": "jingle",
+    "title": "The Home Depot",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "The Home Depot official TV ad"
+  },
+  {
+    "key": "jing-ad-homedepot-3",
+    "category": "jingle",
+    "title": "The Home Depot",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "The Home Depot official jingle"
+  },
+  {
+    "key": "jing-ad-lowes-1",
+    "category": "jingle",
+    "title": "Lowe's",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Lowe's official commercial"
+  },
+  {
+    "key": "jing-ad-lowes-2",
+    "category": "jingle",
+    "title": "Lowe's",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Lowe's official TV ad"
+  },
+  {
+    "key": "jing-ad-lowes-3",
+    "category": "jingle",
+    "title": "Lowe's",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Lowe's official jingle"
+  },
+  {
+    "key": "jing-ad-bestbuy-1",
+    "category": "jingle",
+    "title": "Best Buy",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Best Buy official commercial"
+  },
+  {
+    "key": "jing-ad-bestbuy-2",
+    "category": "jingle",
+    "title": "Best Buy",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Best Buy official TV ad"
+  },
+  {
+    "key": "jing-ad-bestbuy-3",
+    "category": "jingle",
+    "title": "Best Buy",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Best Buy official jingle"
+  },
+  {
+    "key": "jing-ad-ikea-1",
+    "category": "jingle",
+    "title": "IKEA",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "IKEA official commercial"
+  },
+  {
+    "key": "jing-ad-ikea-2",
+    "category": "jingle",
+    "title": "IKEA",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "IKEA official TV ad"
+  },
+  {
+    "key": "jing-ad-ikea-3",
+    "category": "jingle",
+    "title": "IKEA",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "IKEA official jingle"
+  },
+  {
+    "key": "jing-ad-macys-1",
+    "category": "jingle",
+    "title": "Macy's",
+    "themeName": "Official Commercial",
+    "year": 2013,
+    "aliases": [],
+    "q": "Macy's official commercial"
+  },
+  {
+    "key": "jing-ad-macys-2",
+    "category": "jingle",
+    "title": "Macy's",
+    "themeName": "Official Commercial 2",
+    "year": 2014,
+    "aliases": [],
+    "q": "Macy's official TV ad"
+  },
+  {
+    "key": "jing-ad-macys-3",
+    "category": "jingle",
+    "title": "Macy's",
+    "themeName": "Official Commercial 3",
+    "year": 2015,
+    "aliases": [],
+    "q": "Macy's official jingle"
+  }
+]

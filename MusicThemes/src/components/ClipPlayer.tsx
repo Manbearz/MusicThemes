@@ -3,8 +3,14 @@ import { CLIP_TIERS, SEGMENT_WEIGHTS, formatDuration, unlockedAt } from '../lib/
 import {
   EMBED_MEDIA_ALLOW,
   canUseYouTubeEmbed,
-  clipSources,
+  localClipUrl,
   pageIsEmbedded,
+  probeSavedClip,
+  savedClipUrl,
+  warmLocalClip,
+  commandYouTube,
+  watchYouTubePlaying,
+  watchYouTubeState,
   youtubeEmbedUrl,
 } from '../lib/youtube.ts'
 
@@ -15,23 +21,33 @@ type ClipPlayerProps = {
   stage: number
   finished: boolean
   accentClass: string
+  replayShort?: boolean
   onError?: () => void
 }
+
+const SHORT_REPLAY_GAP = 1.5
 
 type Engine = 'file' | 'youtube'
 
 export function ClipPlayer({
   videoId,
   start,
-  volume: _volume,
+  volume,
   stage,
   finished,
   accentClass,
+  replayShort = false,
   onError,
 }: ClipPlayerProps) {
   const audioRef = useRef<HTMLAudioElement | null>(null)
   const ytFrameRef = useRef<HTMLIFrameElement | null>(null)
+  const ytWatchRef = useRef<(() => void) | null>(null)
+  const ytVolumeRef = useRef(0)
   const rafRef = useRef(0)
+  const stopTimerRef = useRef(0)
+  const replayTimerRef = useRef(0)
+  const audioEndedRef = useRef<(() => void) | null>(null)
+  const playGenRef = useRef(0)
   const unlockedRef = useRef(0.5)
   const onErrorRef = useRef(onError)
   onErrorRef.current = onError
@@ -67,7 +83,7 @@ export function ClipPlayer({
     if (!audio) return
 
     audio.preload = 'auto'
-    audio.volume = 1
+    audio.volume = Math.min(1, Math.max(0, volume / 100))
 
     const failOrYouTube = () => {
       if (cancelled) return
@@ -80,9 +96,6 @@ export function ClipPlayer({
       onErrorRef.current?.()
     }
 
-    const sources = clipSources(videoId, start)
-    let sourceIndex = 0
-
     const onReady = () => {
       if (cancelled) return
       window.clearTimeout(readyTimer)
@@ -90,29 +103,41 @@ export function ClipPlayer({
     }
     const onAudioError = () => {
       if (cancelled) return
-      sourceIndex += 1
-      if (sourceIndex < sources.length) {
-        audio.src = sources[sourceIndex]
-        audio.load()
-        return
-      }
       failOrYouTube()
     }
 
     audio.addEventListener('canplay', onReady)
     audio.addEventListener('loadeddata', onReady)
     audio.addEventListener('error', onAudioError)
-    audio.src = sources[0]
-    audio.load()
 
-    readyTimer = window.setTimeout(failOrYouTube, 8000)
+    void probeSavedClip(videoId, start).then((saved) => {
+      if (cancelled) return
+      if (saved) {
+        audio.src = savedClipUrl(videoId, start)
+        audio.load()
+        readyTimer = window.setTimeout(failOrYouTube, 8000)
+        return
+      }
+      warmLocalClip(videoId, start)
+      if (canUseYouTubeEmbed()) {
+        setEngine('youtube')
+        return
+      }
+      audio.src = localClipUrl(videoId, start)
+      audio.load()
+      readyTimer = window.setTimeout(failOrYouTube, 8000)
+    })
     return () => {
       cancelled = true
       window.clearTimeout(readyTimer)
       cancelAnimationFrame(rafRef.current)
+      window.clearTimeout(stopTimerRef.current)
+      window.clearTimeout(replayTimerRef.current)
+      playGenRef.current += 1
       audio.removeEventListener('canplay', onReady)
       audio.removeEventListener('loadeddata', onReady)
       audio.removeEventListener('error', onAudioError)
+      window.clearInterval(ytVolumeRef.current)
       audio.pause()
       audio.removeAttribute('src')
       audio.load()
@@ -127,6 +152,12 @@ export function ClipPlayer({
     setElapsed(0)
     return () => {
       cancelAnimationFrame(rafRef.current)
+      window.clearTimeout(stopTimerRef.current)
+      window.clearTimeout(replayTimerRef.current)
+      playGenRef.current += 1
+      window.clearInterval(ytVolumeRef.current)
+      ytWatchRef.current?.()
+      ytWatchRef.current = null
       const frame = ytFrameRef.current
       if (frame) frame.src = 'about:blank'
     }
@@ -134,12 +165,21 @@ export function ClipPlayer({
 
   useEffect(() => {
     cancelAnimationFrame(rafRef.current)
+    window.clearTimeout(stopTimerRef.current)
+    window.clearTimeout(replayTimerRef.current)
+    playGenRef.current += 1
+    window.clearInterval(ytVolumeRef.current)
+    ytWatchRef.current?.()
+    ytWatchRef.current = null
     if (audioRef.current) {
       audioRef.current.pause()
       audioRef.current.currentTime = 0
     }
     const frame = ytFrameRef.current
-    if (frame && engine === 'youtube') frame.src = 'about:blank'
+    if (frame && engine === 'youtube') {
+      commandYouTube(frame, 'pauseVideo')
+      frame.src = 'about:blank'
+    }
     setPlaying(false)
     setElapsed(0)
   }, [stage, start, engine])
@@ -147,22 +187,44 @@ export function ClipPlayer({
   useEffect(() => {
     if (!finished) return
     cancelAnimationFrame(rafRef.current)
+    window.clearTimeout(stopTimerRef.current)
+    window.clearTimeout(replayTimerRef.current)
+    playGenRef.current += 1
+    window.clearInterval(ytVolumeRef.current)
+    ytWatchRef.current?.()
+    ytWatchRef.current = null
     audioRef.current?.pause()
     const frame = ytFrameRef.current
-    if (frame) frame.src = 'about:blank'
+    if (frame) {
+      commandYouTube(frame, 'pauseVideo')
+      frame.src = 'about:blank'
+    }
     setPlaying(false)
   }, [finished])
 
   function stopPlayback() {
+    playGenRef.current += 1
     cancelAnimationFrame(rafRef.current)
+    window.clearTimeout(stopTimerRef.current)
+    window.clearTimeout(replayTimerRef.current)
+    window.clearInterval(ytVolumeRef.current)
+    ytWatchRef.current?.()
+    ytWatchRef.current = null
     const audio = audioRef.current
     if (audio) {
+      if (audioEndedRef.current) {
+        audio.removeEventListener('ended', audioEndedRef.current)
+        audioEndedRef.current = null
+      }
       audio.loop = false
       audio.pause()
       audio.currentTime = 0
     }
     const frame = ytFrameRef.current
-    if (frame && engine === 'youtube') frame.src = 'about:blank'
+    if (frame && engine === 'youtube') {
+      commandYouTube(frame, 'pauseVideo')
+      frame.src = 'about:blank'
+    }
     setPlaying(false)
   }
 
@@ -176,9 +238,53 @@ export function ClipPlayer({
   function playFromStart() {
     unlockAudioContext()
     const limit = unlockedRef.current
+    const gen = playGenRef.current + 1
+    playGenRef.current = gen
     cancelAnimationFrame(rafRef.current)
+    window.clearTimeout(stopTimerRef.current)
+    window.clearTimeout(replayTimerRef.current)
     setElapsed(0)
     setPlaying(true)
+
+    let startedAt = 0
+
+    const finish = () => {
+      if (playGenRef.current !== gen) return
+      stopPlayback()
+      setElapsed(limit)
+    }
+
+    const remaining = () => (startedAt ? limit - (performance.now() - startedAt) / 1000 : limit)
+
+    const scheduleReplay = (replay: () => void) => {
+      if (!replayShort || playGenRef.current !== gen) return
+      if (remaining() <= SHORT_REPLAY_GAP + 0.25) return
+      window.clearTimeout(replayTimerRef.current)
+      replayTimerRef.current = window.setTimeout(() => {
+        if (playGenRef.current !== gen) return
+        if (remaining() <= 0.2) return
+        replay()
+      }, Math.round(SHORT_REPLAY_GAP * 1000))
+    }
+
+    const armClock = () => {
+      if (playGenRef.current !== gen) return
+      if (startedAt) return
+      startedAt = performance.now()
+      window.clearTimeout(stopTimerRef.current)
+      stopTimerRef.current = window.setTimeout(finish, Math.max(40, Math.round(limit * 1000)))
+      const tick = () => {
+        if (playGenRef.current !== gen) return
+        const heard = (performance.now() - startedAt) / 1000
+        setElapsed(Math.min(limit, Math.max(0, heard)))
+        if (heard >= limit - 0.01) {
+          finish()
+          return
+        }
+        rafRef.current = requestAnimationFrame(tick)
+      }
+      rafRef.current = requestAnimationFrame(tick)
+    }
 
     if (engine === 'youtube') {
       const frame = ytFrameRef.current
@@ -187,51 +293,62 @@ export function ClipPlayer({
       frame.setAttribute('allow', EMBED_MEDIA_ALLOW)
       // Assign src in this click so the browser treats it as a user gesture.
       frame.src = youtubeEmbedUrl(videoId, start, true)
-      const started = performance.now()
-      const tick = () => {
-        const heard = (performance.now() - started) / 1000
-        setElapsed(Math.min(limit, Math.max(0, heard)))
-        if (heard >= limit - 0.02) {
-          stopPlayback()
-          setElapsed(limit)
-          return
-        }
-        rafRef.current = requestAnimationFrame(tick)
+      const applyVolume = () => commandYouTube(frame, 'setVolume', [volume])
+      window.clearInterval(ytVolumeRef.current)
+      ytVolumeRef.current = window.setInterval(applyVolume, 200)
+      ytWatchRef.current?.()
+      const stopPlaying = watchYouTubePlaying(
+        frame,
+        () => {
+          applyVolume()
+          armClock()
+        },
+        finish,
+      )
+      const stopEnded = replayShort
+        ? watchYouTubeState(frame, (state) => {
+            if (state !== 0) return
+            scheduleReplay(() => {
+              commandYouTube(frame, 'seekTo', [start, true])
+              commandYouTube(frame, 'playVideo')
+            })
+          })
+        : () => undefined
+      ytWatchRef.current = () => {
+        stopPlaying()
+        stopEnded()
       }
-      rafRef.current = requestAnimationFrame(tick)
       return
     }
 
     const audio = audioRef.current
     if (!audio?.src) return
+    if (audioEndedRef.current) audio.removeEventListener('ended', audioEndedRef.current)
+    const onEnded = () => {
+      if (playGenRef.current !== gen) return
+      scheduleReplay(() => {
+        audio.currentTime = 0
+        void audio.play()
+      })
+    }
+    audioEndedRef.current = onEnded
+    audio.addEventListener('ended', onEnded)
     audio.muted = false
-    audio.volume = 1
-    audio.loop = true
+    audio.volume = Math.min(1, Math.max(0, volume / 100))
+    audio.loop = false
     audio.currentTime = 0
-    const started = performance.now()
-    void audio.play().catch(() => {
-      setPlaying(false)
-      setFailed(true)
-      onErrorRef.current?.()
-    })
-
-    const tick = () => {
-      if (audio.error) {
+    void audio
+      .play()
+      .then(() => {
+        if (playGenRef.current !== gen) return
+        armClock()
+      })
+      .catch(() => {
+        if (playGenRef.current !== gen) return
         setPlaying(false)
         setFailed(true)
         onErrorRef.current?.()
-        return
-      }
-      const heard = (performance.now() - started) / 1000
-      setElapsed(Math.min(limit, Math.max(0, heard)))
-      if (heard >= limit - 0.02) {
-        stopPlayback()
-        setElapsed(limit)
-        return
-      }
-      rafRef.current = requestAnimationFrame(tick)
-    }
-    rafRef.current = requestAnimationFrame(tick)
+      })
   }
 
   function togglePlay() {

@@ -29,6 +29,34 @@ export const CATEGORIES: Record<CategoryId, CategoryMeta> = {
     blurb: 'Title themes, overworlds, boss cues, and the in-game tracks everyone knows.',
     hint: 'Name the specific game',
   },
+  jingle: {
+    id: 'jingle',
+    label: 'Jingles',
+    shortLabel: 'Jingles',
+    blurb: 'Classic jingles and sound-only logos. Name the brand.',
+    hint: 'Name the brand or product',
+  },
+  music: {
+    id: 'music',
+    label: 'Music',
+    shortLabel: 'Music',
+    blurb: 'The songs themselves — hits, deep cuts, and the artists behind them.',
+    hint: 'Name the specific song',
+  },
 }
 
-export const CATEGORY_ORDER: CategoryId[] = ['tv', 'anime', 'movie', 'game']
+export const CATEGORY_ORDER: CategoryId[] = ['tv', 'anime', 'movie', 'game', 'jingle', 'music']
+
+/** YouTube/file playback 0–100. Anime openings are mixed hotter than the other catalogs. */
+export const CATEGORY_PLAYBACK_VOLUME: Record<CategoryId, number> = {
+  tv: 100,
+  anime: 70,
+  movie: 100,
+  game: 100,
+  jingle: 100,
+  music: 100,
+}
+
+export function playbackVolume(category: CategoryId): number {
+  return CATEGORY_PLAYBACK_VOLUME[category]
+}

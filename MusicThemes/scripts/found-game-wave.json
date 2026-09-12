@@ -1,0 +1,517 @@
+{
+  "ds2-majula": {
+    "key": "ds2-majula",
+    "title": "Dark Souls II",
+    "themeName": "Majula",
+    "year": 2014,
+    "aliases": [
+      "dark souls 2",
+      "ds2",
+      "majula"
+    ],
+    "composer": "Motoi Sakuraba",
+    "q": "Majula Dark Souls 2 official soundtrack Topic",
+    "hit": {
+      "youtubeId": "BeJ-Kscdp4w",
+      "title": "Majula",
+      "author": "Motoi Sakuraba - Topic"
+    }
+  },
+  "ds2-firekeepers": {
+    "key": "ds2-firekeepers",
+    "title": "Dark Souls II",
+    "themeName": "Fire Keepers",
+    "year": 2014,
+    "aliases": [
+      "dark souls 2",
+      "ds2"
+    ],
+    "composer": "Motoi Sakuraba",
+    "q": "Fire Keepers Dark Souls 2 official soundtrack Topic",
+    "hit": {
+      "youtubeId": "1j70nIH8qS8",
+      "title": "Fire Keepers",
+      "author": "Motoi Sakuraba - Topic"
+    }
+  },
+  "demons-old": {
+    "key": "demons-old",
+    "title": "Demon's Souls",
+    "themeName": "The Old One",
+    "year": 2009,
+    "aliases": [
+      "demons souls",
+      "demon souls"
+    ],
+    "composer": "Shunsuke Kida",
+    "q": "The Old One Demon's Souls official soundtrack Topic",
+    "hit": {
+      "youtubeId": "X-6QgnJE1qU",
+      "title": "The Old One",
+      "author": "SIE Sound Team - Topic"
+    }
+  },
+  "demons-maiden": {
+    "key": "demons-maiden",
+    "title": "Demon's Souls",
+    "themeName": "Maiden in Black",
+    "year": 2009,
+    "aliases": [
+      "demons souls",
+      "demon souls"
+    ],
+    "composer": "Shunsuke Kida",
+    "q": "Maiden in Black Demon's Souls official soundtrack Topic",
+    "hit": {
+      "youtubeId": "vkVtI7-Mc68",
+      "title": "Maiden in Black",
+      "author": "SIE Sound Team - Topic"
+    }
+  },
+  "lies-overture": {
+    "key": "lies-overture",
+    "title": "Lies of P",
+    "themeName": "Overture",
+    "year": 2023,
+    "aliases": [
+      "lies of p"
+    ],
+    "composer": "18Hz",
+    "q": "Overture Lies of P official soundtrack Topic",
+    "hit": {
+      "youtubeId": "GrycjQaR5FI",
+      "title": "OVERTURE",
+      "author": "Lies of P - Topic"
+    }
+  },
+  "lies-why": {
+    "key": "lies-why",
+    "title": "Lies of P",
+    "themeName": "Why",
+    "year": 2023,
+    "aliases": [
+      "lies of p"
+    ],
+    "composer": "Choi Seongha",
+    "q": "Why Lies of P official soundtrack Topic",
+    "hit": {
+      "youtubeId": "txXoybFyIRE",
+      "title": "Why",
+      "author": "Lies of P - Topic"
+    }
+  },
+  "cod4": {
+    "key": "cod4",
+    "title": "Call of Duty 4: Modern Warfare",
+    "themeName": "Main Theme",
+    "year": 2007,
+    "aliases": [
+      "cod 4",
+      "cod4",
+      "call of duty 4",
+      "modern warfare 2007"
+    ],
+    "composer": "Harry Gregson-Williams",
+    "q": "Harry Gregson-Williams Call of Duty 4 Theme Topic",
+    "hit": null
+  },
+  "mw2": {
+    "key": "mw2",
+    "title": "Call of Duty: Modern Warfare 2",
+    "themeName": "Main Theme",
+    "year": 2009,
+    "aliases": [
+      "mw2",
+      "modern warfare 2",
+      "cod mw2"
+    ],
+    "themeName": "Opening Titles",
+    "composer": "Hans Zimmer",
+    "q": "Hans Zimmer Modern Warfare 2 Theme Topic official audio",
+    "replace": true,
+    "hit": {
+      "youtubeId": "elZukfP_R8w",
+      "title": "Opening Titles",
+      "author": "Hans Zimmer - Topic"
+    }
+  },
+  "mw3": {
+    "key": "mw3",
+    "title": "Call of Duty: Modern Warfare 3",
+    "themeName": "Main Theme",
+    "year": 2011,
+    "aliases": [
+      "mw3",
+      "modern warfare 3"
+    ],
+    "composer": "Brian Tyler",
+    "q": "Brian Tyler Modern Warfare 3 Theme Topic",
+    "hit": {
+      "youtubeId": "NAU6kuAxYqo",
+      "title": "Call Of Duty: MW3",
+      "author": "Brian Tyler - Topic"
+    }
+  },
+  "bo1": {
+    "key": "bo1",
+    "title": "Call of Duty: Black Ops",
+    "themeName": "Main Theme",
+    "year": 2010,
+    "aliases": [
+      "black ops",
+      "cod bo1",
+      "call of duty black ops"
+    ],
+    "composer": "Sean Murray",
+    "q": "Sean Murray Black Ops Theme Topic official",
+    "hit": null
+  },
+  "bo1-115": {
+    "key": "bo1-115",
+    "title": "Call of Duty: Black Ops",
+    "themeName": "115",
+    "year": 2008,
+    "aliases": [
+      "black ops",
+      "cod 115",
+      "waw 115"
+    ],
+    "composer": "Treyarch",
+    "q": "115 Call of Duty Black Ops official soundtrack Topic Elena Siegman",
+    "hit": {
+      "youtubeId": "5fmXjVuyVKo",
+      "title": "115 (Remastered)",
+      "author": "Kevin Sherwood - Topic"
+    }
+  },
+  "bo2": {
+    "key": "bo2",
+    "title": "Call of Duty: Black Ops II",
+    "themeName": "Main Theme",
+    "year": 2012,
+    "aliases": [
+      "black ops 2",
+      "cod bo2"
+    ],
+    "composer": "Jack Wall",
+    "q": "Jack Wall Black Ops 2 Theme Topic official",
+    "hit": {
+      "youtubeId": "w6M6nOk0f1Y",
+      "title": "Theme from Call of Duty Black Ops II",
+      "author": "Jack Wall - Topic"
+    }
+  },
+  "waw": {
+    "key": "waw",
+    "title": "Call of Duty: World at War",
+    "themeName": "Main Theme",
+    "year": 2008,
+    "aliases": [
+      "world at war",
+      "cod waw"
+    ],
+    "composer": "Sean Murray",
+    "q": "Sean Murray World at War Theme Topic official",
+    "hit": null
+  },
+  "sekiro": {
+    "key": "sekiro",
+    "title": "Sekiro: Shadows Die Twice",
+    "themeName": "Sekiro, The One-Armed Wolf",
+    "year": 2019,
+    "aliases": [
+      "sekiro"
+    ],
+    "composer": "Yuka Kitamura",
+    "q": "Yuka Kitamura Sekiro One-Armed Wolf Topic official",
+    "replace": true,
+    "hit": null
+  },
+  "skyrim": {
+    "key": "skyrim",
+    "title": "The Elder Scrolls V: Skyrim",
+    "themeName": "Dragonborn",
+    "year": 2011,
+    "aliases": [
+      "skyrim",
+      "tes v",
+      "elder scrolls 5"
+    ],
+    "composer": "Jeremy Soule",
+    "q": "Skyrim Dragonborn official soundtrack Topic Jeremy Soule",
+    "hit": {
+      "youtubeId": "813-3iL5OsE",
+      "title": "Dragonborn",
+      "author": "Jeremy Soule - Topic"
+    }
+  },
+  "halo3": {
+    "key": "halo3",
+    "title": "Halo 3",
+    "themeName": "Finish the Fight",
+    "year": 2007,
+    "aliases": [
+      "halo 3"
+    ],
+    "composer": "Martin O'Donnell",
+    "q": "Martin O'Donnell Finish the Fight Halo 3 Topic",
+    "hit": null
+  },
+  "bg3": {
+    "key": "bg3",
+    "title": "Baldur's Gate 3",
+    "themeName": "Main Theme",
+    "year": 2023,
+    "aliases": [
+      "baldurs gate 3",
+      "bg3",
+      "baldur gate 3"
+    ],
+    "composer": "Borislav Slavov",
+    "q": "Baldur's Gate 3 Main Theme official soundtrack Topic",
+    "hit": {
+      "youtubeId": "Vofkw9-O18c",
+      "title": "01 Baldur's Gate 3 Original Soundtrack - Main Theme Part I",
+      "author": "Borislav Slavov"
+    }
+  },
+  "gears": {
+    "key": "gears",
+    "title": "Gears of War",
+    "themeName": "Gears of War",
+    "year": 2006,
+    "aliases": [
+      "gears of war 1",
+      "gow gears"
+    ],
+    "composer": "Kevin Riepl",
+    "q": "Gears of War Main Theme official soundtrack Topic",
+    "hit": {
+      "youtubeId": "j_Pouu3EjMs",
+      "title": "Gears of War",
+      "author": "Kevin Riepl - Topic"
+    }
+  },
+  "bf1": {
+    "key": "bf1",
+    "title": "Battlefield 1",
+    "themeName": "Battlefield One",
+    "year": 2016,
+    "aliases": [
+      "bf1",
+      "battlefield 1"
+    ],
+    "composer": "Johan Soderqvist",
+    "q": "Battlefield 1 Battlefield One official soundtrack Topic",
+    "hit": {
+      "youtubeId": "MZzJOncLnnU",
+      "title": "Battlefield One",
+      "author": "Johan Söderqvist - Topic"
+    }
+  },
+  "nier-weight": {
+    "key": "nier-weight",
+    "title": "NieR:Automata",
+    "themeName": "Weight of the World",
+    "year": 2017,
+    "aliases": [
+      "nier automata",
+      "nier:automata"
+    ],
+    "composer": "Keiichi Okabe",
+    "q": "Weight of the World NieR Automata official soundtrack Topic",
+    "hit": {
+      "youtubeId": "Yza2l5sWYzg",
+      "title": "Weight of the World English Version - J’Nique Nicole (NieR:Automata Original Soundtrack)【Audio】",
+      "author": "SQUARE ENIX MUSIC Channel"
+    }
+  },
+  "mario-odyssey": {
+    "key": "mario-odyssey",
+    "title": "Super Mario Odyssey",
+    "themeName": "Jump Up, Super Star!",
+    "year": 2017,
+    "aliases": [
+      "mario odyssey",
+      "jump up super star"
+    ],
+    "composer": "Koji Kondo",
+    "q": "Jump Up Super Star Official Audio Nintendo Super Mario Odyssey",
+    "hit": null
+  },
+  "ac6": {
+    "key": "ac6",
+    "title": "Armored Core VI: Fires of Rubicon",
+    "themeName": "Stargazer",
+    "year": 2023,
+    "aliases": [
+      "armored core 6",
+      "ac6",
+      "armored core vi"
+    ],
+    "composer": "Kota Hoshino",
+    "q": "Stargazer Armored Core 6 official soundtrack Topic",
+    "hit": {
+      "youtubeId": "WEsibVKPNA0",
+      "title": "Stargazer",
+      "author": "Kota Hoshino - Topic"
+    }
+  },
+  "helldivers2": {
+    "key": "helldivers2",
+    "title": "Helldivers 2",
+    "themeName": "A Cup Of Liber-Tea",
+    "year": 2024,
+    "aliases": [
+      "helldivers 2",
+      "helldiver 2"
+    ],
+    "composer": "Wilbert Roget",
+    "q": "A Cup Of Liber-Tea Helldivers 2 official soundtrack Topic",
+    "hit": {
+      "youtubeId": "gGsxSCLLg_c",
+      "title": "A Cup of Liber-tea (Helldivers 2 Main Theme) | Helldivers 2 (Original Game Soundtrack)",
+      "author": "SonySoundtracksVEVO"
+    }
+  },
+  "wukong": {
+    "key": "wukong",
+    "title": "Black Myth: Wukong",
+    "themeName": "Black Myth: Wukong",
+    "year": 2024,
+    "aliases": [
+      "black myth wukong",
+      "wukong"
+    ],
+    "composer": "Wang Longfei",
+    "q": "Black Myth Wukong Main Title official soundtrack Game Science",
+    "replace": true,
+    "hit": null
+  },
+  "ff7-sephiroth": {
+    "key": "ff7-sephiroth",
+    "title": "Final Fantasy VII",
+    "themeName": "One-Winged Angel",
+    "year": 1997,
+    "aliases": [
+      "ff7",
+      "one winged angel"
+    ],
+    "composer": "Nobuo Uematsu",
+    "q": "One-Winged Angel Final Fantasy VII Original Soundtrack Nobuo Uematsu Topic",
+    "replace": true,
+    "hit": {
+      "youtubeId": "aXzggxU7lfs",
+      "title": "One-winged Angel (Final Fantasy Vii)",
+      "author": "Nobuo Uematsu - Topic"
+    }
+  },
+  "sf2-guile": {
+    "key": "sf2-guile",
+    "title": "Street Fighter II",
+    "themeName": "Guile's Theme",
+    "year": 1991,
+    "aliases": [
+      "street fighter 2",
+      "guile theme",
+      "sf2"
+    ],
+    "composer": "Yoko Shimomura",
+    "q": "Yoko Shimomura Guile Theme Street Fighter Topic official",
+    "replace": true,
+    "hit": null
+  },
+  "mhw": {
+    "key": "mhw",
+    "title": "Monster Hunter: World",
+    "themeName": "Proof of a Hero",
+    "year": 2018,
+    "aliases": [
+      "monster hunter world",
+      "mhw"
+    ],
+    "composer": "Akihiko Narita",
+    "q": "Proof of a Hero Monster Hunter World Capcom official soundtrack Topic",
+    "replace": true,
+    "hit": null
+  },
+  "fallout3": {
+    "key": "fallout3",
+    "title": "Fallout 3",
+    "themeName": "Main Theme",
+    "year": 2008,
+    "aliases": [
+      "fallout 3"
+    ],
+    "composer": "Inon Zur",
+    "q": "Fallout 3 Main Theme official soundtrack Topic Inon Zur",
+    "hit": {
+      "youtubeId": "6YmUufemZSM",
+      "title": "Fallout 4 Main Theme",
+      "author": "Inon Zur - Topic"
+    }
+  },
+  "me3": {
+    "key": "me3",
+    "title": "Mass Effect 3",
+    "themeName": "An End, Once and For All",
+    "year": 2012,
+    "aliases": [
+      "mass effect 3",
+      "me3"
+    ],
+    "composer": "Clint Mansell",
+    "q": "An End Once and For All Mass Effect 3 official soundtrack Topic",
+    "hit": {
+      "youtubeId": "I0hEK9eIbeY",
+      "title": "An End, Once And For All",
+      "author": "Clint Mansell - Topic"
+    }
+  },
+  "re2": {
+    "key": "re2",
+    "title": "Resident Evil 2",
+    "themeName": "The Front Hall",
+    "year": 1998,
+    "aliases": [
+      "re2",
+      "resident evil 2"
+    ],
+    "composer": "Masami Ueda",
+    "q": "Masami Ueda The Front Hall Resident Evil 2 Topic",
+    "hit": null
+  },
+  "fallout4": {
+    "key": "fallout4",
+    "title": "Fallout 4",
+    "themeName": "Main Theme",
+    "year": 2015,
+    "aliases": [
+      "fallout 4"
+    ],
+    "composer": "Inon Zur",
+    "q": "Fallout 4 Main Theme Inon Zur Topic official",
+    "hit": {
+      "youtubeId": "CarjSEcId_Q",
+      "title": "Main Theme",
+      "author": "Inon Zur - Topic"
+    }
+  },
+  "bo1-damned": {
+    "key": "bo1-damned",
+    "title": "Call of Duty: Black Ops",
+    "themeName": "Damned",
+    "year": 2010,
+    "aliases": [
+      "black ops",
+      "cod damned"
+    ],
+    "composer": "Kevin Sherwood",
+    "q": "Damned Black Ops Kevin Sherwood Topic official",
+    "hit": {
+      "youtubeId": "nF1Rh3vdaeQ",
+      "title": "Turn to Ashes [OFFICIAL] - Elena Siegman - lyrics - Ashes of the Damned",
+      "author": "Kevin Sherwood"
+    }
+  }
+}

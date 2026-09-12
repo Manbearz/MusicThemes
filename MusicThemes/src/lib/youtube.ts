@@ -87,6 +87,32 @@ export function clipSources(videoId: string, start: number): string[] {
   return files
 }
 
+const clipProbe = new Map<string, Promise<boolean>>()
+
+/** True when the baked MP3 is already on disk / CDN. Cached so Home can warm today's clips. */
+export function probeSavedClip(videoId: string, start: number): Promise<boolean> {
+  const url = savedClipUrl(videoId, start)
+  const existing = clipProbe.get(url)
+  if (existing) return existing
+  const pending = fetch(url, { method: 'HEAD' })
+    .then((res) => {
+      if (res.ok) return true
+      if (res.status === 405 || res.status === 501) {
+        return fetch(url, { method: 'GET', headers: { Range: 'bytes=0-1' } }).then((getRes) => getRes.ok)
+      }
+      return false
+    })
+    .catch(() => false)
+  clipProbe.set(url, pending)
+  return pending
+}
+
+/** Bake the clip in the background so the next visit can use the local MP3. */
+export function warmLocalClip(videoId: string, start: number): void {
+  if (!import.meta.env.DEV) return
+  void fetch(localClipUrl(videoId, start)).catch(() => undefined)
+}
+
 export function clipFileName(videoId: string, start: number): string {
   const rounded = Math.max(0, Math.min(36000, Math.round(start * 10) / 10))
   return `${videoId}_${String(rounded).replace('.', 'p')}.mp3`
@@ -102,6 +128,64 @@ export function savedClipUrl(videoId: string, start: number): string {
 /** Parent Wix iframe and our YouTube iframe both need this or the editor stays muted. */
 export const EMBED_MEDIA_ALLOW =
   'autoplay; encrypted-media; fullscreen; clipboard-write; microphone; midi'
+
+/** Start the clip clock when YouTube reports playing. Do not fake-start after a delay — that lets audio run long. */
+export function watchYouTubePlaying(
+  frame: HTMLIFrameElement,
+  onPlaying: () => void,
+  onGiveUp?: () => void,
+): () => void {
+  let done = false
+  const finish = (fn: () => void) => {
+    if (done) return
+    done = true
+    cleanup()
+    fn()
+  }
+
+  const onMessage = (event: MessageEvent) => {
+    if (done || event.source !== frame.contentWindow) return
+    let payload: unknown = event.data
+    if (typeof payload === 'string') {
+      try {
+        payload = JSON.parse(payload) as unknown
+      } catch {
+        return
+      }
+    }
+    if (!payload || typeof payload !== 'object') return
+    const data = payload as { event?: string; info?: unknown }
+    const info = data.info
+    const state =
+      data.event === 'onStateChange' && typeof info === 'number'
+        ? info
+        : info && typeof info === 'object' && 'playerState' in info
+          ? Number((info as { playerState: number }).playerState)
+          : Number.NaN
+    if (state === 1) finish(onPlaying)
+  }
+
+  window.addEventListener('message', onMessage)
+  const ping = window.setInterval(() => {
+    try {
+      frame.contentWindow?.postMessage(JSON.stringify({ event: 'listening' }), '*')
+    } catch {
+      /* iframe not ready */
+    }
+  }, 200)
+  const giveUp = window.setTimeout(() => finish(() => onGiveUp?.()), 4000)
+
+  function cleanup() {
+    window.removeEventListener('message', onMessage)
+    window.clearInterval(ping)
+    window.clearTimeout(giveUp)
+  }
+
+  return () => {
+    done = true
+    cleanup()
+  }
+}
 
 export function youtubeEmbedUrl(videoId: string, start: number, autoplay: boolean): string {
   const params = new URLSearchParams({
@@ -121,6 +205,76 @@ export function youtubeEmbedUrl(videoId: string, start: number, autoplay: boolea
     params.set('origin', window.location.origin)
   }
   return `https://www.youtube.com/embed/${videoId}?${params}`
+}
+
+/** Visible result-screen embed: autoplay from the clip start with no end cap. */
+export function youtubeResultEmbedUrl(videoId: string, start: number): string {
+  const params = new URLSearchParams({
+    autoplay: '1',
+    mute: '0',
+    start: String(Math.max(0, Math.floor(start))),
+    playsinline: '1',
+    controls: '1',
+    rel: '0',
+    modestbranding: '1',
+    fs: '1',
+    iv_load_policy: '3',
+    enablejsapi: '1',
+  })
+  if (typeof window !== 'undefined' && !hostIsIp(window.location.hostname)) {
+    params.set('origin', window.location.origin)
+  }
+  return `https://www.youtube.com/embed/${videoId}?${params}`
+}
+
+/** Listen for YouTube player states until cleanup. 0 ended, 1 playing. */
+export function watchYouTubeState(
+  frame: HTMLIFrameElement,
+  onState: (state: number) => void,
+): () => void {
+  const onMessage = (event: MessageEvent) => {
+    if (event.source !== frame.contentWindow) return
+    let payload: unknown = event.data
+    if (typeof payload === 'string') {
+      try {
+        payload = JSON.parse(payload) as unknown
+      } catch {
+        return
+      }
+    }
+    if (!payload || typeof payload !== 'object') return
+    const data = payload as { event?: string; info?: unknown }
+    const info = data.info
+    const state =
+      data.event === 'onStateChange' && typeof info === 'number'
+        ? info
+        : info && typeof info === 'object' && 'playerState' in info
+          ? Number((info as { playerState: number }).playerState)
+          : Number.NaN
+    if (Number.isFinite(state)) onState(state)
+  }
+
+  window.addEventListener('message', onMessage)
+  const ping = window.setInterval(() => {
+    try {
+      frame.contentWindow?.postMessage(JSON.stringify({ event: 'listening' }), '*')
+    } catch {
+      /* iframe not ready */
+    }
+  }, 400)
+
+  return () => {
+    window.removeEventListener('message', onMessage)
+    window.clearInterval(ping)
+  }
+}
+
+export function commandYouTube(frame: HTMLIFrameElement, func: string, args: unknown[] = []) {
+  try {
+    frame.contentWindow?.postMessage(JSON.stringify({ event: 'command', func, args }), '*')
+  } catch {
+    /* iframe not ready */
+  }
 }
 
 export function pageIsEmbedded(): boolean {

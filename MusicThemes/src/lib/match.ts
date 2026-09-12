@@ -41,20 +41,60 @@ export function findThemeGuess(category: CategoryId, raw: string): Theme | null 
   )
 }
 
+function uniqueTitles(themes: Theme[]): Theme[] {
+  const seen = new Set<string>()
+  return themes.filter((theme) => {
+    const key = normalize(theme.title)
+    if (seen.has(key)) return false
+    seen.add(key)
+    return true
+  })
+}
+
+function byYearThenTitle(left: Theme, right: Theme): number {
+  if (left.year !== right.year) return left.year - right.year
+  return left.title.localeCompare(right.title)
+}
+
 export function suggestThemes(category: CategoryId, raw: string, limit = 8): Theme[] {
   const query = normalize(raw)
   if (query.length < 1) return []
+  const pool = themesFor(category)
 
-  const seen = new Set<string>()
-  return themesFor(category)
-    .filter((theme) => namesFor(theme).some((name) => normalize(name).includes(query)))
-    .filter((theme) => {
-      const key = normalize(theme.title)
-      if (seen.has(key)) return false
-      seen.add(key)
-      return true
-    })
-    .slice(0, limit)
+  if (category === 'music') {
+    const artistHits = pool.filter((theme) => normalize(theme.themeName).includes(query))
+    const exactArtists = new Set(
+      artistHits
+        .filter((theme) => normalize(theme.themeName) === query)
+        .map((theme) => normalize(theme.themeName)),
+    )
+    if (exactArtists.size > 0) {
+      return uniqueTitles(
+        pool.filter((theme) => exactArtists.has(normalize(theme.themeName))),
+      ).sort(byYearThenTitle)
+    }
+
+    const titleHits = pool.filter((theme) =>
+      [theme.title, ...theme.aliases].some((name) => normalize(name).includes(query)),
+    )
+    const artistNames = new Set(artistHits.map((theme) => normalize(theme.themeName)))
+    if (query.length >= 3 && artistNames.size === 1 && titleHits.length === 0) {
+      return uniqueTitles(artistHits).sort(byYearThenTitle)
+    }
+
+    return uniqueTitles([
+      ...titleHits.sort((left, right) => {
+        const leftStart = normalize(left.title).startsWith(query) ? 0 : 1
+        const rightStart = normalize(right.title).startsWith(query) ? 0 : 1
+        return leftStart - rightStart || byYearThenTitle(left, right)
+      }),
+      ...artistHits.sort(byYearThenTitle),
+    ]).slice(0, Math.max(limit, 16))
+  }
+
+  return uniqueTitles(
+    pool.filter((theme) => namesFor(theme).some((name) => normalize(name).includes(query))),
+  ).slice(0, limit)
 }
 
 export function pickTheme(category: CategoryId, excludeIds: string[]): Theme {

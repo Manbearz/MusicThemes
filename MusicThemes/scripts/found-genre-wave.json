@@ -1,0 +1,651 @@
+{
+  "mus-nine-to-five": {
+    "key": "mus-nine-to-five",
+    "genre": "country",
+    "title": "9 to 5",
+    "themeName": "Dolly Parton",
+    "year": 1980,
+    "aliases": [
+      "nine to five"
+    ],
+    "q": "9 to 5 Dolly Parton official video VEVO",
+    "hit": {
+      "youtubeId": "UbxUSsFXYo4",
+      "title": "Dolly Parton - 9 To 5 (Official Video)",
+      "author": "DollyPartonVEVO"
+    }
+  },
+  "mus-jolene": {
+    "key": "mus-jolene",
+    "genre": "country",
+    "title": "Jolene",
+    "themeName": "Dolly Parton",
+    "year": 1973,
+    "aliases": [],
+    "q": "Jolene Dolly Parton official audio Topic",
+    "hit": {
+      "youtubeId": "Ixrje2rXLMA",
+      "title": "Dolly Parton - Jolene (Official Audio)",
+      "author": "DollyPartonVEVO"
+    }
+  },
+  "mus-country-roads": {
+    "key": "mus-country-roads",
+    "genre": "country",
+    "title": "Take Me Home, Country Roads",
+    "themeName": "John Denver",
+    "year": 1971,
+    "aliases": [
+      "country roads",
+      "take me home country roads"
+    ],
+    "q": "Take Me Home Country Roads John Denver official audio Topic",
+    "hit": {
+      "youtubeId": "1vrEljMfXYo",
+      "title": "John Denver - Take Me Home, Country Roads (Official Audio)",
+      "author": "JohnDenverVEVO"
+    }
+  },
+  "mus-ring-of-fire": {
+    "key": "mus-ring-of-fire",
+    "genre": "country",
+    "title": "Ring of Fire",
+    "themeName": "Johnny Cash",
+    "year": 1963,
+    "aliases": [],
+    "q": "Ring of Fire Johnny Cash official audio Topic",
+    "hit": {
+      "youtubeId": "1WaV2x8GXj0",
+      "title": "Ring of Fire",
+      "author": "Johnny Cash - Topic"
+    }
+  },
+  "mus-before-cheats": {
+    "key": "mus-before-cheats",
+    "genre": "country",
+    "title": "Before He Cheats",
+    "themeName": "Carrie Underwood",
+    "year": 2005,
+    "aliases": [],
+    "q": "Before He Cheats Carrie Underwood VEVO official",
+    "hit": {
+      "youtubeId": "WaSy8yy-mr8",
+      "title": "Carrie Underwood - Before He Cheats (Official Video)",
+      "author": "carrieunderwoodVEVO"
+    }
+  },
+  "mus-friends-low": {
+    "key": "mus-friends-low",
+    "genre": "country",
+    "title": "Friends in Low Places",
+    "themeName": "Garth Brooks",
+    "year": 1990,
+    "aliases": [],
+    "q": "Friends in Low Places Garth Brooks official audio Topic",
+    "hit": null
+  },
+  "mus-tennessee-whiskey": {
+    "key": "mus-tennessee-whiskey",
+    "genre": "country",
+    "title": "Tennessee Whiskey",
+    "themeName": "Chris Stapleton",
+    "year": 2015,
+    "aliases": [],
+    "q": "Tennessee Whiskey Chris Stapleton official audio Topic",
+    "hit": {
+      "youtubeId": "4zAThXFOy2c",
+      "title": "Chris Stapleton - Tennessee Whiskey (Official Audio)",
+      "author": "ChrisStapletonVEVO"
+    }
+  },
+  "mus-man-i-feel": {
+    "key": "mus-man-i-feel",
+    "genre": "country",
+    "title": "Man! I Feel Like a Woman!",
+    "themeName": "Shania Twain",
+    "year": 1997,
+    "aliases": [
+      "man i feel like a woman"
+    ],
+    "q": "Man I Feel Like a Woman Shania Twain VEVO official",
+    "hit": {
+      "youtubeId": "ZJL4UGSbeFg",
+      "title": "Shania Twain - Man! I Feel Like A Woman! (Official Music Video)",
+      "author": "ShaniaTwainVEVO"
+    }
+  },
+  "mus-need-you-now": {
+    "key": "mus-need-you-now",
+    "genre": "country",
+    "title": "Need You Now",
+    "themeName": "Lady A",
+    "year": 2009,
+    "aliases": [],
+    "q": "Need You Now Lady A Lady Antebellum VEVO official",
+    "hit": {
+      "youtubeId": "eM213aMKTHg",
+      "title": "Lady Antebellum - Need You Now",
+      "author": "LadyAVEVO"
+    }
+  },
+  "mus-last-night-mw": {
+    "key": "mus-last-night-mw",
+    "genre": "country",
+    "title": "Last Night",
+    "themeName": "Morgan Wallen",
+    "year": 2023,
+    "aliases": [],
+    "q": "Morgan Wallen Last Night official audio VEVO",
+    "replace": true,
+    "hit": {
+      "youtubeId": "TBkpoTbJAsI",
+      "title": "Morgan Wallen - Last Night (Audio Only)",
+      "author": "Morgan Wallen"
+    }
+  },
+  "mus-the-gambler": {
+    "key": "mus-the-gambler",
+    "genre": "country",
+    "title": "The Gambler",
+    "themeName": "Kenny Rogers",
+    "year": 1978,
+    "aliases": [],
+    "q": "The Gambler Kenny Rogers official audio Topic",
+    "hit": {
+      "youtubeId": "jGYJrjwiPC4",
+      "title": "The Gambler",
+      "author": "Kenny Rogers - Topic"
+    }
+  },
+  "mus-on-the-road": {
+    "key": "mus-on-the-road",
+    "genre": "country",
+    "title": "On the Road Again",
+    "themeName": "Willie Nelson",
+    "year": 1980,
+    "aliases": [],
+    "q": "On the Road Again Willie Nelson official audio Topic",
+    "hit": {
+      "youtubeId": "dBN86y30Ufc",
+      "title": "Willie Nelson - On The Road Again (Official Audio)",
+      "author": "WillieNelsonVEVO"
+    }
+  },
+  "mus-africa": {
+    "key": "mus-africa",
+    "genre": "rock",
+    "title": "Africa",
+    "themeName": "Toto",
+    "year": 1982,
+    "aliases": [],
+    "q": "Africa Toto official audio Topic",
+    "hit": {
+      "youtubeId": "aCFLgavufaY",
+      "title": "Africa",
+      "author": "Toto - Topic"
+    }
+  },
+  "mus-bad-name": {
+    "key": "mus-bad-name",
+    "genre": "rock",
+    "title": "You Give Love a Bad Name",
+    "themeName": "Bon Jovi",
+    "year": 1986,
+    "aliases": [],
+    "q": "You Give Love a Bad Name Bon Jovi VEVO official",
+    "hit": {
+      "youtubeId": "KrZHPOeOxQQ",
+      "title": "Bon Jovi - You Give Love A Bad Name",
+      "author": "BonJoviVEVO"
+    }
+  },
+  "mus-welcome-jungle": {
+    "key": "mus-welcome-jungle",
+    "genre": "rock",
+    "title": "Welcome to the Jungle",
+    "themeName": "Guns N' Roses",
+    "year": 1987,
+    "aliases": [],
+    "q": "Welcome to the Jungle Guns N Roses VEVO official",
+    "hit": {
+      "youtubeId": "o1tj2zJ2Wvg",
+      "title": "Guns N' Roses - Welcome To The Jungle",
+      "author": "GunsNRosesVEVO"
+    }
+  },
+  "mus-jump-vh": {
+    "key": "mus-jump-vh",
+    "genre": "rock",
+    "title": "Jump",
+    "themeName": "Van Halen",
+    "year": 1983,
+    "aliases": [],
+    "q": "Jump Van Halen official video VEVO",
+    "hit": {
+      "youtubeId": "SwYN7mTi6HM",
+      "title": "Van Halen - Jump (Official Music Video) [HD]",
+      "author": "Van Halen"
+    }
+  },
+  "mus-pour-sugar": {
+    "key": "mus-pour-sugar",
+    "genre": "rock",
+    "title": "Pour Some Sugar on Me",
+    "themeName": "Def Leppard",
+    "year": 1987,
+    "aliases": [
+      "pour some sugar"
+    ],
+    "q": "Pour Some Sugar on Me Def Leppard official video",
+    "hit": {
+      "youtubeId": "0UIB9Y4OFPs",
+      "title": "DEF LEPPARD - \"Pour Some Sugar On Me\" (Official Music Video)",
+      "author": "DEF LEPPARD"
+    }
+  },
+  "mus-baba-oriley": {
+    "key": "mus-baba-oriley",
+    "genre": "rock",
+    "title": "Baba O'Riley",
+    "themeName": "The Who",
+    "year": 1971,
+    "aliases": [
+      "baba oriley",
+      "teenage wasteland"
+    ],
+    "q": "Baba O'Riley The Who official audio Topic",
+    "hit": {
+      "youtubeId": "azpVGxpxWaY",
+      "title": "Baba O'Riley (Remastered 2022)",
+      "author": "The Who - Topic"
+    }
+  },
+  "mus-free-fallin": {
+    "key": "mus-free-fallin",
+    "genre": "rock",
+    "title": "Free Fallin'",
+    "themeName": "Tom Petty",
+    "year": 1989,
+    "aliases": [
+      "free falling"
+    ],
+    "q": "Free Fallin Tom Petty official video VEVO",
+    "hit": {
+      "youtubeId": "1lWJXDG2i0A",
+      "title": "Tom Petty - Free Fallin'",
+      "author": "TomPettyVEVO"
+    }
+  },
+  "mus-eye-tiger": {
+    "key": "mus-eye-tiger",
+    "genre": "rock",
+    "title": "Eye of the Tiger",
+    "themeName": "Survivor",
+    "year": 1982,
+    "aliases": [],
+    "q": "Eye of the Tiger Survivor official audio Topic",
+    "hit": {
+      "youtubeId": "XxxfQ7-aMrE",
+      "title": "Eye of the Tiger",
+      "author": "Survivor - Topic"
+    }
+  },
+  "mus-born-to-run": {
+    "key": "mus-born-to-run",
+    "genre": "rock",
+    "title": "Born to Run",
+    "themeName": "Bruce Springsteen",
+    "year": 1975,
+    "aliases": [],
+    "q": "Born to Run Bruce Springsteen official audio Topic",
+    "hit": {
+      "youtubeId": "Wu4_zVxmufY",
+      "title": "Born to Run",
+      "author": "Bruce Springsteen - Topic"
+    }
+  },
+  "mus-carry-on": {
+    "key": "mus-carry-on",
+    "genre": "rock",
+    "title": "Carry On Wayward Son",
+    "themeName": "Kansas",
+    "year": 1976,
+    "aliases": [
+      "carry on my wayward son"
+    ],
+    "q": "Carry On Wayward Son Kansas official audio Topic",
+    "hit": {
+      "youtubeId": "P5ZJui3aPoQ",
+      "title": "Kansas - Carry on Wayward Son (Official Video)",
+      "author": "kansasVEVO"
+    }
+  },
+  "mus-one-metallica": {
+    "key": "mus-one-metallica",
+    "genre": "metal",
+    "title": "One",
+    "themeName": "Metallica",
+    "year": 1988,
+    "aliases": [],
+    "q": "One Metallica official video VEVO",
+    "hit": {
+      "youtubeId": "iT6vqeL-ysI",
+      "title": "Metallica - One (Official Music Video)",
+      "author": "Warner Records Vault"
+    }
+  },
+  "mus-trooper": {
+    "key": "mus-trooper",
+    "genre": "metal",
+    "title": "The Trooper",
+    "themeName": "Iron Maiden",
+    "year": 1983,
+    "aliases": [],
+    "q": "The Trooper Iron Maiden official video",
+    "hit": {
+      "youtubeId": "X4bgXH3sJ2Q",
+      "title": "Iron Maiden - The Trooper (Official Video)",
+      "author": "Iron Maiden"
+    }
+  },
+  "mus-paranoid": {
+    "key": "mus-paranoid",
+    "genre": "metal",
+    "title": "Paranoid",
+    "themeName": "Black Sabbath",
+    "year": 1970,
+    "aliases": [],
+    "q": "Paranoid Black Sabbath official audio Topic",
+    "hit": {
+      "youtubeId": "I-ZQZC4lUfk",
+      "title": "Paranoid",
+      "author": "Black Sabbath - Topic"
+    }
+  },
+  "mus-walk-pantera": {
+    "key": "mus-walk-pantera",
+    "genre": "metal",
+    "title": "Walk",
+    "themeName": "Pantera",
+    "year": 1992,
+    "aliases": [],
+    "q": "Walk Pantera official video",
+    "hit": {
+      "youtubeId": "AkFqg5wAuFk",
+      "title": "Pantera - Walk (Official Music Video) [4K]",
+      "author": "Pantera"
+    }
+  },
+  "mus-ace-spades": {
+    "key": "mus-ace-spades",
+    "genre": "metal",
+    "title": "Ace of Spades",
+    "themeName": "Motörhead",
+    "year": 1980,
+    "aliases": [
+      "ace of spades"
+    ],
+    "q": "Ace of Spades Motorhead official video",
+    "hit": {
+      "youtubeId": "3mbvWn1EY6g",
+      "title": "Motörhead – Ace Of Spades (Official Video)",
+      "author": "Motörhead Official"
+    }
+  },
+  "mus-duality": {
+    "key": "mus-duality",
+    "genre": "metal",
+    "title": "Duality",
+    "themeName": "Slipknot",
+    "year": 2004,
+    "aliases": [],
+    "q": "Duality Slipknot official video VEVO",
+    "hit": {
+      "youtubeId": "6fVE8kSM43I",
+      "title": "Slipknot - Duality [OFFICIAL VIDEO] [HD]",
+      "author": "Slipknot"
+    }
+  },
+  "mus-down-sickness": {
+    "key": "mus-down-sickness",
+    "genre": "metal",
+    "title": "Down with the Sickness",
+    "themeName": "Disturbed",
+    "year": 2000,
+    "aliases": [],
+    "q": "Down with the Sickness Disturbed official video",
+    "hit": {
+      "youtubeId": "09LTT0xwdfw",
+      "title": "Disturbed - Down With The Sickness (Official Music Video) [HD UPGRADE]",
+      "author": "Disturbed"
+    }
+  },
+  "mus-faint": {
+    "key": "mus-faint",
+    "genre": "metal",
+    "title": "Faint",
+    "themeName": "Linkin Park",
+    "year": 2003,
+    "aliases": [],
+    "q": "Faint Linkin Park official video VEVO",
+    "hit": {
+      "youtubeId": "LYU-8IFcDPw",
+      "title": "Faint (Official Music Video) [4K UPGRADE] – Linkin Park",
+      "author": "Linkin Park"
+    }
+  },
+  "mus-breaking-law": {
+    "key": "mus-breaking-law",
+    "genre": "metal",
+    "title": "Breaking the Law",
+    "themeName": "Judas Priest",
+    "year": 1980,
+    "aliases": [],
+    "q": "Breaking the Law Judas Priest official audio Topic",
+    "hit": {
+      "youtubeId": "AMfG3sMo34s",
+      "title": "Breaking the Law",
+      "author": "Judas Priest - Topic"
+    }
+  },
+  "mus-aerials": {
+    "key": "mus-aerials",
+    "genre": "metal",
+    "title": "Aerials",
+    "themeName": "System of a Down",
+    "year": 2002,
+    "aliases": [],
+    "q": "Aerials System of a Down official video VEVO",
+    "hit": {
+      "youtubeId": "L-iepu3EtyE",
+      "title": "System Of A Down - Aerials (Official HD Video)",
+      "author": "systemofadownVEVO"
+    }
+  },
+  "mus-as-it-was": {
+    "key": "mus-as-it-was",
+    "genre": "pop",
+    "title": "As It Was",
+    "themeName": "Harry Styles",
+    "year": 2022,
+    "aliases": [],
+    "q": "As It Was Harry Styles official video VEVO",
+    "hit": {
+      "youtubeId": "H5v3kku4y6Q",
+      "title": "Harry Styles - As It Was (Official Video)",
+      "author": "HarryStylesVEVO"
+    }
+  },
+  "mus-flowers": {
+    "key": "mus-flowers",
+    "genre": "pop",
+    "title": "Flowers",
+    "themeName": "Miley Cyrus",
+    "year": 2023,
+    "aliases": [],
+    "q": "Flowers Miley Cyrus official video VEVO",
+    "hit": {
+      "youtubeId": "G7KNmW9a75Y",
+      "title": "Miley Cyrus - Flowers (Official Video)",
+      "author": "MileyCyrusVEVO"
+    }
+  },
+  "mus-heat-waves": {
+    "key": "mus-heat-waves",
+    "genre": "pop",
+    "title": "Heat Waves",
+    "themeName": "Glass Animals",
+    "year": 2020,
+    "aliases": [],
+    "q": "Heat Waves Glass Animals official video VEVO",
+    "hit": {
+      "youtubeId": "mRD0-GxqHVo",
+      "title": "Glass Animals - Heat Waves (Official Video)",
+      "author": "GlassAnimalsVEVO"
+    }
+  },
+  "mus-blank-space": {
+    "key": "mus-blank-space",
+    "genre": "pop",
+    "title": "Blank Space",
+    "themeName": "Taylor Swift",
+    "year": 2014,
+    "aliases": [],
+    "q": "Taylor Swift Blank Space official music video VEVO",
+    "hit": {
+      "youtubeId": "e-ORhEE9VVg",
+      "title": "Taylor Swift - Blank Space",
+      "author": "Taylor Swift"
+    }
+  },
+  "mus-call-me-maybe": {
+    "key": "mus-call-me-maybe",
+    "genre": "pop",
+    "title": "Call Me Maybe",
+    "themeName": "Carly Rae Jepsen",
+    "year": 2011,
+    "aliases": [],
+    "q": "Call Me Maybe Carly Rae Jepsen official video VEVO",
+    "hit": {
+      "youtubeId": "fWNaR-rxAic",
+      "title": "Carly Rae Jepsen - Call Me Maybe",
+      "author": "CarlyRaeJepsenVEVO"
+    }
+  },
+  "mus-irreplaceable": {
+    "key": "mus-irreplaceable",
+    "genre": "pop",
+    "title": "Irreplaceable",
+    "themeName": "Beyoncé",
+    "year": 2006,
+    "aliases": [],
+    "q": "Irreplaceable Beyonce official video VEVO",
+    "hit": {
+      "youtubeId": "2EwViQxSJJQ",
+      "title": "Beyoncé - Irreplaceable",
+      "author": "BeyoncéVEVO"
+    }
+  },
+  "mus-you-belong": {
+    "key": "mus-you-belong",
+    "genre": "pop",
+    "title": "You Belong with Me",
+    "themeName": "Taylor Swift",
+    "year": 2008,
+    "aliases": [
+      "you belong with me"
+    ],
+    "q": "Taylor Swift You Belong with Me official music video VEVO",
+    "hit": {
+      "youtubeId": "VuNIsY6JdUw",
+      "title": "Taylor Swift - You Belong With Me",
+      "author": "Taylor Swift"
+    }
+  },
+  "mus-shallow": {
+    "key": "mus-shallow",
+    "genre": "pop",
+    "title": "Shallow",
+    "themeName": "Lady Gaga & Bradley Cooper",
+    "year": 2018,
+    "aliases": [],
+    "q": "Shallow Lady Gaga Bradley Cooper official video VEVO",
+    "hit": {
+      "youtubeId": "bo_efYhYU2A",
+      "title": "Lady Gaga, Bradley Cooper - Shallow (from A Star Is Born) (Official Music Video)",
+      "author": "LadyGagaVEVO"
+    }
+  },
+  "mus-telephone": {
+    "key": "mus-telephone",
+    "genre": "pop",
+    "title": "Telephone",
+    "themeName": "Lady Gaga",
+    "year": 2009,
+    "aliases": [],
+    "q": "Telephone Lady Gaga official video VEVO",
+    "hit": {
+      "youtubeId": "EVBsypHzF3U",
+      "title": "Lady Gaga - Telephone ft. Beyoncé (Official Music Video) ft. Beyoncé",
+      "author": "LadyGagaVEVO"
+    }
+  },
+  "mus-unholy": {
+    "key": "mus-unholy",
+    "genre": "pop",
+    "title": "Unholy",
+    "themeName": "Sam Smith & Kim Petras",
+    "year": 2022,
+    "aliases": [],
+    "q": "Sam Smith Kim Petras Unholy official music video VEVO",
+    "hit": {
+      "youtubeId": "Uq9gPaIzbe8",
+      "title": "Sam Smith, Kim Petras - Unholy (Official Music Video)",
+      "author": "SamSmithVEVO"
+    }
+  },
+  "mus-boot-scootin": {
+    "key": "mus-boot-scootin",
+    "genre": "country",
+    "title": "Boot Scootin' Boogie",
+    "themeName": "Brooks & Dunn",
+    "year": 1991,
+    "aliases": [
+      "boot scootin boogie"
+    ],
+    "q": "Boot Scootin Boogie Brooks and Dunn official video VEVO",
+    "hit": {
+      "youtubeId": "d05tQrhNMkA",
+      "title": "Brooks & Dunn - Boot Scootin' Boogie (Official Video)",
+      "author": "BrooksandDunnVEVO"
+    }
+  },
+  "mus-chicken-fried": {
+    "key": "mus-chicken-fried",
+    "genre": "country",
+    "title": "Chicken Fried",
+    "themeName": "Zac Brown Band",
+    "year": 2008,
+    "aliases": [],
+    "q": "Chicken Fried Zac Brown Band official video",
+    "hit": {
+      "youtubeId": "e4ujS1er1r0",
+      "title": "Zac Brown Band - Chicken Fried (Official Music Video) | The Foundation",
+      "author": "Zac Brown Band"
+    }
+  },
+  "mus-wagon-wheel": {
+    "key": "mus-wagon-wheel",
+    "genre": "country",
+    "title": "Wagon Wheel",
+    "themeName": "Darius Rucker",
+    "year": 2013,
+    "aliases": [],
+    "q": "Wagon Wheel Darius Rucker official video VEVO",
+    "hit": {
+      "youtubeId": "hvKyBcCDOB4",
+      "title": "Darius Rucker - Wagon Wheel (Official Music Video)",
+      "author": "DariusRuckerVEVO"
+    }
+  }
+}

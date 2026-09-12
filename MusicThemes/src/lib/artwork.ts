@@ -138,7 +138,11 @@ function wikiQueries(theme: Theme): string[] {
         ? [`${clean} (video game)`]
         : theme.category === 'anime'
           ? [`${clean} (anime)`, `${clean} (TV series)`]
-          : [`${clean} (TV series)`]
+          : theme.category === 'music'
+            ? [`${clean} (song)`]
+            : theme.category === 'jingle'
+              ? [clean, `${clean} (company)`]
+              : [`${clean} (TV series)`]
 
   return [...new Set([...specific, title, clean])].filter(Boolean)
 }
@@ -160,7 +164,11 @@ async function fromWikipedia(theme: Theme): Promise<string | null> {
         ? 'video game'
         : theme.category === 'anime'
           ? 'anime'
-          : 'TV series'
+          : theme.category === 'music'
+            ? 'song'
+            : theme.category === 'jingle'
+              ? 'advertising'
+              : 'TV series'
   const search = await json<{
     query?: { search?: { title: string }[] }
   }>(

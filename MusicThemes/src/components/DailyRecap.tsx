@@ -1,17 +1,20 @@
 import { useEffect, useRef, useState, type CSSProperties } from 'react'
-import { CATEGORIES } from '../data/categories.ts'
+import { CATEGORIES, playbackVolume } from '../data/categories.ts'
 import { fetchThemeDist } from '../lib/community.ts'
 import { dailyBoardShareText, type DailyBoardRow } from '../lib/daily-board.ts'
 import { formatCountdown, formatEasternDate, nextEasternMidnight } from '../lib/daily.ts'
 import { shareOrCopy } from '../lib/share.ts'
-import type { CategoryId, GuessDist } from '../types.ts'
+import type { CategoryId, GuessDist, Theme } from '../types.ts'
 import { GuessBars } from './GuessBars.tsx'
+import { ResultTrack } from './ResultTrack.tsx'
 
 const TONES: Record<CategoryId, string> = {
   tv: '#5aa7ff',
   anime: '#ff5b9a',
   movie: '#f0c14a',
   game: '#3ee6a0',
+  jingle: '#ff8a4c',
+  music: '#c084fc',
 }
 
 const EMPTY: GuessDist = [0, 0, 0, 0, 0, 0]
@@ -20,9 +23,10 @@ type DailyRecapProps = {
   rows: DailyBoardRow[]
   date: string
   onHome: () => void
+  playTheme?: Theme
 }
 
-export function DailyRecap({ rows, date, onHome }: DailyRecapProps) {
+export function DailyRecap({ rows, date, onHome, playTheme }: DailyRecapProps) {
   const [dists, setDists] = useState<Partial<Record<CategoryId, GuessDist>>>({})
   const [shareStatus, setShareStatus] = useState<'idle' | 'shared' | 'copied'>('idle')
   const [untilReset, setUntilReset] = useState(() =>
@@ -103,6 +107,15 @@ export function DailyRecap({ rows, date, onHome }: DailyRecapProps) {
           {heard}/{rows.length} HEARD
         </p>
         <p className="mt-1 text-xs text-muted">Next puzzle at midnight ET · {untilReset}</p>
+
+        {playTheme && (
+          <ResultTrack
+            youtubeId={playTheme.youtubeId}
+            start={playTheme.start}
+            title={playTheme.title}
+            volume={playbackVolume(playTheme.category)}
+          />
+        )}
 
         <div className="mt-5 space-y-4">
           {rows.map((row) => {

@@ -2,9 +2,10 @@ import { useEffect, useState } from 'react'
 import { CATEGORIES, CATEGORY_ORDER } from '../data/categories.ts'
 import { themesFor } from '../data/catalog.ts'
 import { CLIP_TIERS } from '../lib/clips.ts'
-import { easternDateKey, formatCountdown, nextEasternMidnight } from '../lib/daily.ts'
+import { dailyTheme, easternDateKey, formatCountdown, nextEasternMidnight, themeById } from '../lib/daily.ts'
 import { getDailyBoard } from '../lib/daily-board.ts'
 import { getDailyRun } from '../lib/storage.ts'
+import { probeSavedClip } from '../lib/youtube.ts'
 import type { CategoryId, PlayMode } from '../types.ts'
 import { DailyRecap } from './DailyRecap.tsx'
 import { ModeSwitch } from './ModeSwitch.tsx'
@@ -21,6 +22,8 @@ const ICONS: Record<CategoryId, string> = {
   anime: 'AN',
   movie: 'MV',
   game: 'VG',
+  jingle: 'JG',
+  music: 'MU',
 }
 
 export function Home({ mode, onModeChange, onSelect, onHelp }: HomeProps) {
@@ -40,6 +43,15 @@ export function Home({ mode, onModeChange, onSelect, onHelp }: HomeProps) {
       document.removeEventListener('visibilitychange', tick)
     }
   }, [])
+
+  useEffect(() => {
+    if (mode !== 'daily') return
+    for (const id of CATEGORY_ORDER) {
+      const run = getDailyRun(id, dateKey)
+      const theme = (run && themeById(id, run.themeId)) ?? dailyTheme(id, dateKey)
+      void probeSavedClip(theme.youtubeId, theme.start)
+    }
+  }, [mode, dateKey])
 
   return (
     <div className="relative mx-auto flex min-h-svh w-full max-w-5xl flex-col px-5 py-8 sm:px-8">
@@ -96,7 +108,7 @@ export function Home({ mode, onModeChange, onSelect, onHelp }: HomeProps) {
         </button>
       )}
 
-      <section className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
+      <section className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {CATEGORY_ORDER.map((id, index) => {
           const meta = CATEGORIES[id]
           const count = themesFor(id).length

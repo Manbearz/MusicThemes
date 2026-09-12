@@ -45,7 +45,13 @@ export function GuessForm({
           disabled={disabled}
           autoComplete="off"
           spellCheck={false}
-          placeholder="Name the specific title…"
+          placeholder={
+            category === 'music'
+              ? 'Song or artist…'
+              : category === 'jingle'
+                ? 'Name the brand…'
+                : 'Name the specific title…'
+          }
           className="w-full rounded-xl border border-line bg-ink px-4 py-3 text-cream outline-none placeholder:text-muted focus:border-cream/40 disabled:opacity-50"
           onChange={(event) => {
             setValue(event.target.value)
@@ -71,7 +77,7 @@ export function GuessForm({
         />
 
         {open && suggestions.length > 0 && !disabled && (
-          <ul className="absolute inset-x-0 top-[calc(100%+6px)] z-20 overflow-hidden rounded-xl border border-line bg-panel shadow-2xl">
+          <ul className="absolute inset-x-0 top-[calc(100%+6px)] z-20 max-h-72 overflow-y-auto rounded-xl border border-line bg-panel shadow-2xl">
             {suggestions.map((theme, index) => (
               <li key={theme.id}>
                 <button
@@ -82,8 +88,13 @@ export function GuessForm({
                   onMouseEnter={() => setActive(index)}
                   onClick={() => submit(theme)}
                 >
-                  <span>{theme.title}</span>
-                  <span className="text-[11px] text-muted">{theme.year}</span>
+                  <span className="min-w-0">
+                    <span className="block truncate">{theme.title}</span>
+                    {category === 'music' && (
+                      <span className="block truncate text-[11px] text-muted">{theme.themeName}</span>
+                    )}
+                  </span>
+                  <span className="shrink-0 text-[11px] text-muted">{theme.year}</span>
                 </button>
               </li>
             ))}

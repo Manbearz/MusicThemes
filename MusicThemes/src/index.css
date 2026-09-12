@@ -12,6 +12,8 @@
   --color-anime: #ff5b9a;
   --color-movie: #f0c14a;
   --color-game: #3ee6a0;
+  --color-jingle: #ff8a4c;
+  --color-music: #c084fc;
 }
 
 :root {
@@ -54,6 +56,8 @@ input {
 .cat-anime { --cat: var(--color-anime); }
 .cat-movie { --cat: var(--color-movie); }
 .cat-game { --cat: var(--color-game); }
+.cat-jingle { --cat: var(--color-jingle); }
+.cat-music { --cat: var(--color-music); }
 
 .eq-bar {
   transform-origin: center;
