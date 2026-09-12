@@ -4,13 +4,16 @@ export type CategoryId = (typeof CATEGORY_IDS)[number]
 
 export type PlayMode = 'daily' | 'unlimited'
 
-export type Theme = {
+export type ExtraAnswer = {
   id: string
   category: CategoryId
   title: string
   themeName: string
   year: number
   aliases: string[]
+}
+
+export type Theme = ExtraAnswer & {
   youtubeId: string
   start: number
   /** Stored mix hint 0–100. Playback always uses full YouTube volume so 0.5s clips stay audible. */

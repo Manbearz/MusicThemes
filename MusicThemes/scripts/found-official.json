@@ -2517,7 +2517,7 @@
     "key": "witcher3-hunt",
     "category": "game",
     "title": "The Witcher 3: Wild Hunt",
-    "themeName": "Hunt or Be Hunted",
+    "themeName": "V",
     "year": 2015,
     "aliases": [
       "witcher 3 hunt"
@@ -3076,9 +3076,9 @@
     ],
     "q": "Subwoofer Lullaby C418 Topic",
     "hit": {
-      "youtubeId": "eMGRt0A9Yns",
-      "title": "Mice on Venus",
-      "author": "Daniel Rosenfeld - Topic"
+      "youtubeId": "o3_InDEtpLA",
+      "title": "Minecraft Volume Alpha - 3 - Subwoofer Lullaby",
+      "author": "C418"
     }
   },
   "wednesday": {
@@ -4247,7 +4247,7 @@
     "key": "gta-sa",
     "category": "game",
     "title": "Grand Theft Auto: San Andreas",
-    "themeName": "Grove Street",
+    "themeName": "San Andreas",
     "year": 2004,
     "aliases": [
       "gta sa",
@@ -4271,8 +4271,8 @@
     ],
     "q": "The Way of the Ghost Ilan Eshkeri Topic",
     "hit": {
-      "youtubeId": "PRVmKCAiRGE",
-      "title": "It's the Sims",
+      "youtubeId": "KoOpFGuq2Kk",
+      "title": "The Way of the Ghost (from \"Ghost of Tsushima\" Music from the Video Game)",
       "author": "Ilan Eshkeri - Topic"
     }
   },
@@ -4292,7 +4292,7 @@
     "key": "ori",
     "category": "game",
     "title": "Ori and the Blind Forest",
-    "themeName": "Resting Grounds",
+    "themeName": "Riding the Wind",
     "year": 2015,
     "aliases": [
       "ori blind forest"
@@ -4315,9 +4315,9 @@
     ],
     "q": "Out of Tartarus Hades Darren Korb Topic",
     "hit": {
-      "youtubeId": "w1p0K8Bef5k",
-      "title": "Static in the Singularity",
-      "author": "Moonlight Lo-Fi - Topic"
+      "youtubeId": "SqFaCDvHxU4",
+      "title": "Hades - Out of Tartarus",
+      "author": "Supergiant Games"
     }
   },
   "metroid-dread": {
@@ -4382,16 +4382,16 @@
     "key": "overwatch",
     "category": "game",
     "title": "Overwatch",
-    "themeName": "Overwatch Theme",
+    "themeName": "The World Could Always Use More Heroes",
     "year": 2016,
     "aliases": [
       "overwatch 1"
     ],
-    "q": "Overwatch Theme Derek Duke Topic",
+    "q": "The World Could Always Use More Heroes Neal Acree Topic",
     "hit": {
-      "youtubeId": "dCKY5sHsWco",
-      "title": "A Future Worth Fight For",
-      "author": "Release - Topic"
+      "youtubeId": "KRoORyDxcOE",
+      "title": "The World Could Always Use More Heroes (Cinematic Intro)",
+      "author": "Neal Acree - Topic"
     }
   },
   "halo-odst": {
@@ -4415,7 +4415,7 @@
     "key": "halo-infinite",
     "category": "game",
     "title": "Halo Infinite",
-    "themeName": "Infinite",
+    "themeName": "What is a Spartan?",
     "year": 2021,
     "aliases": [
       "halo infinite"

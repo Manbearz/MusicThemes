@@ -1,5 +1,15 @@
 import { themesFor } from '../data/catalog.ts'
+import { extraAnswersFor, extraAsTheme } from '../data/extra-answers.ts'
 import type { CategoryId, Theme } from '../types.ts'
+
+function guessPool(category: CategoryId): Theme[] {
+  const playable = themesFor(category)
+  const seen = new Set(playable.map((theme) => normalize(theme.title)))
+  const extras = extraAnswersFor(category)
+    .filter((item) => !seen.has(normalize(item.title)))
+    .map(extraAsTheme)
+  return [...playable, ...extras]
+}
 
 export function normalize(value: string): string {
   return value
@@ -35,7 +45,7 @@ export function findThemeGuess(category: CategoryId, raw: string): Theme | null 
   const guess = normalize(raw)
   if (!guess) return null
   return (
-    themesFor(category).find((theme) =>
+    guessPool(category).find((theme) =>
       titleNames(theme).some((name) => normalize(name) === guess),
     ) ?? null
   )
@@ -59,7 +69,7 @@ function byYearThenTitle(left: Theme, right: Theme): number {
 export function suggestThemes(category: CategoryId, raw: string, limit = 8): Theme[] {
   const query = normalize(raw)
   if (query.length < 1) return []
-  const pool = themesFor(category)
+  const pool = guessPool(category)
 
   if (category === 'music') {
     const artistHits = pool.filter((theme) => normalize(theme.themeName).includes(query))
