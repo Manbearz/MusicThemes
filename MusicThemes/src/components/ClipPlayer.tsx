@@ -159,7 +159,10 @@ export function ClipPlayer({
       ytWatchRef.current?.()
       ytWatchRef.current = null
       const frame = ytFrameRef.current
-      if (frame) frame.src = 'about:blank'
+      if (frame) {
+        delete frame.dataset.clip
+        frame.src = 'about:blank'
+      }
     }
   }, [engine, videoId, start, reloadToken])
 
@@ -178,6 +181,7 @@ export function ClipPlayer({
     const frame = ytFrameRef.current
     if (frame && engine === 'youtube') {
       commandYouTube(frame, 'pauseVideo')
+      delete frame.dataset.clip
       frame.src = 'about:blank'
     }
     setPlaying(false)
@@ -197,6 +201,7 @@ export function ClipPlayer({
     const frame = ytFrameRef.current
     if (frame) {
       commandYouTube(frame, 'pauseVideo')
+      delete frame.dataset.clip
       frame.src = 'about:blank'
     }
     setPlaying(false)
@@ -223,7 +228,7 @@ export function ClipPlayer({
     const frame = ytFrameRef.current
     if (frame && engine === 'youtube') {
       commandYouTube(frame, 'pauseVideo')
-      frame.src = 'about:blank'
+      commandYouTube(frame, 'seekTo', [start, true])
     }
     setPlaying(false)
   }
@@ -291,17 +296,21 @@ export function ClipPlayer({
       if (!frame) return
       frame.allow = EMBED_MEDIA_ALLOW
       frame.setAttribute('allow', EMBED_MEDIA_ALLOW)
-      // Assign src in this click so the browser treats it as a user gesture.
-      frame.src = youtubeEmbedUrl(videoId, start, true)
-      const applyVolume = () => commandYouTube(frame, 'setVolume', [volume])
+      const clipKey = `${videoId}:${start}`
+      const alreadyLoaded = frame.dataset.clip === clipKey && frame.src.includes(videoId)
+      const applyVolume = () => {
+        commandYouTube(frame, 'unMute')
+        commandYouTube(frame, 'setVolume', [volume])
+      }
       window.clearInterval(ytVolumeRef.current)
-      ytVolumeRef.current = window.setInterval(applyVolume, 200)
       ytWatchRef.current?.()
       const stopPlaying = watchYouTubePlaying(
         frame,
         () => {
           applyVolume()
           armClock()
+          window.clearInterval(ytVolumeRef.current)
+          ytVolumeRef.current = window.setInterval(applyVolume, 200)
         },
         finish,
       )
@@ -317,6 +326,18 @@ export function ClipPlayer({
       ytWatchRef.current = () => {
         stopPlaying()
         stopEnded()
+      }
+      if (alreadyLoaded) {
+        commandYouTube(frame, 'pauseVideo')
+        commandYouTube(frame, 'mute')
+        commandYouTube(frame, 'seekTo', [start, true])
+        commandYouTube(frame, 'playVideo')
+      } else {
+        // Assign src in this click so the browser treats it as a user gesture.
+        // Stay muted until YouTube reports playing so late "playing" messages
+        // cannot leak extra audible time on a 0.5s replay.
+        frame.src = youtubeEmbedUrl(videoId, start, true, { duration: limit, mute: true })
+        frame.dataset.clip = clipKey
       }
       return
     }
@@ -336,19 +357,36 @@ export function ClipPlayer({
     audio.muted = false
     audio.volume = Math.min(1, Math.max(0, volume / 100))
     audio.loop = false
-    audio.currentTime = 0
-    void audio
-      .play()
-      .then(() => {
+
+    const onPlaying = () => {
+      if (playGenRef.current !== gen) return
+      armClock()
+    }
+    audio.addEventListener('playing', onPlaying, { once: true })
+
+    const startFile = () => {
+      if (playGenRef.current !== gen) return
+      void audio.play().catch(() => {
         if (playGenRef.current !== gen) return
-        armClock()
-      })
-      .catch(() => {
-        if (playGenRef.current !== gen) return
+        audio.removeEventListener('playing', onPlaying)
         setPlaying(false)
         setFailed(true)
         onErrorRef.current?.()
       })
+    }
+
+    if (audio.currentTime > 0.02) {
+      const onSeeked = () => {
+        audio.removeEventListener('seeked', onSeeked)
+        startFile()
+      }
+      audio.addEventListener('seeked', onSeeked)
+      audio.pause()
+      audio.currentTime = 0
+    } else {
+      audio.currentTime = 0
+      startFile()
+    }
   }
 
   function togglePlay() {

@@ -187,11 +187,17 @@ export function watchYouTubePlaying(
   }
 }
 
-export function youtubeEmbedUrl(videoId: string, start: number, autoplay: boolean): string {
+export function youtubeEmbedUrl(
+  videoId: string,
+  start: number,
+  autoplay: boolean,
+  extra?: { duration?: number; mute?: boolean },
+): string {
+  const startSec = Math.max(0, Math.floor(start))
   const params = new URLSearchParams({
     autoplay: autoplay ? '1' : '0',
-    mute: '0',
-    start: String(Math.max(0, Math.floor(start))),
+    mute: extra?.mute ? '1' : '0',
+    start: String(startSec),
     playsinline: '1',
     controls: '0',
     rel: '0',
@@ -201,6 +207,9 @@ export function youtubeEmbedUrl(videoId: string, start: number, autoplay: boolea
     iv_load_policy: '3',
     enablejsapi: '1',
   })
+  if (extra?.duration != null && extra.duration > 0) {
+    params.set('end', String(Math.max(startSec + 1, Math.ceil(start + extra.duration))))
+  }
   if (typeof window !== 'undefined' && !hostIsIp(window.location.hostname)) {
     params.set('origin', window.location.origin)
   }
