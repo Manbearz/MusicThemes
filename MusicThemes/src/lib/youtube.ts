@@ -124,9 +124,7 @@ export function clipFileName(videoId: string, start: number): string {
 }
 
 export function savedClipUrl(videoId: string, start: number): string {
-  const base = (import.meta.env.VITE_CLIP_BASE as string | undefined)?.replace(/\/$/, '')
-  const name = clipFileName(videoId, start)
-  return base ? `${base}/${name}` : `/clips/${name}`
+  return '/game-audio/' + clipFileName(videoId, start)
 }
 
 /** Set iframe.src during the play click so autoplay is allowed inside a Wix/site embed. */

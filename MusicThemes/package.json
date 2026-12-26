@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "node scripts/dev.mjs",
-    "build": "tsc -b && vite build",
+    "build": "node scripts/check-game-audio.mjs && tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview --host",
     "bake-clips": "node scripts/bake-clips.mjs"

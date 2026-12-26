@@ -1,4 +1,5 @@
 import type { Theme } from '../types.ts'
+import { PLAYABLE_AUDIO_IDS } from './playable-audio.ts'
 
 /** One YouTube clip = one specific title. Franchise umbrellas (Halo, Super Mario) are not answers. Songs used in more than one TV / movie / anime / game stay out. */
 
@@ -15809,6 +15810,10 @@ export const THEMES: Theme[] = [
 
 export function themesFor(category: Theme['category']): Theme[] {
   return THEMES.filter((theme) => theme.category === category)
+}
+
+export function playableThemesFor(category: Theme['category']): Theme[] {
+  return themesFor(category).filter((theme) => PLAYABLE_AUDIO_IDS.has(theme.id))
 }
 
 const youtubeOwners = new Map<string, string>()

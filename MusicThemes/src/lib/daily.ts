@@ -1,4 +1,4 @@
-import { themesFor } from '../data/catalog.ts'
+import { playableThemesFor } from '../data/catalog.ts'
 import type { CategoryId, Theme } from '../types.ts'
 
 export const EASTERN_TZ = 'America/New_York'
@@ -32,12 +32,12 @@ function hashKey(value: string): number {
 }
 
 export function dailyTheme(category: CategoryId, dateKey = easternDateKey()): Theme {
-  const pool = themesFor(category)
+  const pool = playableThemesFor(category)
   return pool[hashKey(`${dateKey}:${category}`) % pool.length]
 }
 
 export function themeById(category: CategoryId, id: string): Theme | undefined {
-  return themesFor(category).find((theme) => theme.id === id)
+  return playableThemesFor(category).find((theme) => theme.id === id)
 }
 
 function easternHour(at: Date): number {

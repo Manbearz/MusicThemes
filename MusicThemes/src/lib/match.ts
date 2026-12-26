@@ -1,4 +1,4 @@
-import { themesFor } from '../data/catalog.ts'
+import { playableThemesFor, themesFor } from '../data/catalog.ts'
 import { extraAnswersFor, extraAsTheme } from '../data/extra-answers.ts'
 import type { CategoryId, Theme } from '../types.ts'
 
@@ -110,7 +110,7 @@ export function suggestThemes(category: CategoryId, raw: string, limit = 8): The
 }
 
 export function pickTheme(category: CategoryId, excludeIds: string[]): Theme {
-  const pool = themesFor(category)
+  const pool = playableThemesFor(category)
   const fresh = pool.filter((theme) => !excludeIds.includes(theme.id))
   const source = fresh.length > 0 ? fresh : pool
   return source[Math.floor(Math.random() * source.length)]
