@@ -4,12 +4,14 @@ import type { CategoryId, Theme } from '../types.ts'
 export const EASTERN_TZ = 'America/New_York'
 
 export function easternDateKey(now = new Date()): string {
-  return new Intl.DateTimeFormat('en-CA', {
+  const parts = new Intl.DateTimeFormat('en-CA', {
     timeZone: EASTERN_TZ,
     year: 'numeric',
     month: '2-digit',
     day: '2-digit',
-  }).format(now)
+  }).formatToParts(now)
+  const part = (type: Intl.DateTimeFormatPartTypes) => parts.find((item) => item.type === type)?.value ?? ''
+  return `${part('year')}-${part('month')}-${part('day')}`
 }
 
 export function formatEasternDate(dateKey = easternDateKey()): string {

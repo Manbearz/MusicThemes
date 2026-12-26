@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { CATEGORIES, playbackVolume } from '../data/categories.ts'
 import { CLIP_TIERS, MAX_GUESSES, guessBucket } from '../lib/clips.ts'
 import { bumpDist, fetchThemeDist, recordThemeGuess } from '../lib/community.ts'
@@ -28,6 +28,7 @@ export function Game({ category, mode, onHome, onHelp }: GameProps) {
   const [stats, setStats] = useState<GameStats>(() => getStats(category))
   const [dist, setDist] = useState<GuessDist>([0, 0, 0, 0, 0, 0])
   const [recorded, setRecorded] = useState(false)
+  const recordedRound = useRef<number | null>(null)
   const [clipFailed, setClipFailed] = useState(false)
   const [dailyDate, setDailyDate] = useState<string | null>(null)
 
@@ -35,19 +36,20 @@ export function Game({ category, mode, onHome, onHelp }: GameProps) {
     if (mode === 'daily') {
       const date = easternDateKey()
       const existing = getDailyRun(category, date)
-      const next = (existing && themeById(category, existing.themeId)) ?? dailyTheme(category, date)
+      const validRun = existing && themeById(category, existing.themeId) ? existing : null
+      const next = (validRun && themeById(category, validRun.themeId)) ?? dailyTheme(category, date)
       setDailyDate(date)
       setTheme(next)
-      setGuesses(existing?.guesses ?? [])
+      setGuesses(validRun?.guesses ?? [])
       setInvalid(false)
-      setRecorded(Boolean(existing?.finished))
+      setRecorded(Boolean(validRun?.finished))
       setClipFailed(false)
       setStats(getStats(category))
       setDist([0, 0, 0, 0, 0, 0])
-      if (!existing) {
+      if (!validRun) {
         markSeen(category, next.id)
         saveDailyRun(category, { date, themeId: next.id, guesses: [], finished: false })
-      } else if (existing.finished) {
+      } else if (validRun.finished) {
         void fetchThemeDist(next.id).then(setDist).catch(() => undefined)
       }
       return
@@ -95,11 +97,12 @@ export function Game({ category, mode, onHome, onHelp }: GameProps) {
   useEffect(() => {
     if (!finished || recorded || !theme) return
     const voteKey = `hearsay:vote:${deviceId()}:${theme.id}:${dailyDate ?? easternDateKey()}`
-    if (localStorage.getItem(voteKey)) {
+    if (recordedRound.current === round || (mode === 'daily' && localStorage.getItem(voteKey))) {
       setRecorded(true)
       return
     }
-    localStorage.setItem(voteKey, '1')
+    recordedRound.current = round
+    if (mode === 'daily') localStorage.setItem(voteKey, '1')
 
     const next = recordResult(category, won, guesses.length)
     setStats(next.stats)
@@ -109,7 +112,7 @@ export function Game({ category, mode, onHome, onHelp }: GameProps) {
     void recordThemeGuess(theme.id, bucket)
       .then(setDist)
       .catch(() => setDist(bumpDist([0, 0, 0, 0, 0, 0], bucket)))
-  }, [category, finished, recorded, won, guesses.length, theme, round])
+  }, [category, finished, recorded, won, guesses.length, theme, round, mode, dailyDate])
 
   function pushGuess(entry: GuessEntry) {
     if (finished) return

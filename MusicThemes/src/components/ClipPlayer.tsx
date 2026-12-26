@@ -233,15 +233,7 @@ export function ClipPlayer({
     setPlaying(false)
   }
 
-  function unlockAudioContext() {
-    const AudioCtx = window.AudioContext || (window as Window & { webkitAudioContext?: typeof AudioContext }).webkitAudioContext
-    if (!AudioCtx) return
-    const ctx = new AudioCtx()
-    void ctx.resume()
-  }
-
   function playFromStart() {
-    unlockAudioContext()
     const limit = unlockedRef.current
     const gen = playGenRef.current + 1
     playGenRef.current = gen
@@ -312,7 +304,11 @@ export function ClipPlayer({
           window.clearInterval(ytVolumeRef.current)
           ytVolumeRef.current = window.setInterval(applyVolume, 200)
         },
-        finish,
+        () => {
+          finish()
+          setFailed(true)
+          onErrorRef.current?.()
+        },
       )
       const stopEnded = replayShort
         ? watchYouTubeState(frame, (state) => {

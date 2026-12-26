@@ -43,6 +43,11 @@ export function GuessForm({
         <input
           value={value}
           disabled={disabled}
+          role="combobox"
+          aria-label={category === 'music' ? 'Song or artist' : category === 'jingle' ? 'Brand name' : 'Title'}
+          aria-expanded={open && suggestions.length > 0 && !disabled}
+          aria-controls={open && suggestions.length > 0 && !disabled ? 'guess-options' : undefined}
+          aria-activedescendant={open && suggestions[active] && !disabled ? `guess-option-${active}` : undefined}
           autoComplete="off"
           spellCheck={false}
           placeholder={
@@ -59,6 +64,9 @@ export function GuessForm({
             setActive(0)
           }}
           onFocus={() => setOpen(true)}
+          onBlur={(event) => {
+            if (!event.currentTarget.parentElement?.contains(event.relatedTarget)) setOpen(false)
+          }}
           onKeyDown={(event) => {
             if (event.key === 'ArrowDown') {
               event.preventDefault()
@@ -77,11 +85,13 @@ export function GuessForm({
         />
 
         {open && suggestions.length > 0 && !disabled && (
-          <ul className="absolute inset-x-0 top-[calc(100%+6px)] z-20 max-h-72 overflow-y-auto rounded-xl border border-line bg-panel shadow-2xl">
+          <ul id="guess-options" role="listbox" className="absolute inset-x-0 top-[calc(100%+6px)] z-20 max-h-72 overflow-y-auto rounded-xl border border-line bg-panel shadow-2xl">
             {suggestions.map((theme, index) => (
-              <li key={theme.id}>
+              <li key={theme.id} id={`guess-option-${index}`} role="option" aria-selected={index === active}>
                 <button
                   type="button"
+                  tabIndex={-1}
+                  onMouseDown={(event) => event.preventDefault()}
                   className={`flex w-full items-baseline justify-between gap-3 px-4 py-2.5 text-left text-sm ${
                     index === active ? 'bg-white/5' : ''
                   }`}

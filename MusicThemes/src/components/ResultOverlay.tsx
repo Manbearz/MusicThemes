@@ -95,7 +95,7 @@ export function ResultOverlay({
         }}
       />
       <div
-        className={`${won ? 'result-pop' : 'result-pop-lose'} relative w-full max-w-md rounded-2xl border bg-panel p-6`}
+        className={`${won ? 'result-pop' : 'result-pop-lose'} relative max-h-[90svh] w-full max-w-md overflow-y-auto rounded-2xl border bg-panel p-6`}
         style={{
           borderColor: tone,
           boxShadow: `0 0 0 1px ${tone}, 0 0 80px -12px ${tone}`,

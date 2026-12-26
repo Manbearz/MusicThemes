@@ -1,0 +1,14 @@
+{
+  "installCommand": "npm ci --prefix MusicThemes",
+  "buildCommand": "npm run build --prefix MusicThemes",
+  "outputDirectory": "MusicThemes/dist",
+  "framework": "vite",
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "Permissions-Policy", "value": "autoplay=*, encrypted-media=*, fullscreen=*" }
+      ]
+    }
+  ]
+}

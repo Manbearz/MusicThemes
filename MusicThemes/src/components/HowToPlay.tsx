@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react'
 import { CLIP_TIERS } from '../lib/clips.ts'
 
 type HowToPlayProps = {
@@ -5,15 +6,30 @@ type HowToPlayProps = {
 }
 
 export function HowToPlay({ onClose }: HowToPlayProps) {
+  const closeRef = useRef<HTMLButtonElement>(null)
+  useEffect(() => {
+    const previous = document.activeElement as HTMLElement | null
+    closeRef.current?.focus()
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') onClose()
+    }
+    window.addEventListener('keydown', onKey)
+    return () => {
+      window.removeEventListener('keydown', onKey)
+      previous?.focus()
+    }
+  }, [onClose])
   return (
     <div className="fixed inset-0 z-40 grid place-items-center bg-ink/80 px-4 backdrop-blur-sm">
-      <div className="rise w-full max-w-lg rounded-2xl border border-line bg-panel p-6 shadow-2xl">
+      <div role="dialog" aria-modal="true" aria-labelledby="help-title"
+        className="rise max-h-[90svh] w-full max-w-lg overflow-y-auto rounded-2xl border border-line bg-panel p-6 shadow-2xl">
         <div className="mb-5 flex items-start justify-between gap-4">
           <div>
             <p className="text-xs tracking-[0.28em] text-muted uppercase">How to play</p>
-            <h2 className="mt-1 font-display text-2xl font-bold">Hear a sliver. Name the world.</h2>
+            <h2 id="help-title" className="mt-1 font-display text-2xl font-bold">Hear a sliver. Name the world.</h2>
           </div>
           <button
+            ref={closeRef}
             type="button"
             onClick={onClose}
             className="rounded-full border border-line px-3 py-1 text-sm text-muted hover:text-cream"

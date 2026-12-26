@@ -4,9 +4,11 @@ import type { CategoryId, Theme } from '../types.ts'
 
 function guessPool(category: CategoryId): Theme[] {
   const playable = themesFor(category)
-  const seen = new Set(playable.map((theme) => normalize(theme.title)))
+  const workKey = (theme: Pick<Theme, 'title' | 'themeName'>) =>
+    category === 'music' ? `${normalize(theme.title)}:${normalize(theme.themeName)}` : normalize(theme.title)
+  const seen = new Set(playable.map(workKey))
   const extras = extraAnswersFor(category)
-    .filter((item) => !seen.has(normalize(item.title)))
+    .filter((item) => !seen.has(workKey(item)))
     .map(extraAsTheme)
   return [...playable, ...extras]
 }
@@ -32,7 +34,7 @@ export function titleNames(theme: Theme): string[] {
 }
 
 export function isSameWork(answer: Theme, guess: Theme): boolean {
-  return normalize(answer.title) === normalize(guess.title)
+  return answer.id === guess.id
 }
 
 export function isCorrectGuess(theme: Theme, raw: string): boolean {
@@ -54,7 +56,7 @@ export function findThemeGuess(category: CategoryId, raw: string): Theme | null 
 function uniqueTitles(themes: Theme[]): Theme[] {
   const seen = new Set<string>()
   return themes.filter((theme) => {
-    const key = normalize(theme.title)
+    const key = theme.id
     if (seen.has(key)) return false
     seen.add(key)
     return true
