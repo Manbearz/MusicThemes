@@ -26,6 +26,7 @@ export function loadYouTubeAPI(): Promise<void> {
       script.src = 'https://www.youtube.com/iframe_api'
       script.onerror = () => {
         loading = null
+        script.remove()
         window.clearTimeout(timer)
         reject(new Error('YouTube API failed to load'))
       }
@@ -38,6 +39,7 @@ export function loadYouTubeAPI(): Promise<void> {
         return
       }
       loading = null
+      document.getElementById('yt-iframe-api')?.remove()
       reject(new Error('YouTube API timed out'))
     }, 15000)
 
@@ -94,16 +96,19 @@ export function probeSavedClip(videoId: string, start: number): Promise<boolean>
   const url = savedClipUrl(videoId, start)
   const existing = clipProbe.get(url)
   if (existing) return existing
-  const pending = fetch(url, { method: 'HEAD' })
+  const pending = fetch(url, { method: 'HEAD', signal: AbortSignal.timeout(6000) })
     .then((res) => {
       if (res.ok) return true
       if (res.status === 405 || res.status === 501) {
-        return fetch(url, { method: 'GET', headers: { Range: 'bytes=0-1' } }).then((getRes) => getRes.ok)
+        return fetch(url, { method: 'GET', headers: { Range: 'bytes=0-1' }, signal: AbortSignal.timeout(6000) }).then((getRes) => getRes.ok)
       }
       return false
     })
     .catch(() => false)
   clipProbe.set(url, pending)
+  void pending.then((saved) => {
+    if (!saved && clipProbe.get(url) === pending) clipProbe.delete(url)
+  })
   return pending
 }
 
