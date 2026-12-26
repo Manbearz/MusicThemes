@@ -131,10 +131,10 @@ export function ClipPlayer({
         const mount = document.createElement('div')
         host.appendChild(mount)
         player = new window.YT.Player(mount, {
-          width: 280,
-          height: 160,
+          width: '100%',
+          height: '270',
           videoId,
-          playerVars: { ...youtubePlayerVars(), start: Math.max(0, Math.floor(start)), controls: 0 },
+          playerVars: { ...youtubePlayerVars(), start: Math.max(0, Math.floor(start)), controls: 1 },
           events: {
             onReady: (event) => {
               if (cancelled) return
@@ -146,7 +146,18 @@ export function ClipPlayer({
             },
             onStateChange: (event) => {
               if (cancelled) return
-              if (event.data === 1) onPlaying()
+              if (event.data === 1) {
+                if (!requestedRef.current) {
+                  requestedRef.current = true
+                  playerRef.current?.seekTo(settings.current.start, true)
+                }
+                onPlaying()
+              }
+              if (event.data === 2 && requestedRef.current) {
+                requestedRef.current = false
+                clearTimers()
+                setPlaying(false)
+              }
               if (event.data === 0) onEnded()
             },
             onError: fail,
@@ -264,7 +275,9 @@ export function ClipPlayer({
   return (
     <div className={'cat-' + accentClass + ' flex flex-col items-center'}>
       <audio ref={audioRef} className="hidden" preload="auto" playsInline />
-      <div ref={hostRef} className="clip-audio-host" aria-hidden="true" />
+      <div className={engine === 'youtube' ? 'youtube-player' : 'hidden'}>
+        <div ref={hostRef} />
+      </div>
       <div className="relative grid h-28 w-28 place-items-center">
         <button type="button" onClick={togglePlay} disabled={status === 'loading'}
           className="relative grid h-28 w-28 place-items-center rounded-full border border-line bg-panel shadow-[0_0_60px_-20px_var(--cat)] transition enabled:hover:scale-[1.03] disabled:opacity-50"
@@ -287,6 +300,11 @@ export function ClipPlayer({
       <p role="status" className="mt-4 text-xs tracking-[0.22em] text-muted uppercase">
         {status === 'failed' ? 'Clip unavailable · tap to retry' : status === 'loading' ? 'Loading sound…' : formatDuration(limit) + ' unlocked'}
       </p>
+      {engine === 'youtube' && status === 'ready' && (
+        <p className="mt-2 max-w-sm text-center text-xs text-muted">
+          You can also use the video player’s Play control.
+        </p>
+      )}
       {status === 'failed' && (
         <p className="mt-2 max-w-sm text-center text-xs text-muted">
           Playback may be blocked by the embed.{' '}
