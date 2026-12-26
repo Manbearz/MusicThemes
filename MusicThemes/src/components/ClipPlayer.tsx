@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { CLIP_TIERS, SEGMENT_WEIGHTS, formatDuration, unlockedAt } from '../lib/clips.ts'
 import { savedClipUrl } from '../lib/youtube.ts'
+import { playbackGain, setVolume, useVolume } from '../lib/volume.ts'
 
 type ClipPlayerProps = {
   videoId: string
@@ -27,6 +28,11 @@ export function ClipPlayer({
   const [elapsed, setElapsed] = useState(0)
   const [retry, setRetry] = useState(0)
   const limit = unlockedAt(stage, finished)
+  const masterVolume = useVolume()
+
+  useEffect(() => {
+    if (audioRef.current) audioRef.current.volume = playbackGain(volume, masterVolume)
+  }, [volume, masterVolume])
 
   useEffect(() => { errorRef.current = onError }, [onError])
 
@@ -102,7 +108,7 @@ export function ClipPlayer({
     if (!audio) return
     activeRef.current = true
     audio.muted = false
-    audio.volume = Math.min(1, Math.max(0, volume / 100))
+    audio.volume = playbackGain(volume, masterVolume)
     audio.currentTime = 0
     setElapsed(0)
     void audio.play().then(() => {
@@ -150,7 +156,7 @@ export function ClipPlayer({
     <div className={'cat-' + accentClass + ' flex flex-col items-center'}>
       <audio ref={audioRef} className="hidden" preload="auto" playsInline onEnded={onEnded} />
       <div className="relative grid h-28 w-28 place-items-center">
-        <button type="button" onClick={play} disabled={false}
+        <button type="button" onClick={play}
           className="relative grid h-28 w-28 place-items-center rounded-full border border-line bg-panel shadow-[0_0_60px_-20px_var(--cat)] transition enabled:hover:scale-[1.03] disabled:opacity-50"
           aria-label={status === 'failed' ? 'Retry audio' : playing ? 'Pause clip' : 'Play clip'}>
           <span className="absolute inset-2 rounded-full border"
@@ -168,6 +174,14 @@ export function ClipPlayer({
           )}
         </button>
       </div>
+      <label className="mt-4 flex w-full max-w-52 items-center gap-3 text-xs text-muted">
+        <span>Volume</span>
+        <input type="range" min="0" max="100" step="1" value={masterVolume}
+          onChange={(event) => setVolume(Number(event.target.value))}
+          aria-label="Volume" aria-valuetext={masterVolume + ' percent'}
+          className="min-w-0 flex-1 cursor-pointer accent-[var(--cat)]" />
+        <span className="w-8 text-right font-mono">{masterVolume}%</span>
+      </label>
       <p role="status" className="mt-4 text-xs tracking-[0.22em] text-muted uppercase">
         {status === 'failed' ? 'Audio unavailable · tap to retry' : status === 'loading' ? 'Loading sound…' : formatDuration(limit) + ' unlocked'}
       </p>

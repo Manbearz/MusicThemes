@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react'
 import { savedClipUrl } from '../lib/youtube.ts'
+import { playbackGain, useVolume } from '../lib/volume.ts'
 
 type ResultTrackProps = {
   youtubeId: string
@@ -10,11 +11,12 @@ type ResultTrackProps = {
 
 export function ResultTrack({ youtubeId, start, title, volume = 100 }: ResultTrackProps) {
   const ref = useRef<HTMLAudioElement>(null)
+  const masterVolume = useVolume()
   useEffect(() => {
     const audio = ref.current
-    if (audio) audio.volume = Math.min(1, Math.max(0, volume / 100))
+    if (audio) audio.volume = playbackGain(volume, masterVolume)
     return () => { audio?.pause() }
-  }, [volume, youtubeId, start])
+  }, [volume, masterVolume, youtubeId, start])
 
   return (
     <audio ref={ref} className="mt-4 w-full" controls preload="none"
